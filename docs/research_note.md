@@ -36,6 +36,10 @@ This is the single dated record of research activity, decisions and evidence for
 - The live API accepts `sort=openalex:asc`, which orders by unique OpenAlex ID. Both authenticated 100-work pilots passed with the new order. The collector now checks that IDs strictly increase within and across pages. It also reuses the network connection while still checking the current free allowance before every uncached data request.
 - Restarted the 2016 partition with the validated order at 11:25 WAT. The revised pilot estimated 75 minutes of active collection. OpenAlex showed $0.9954 of free allowance remaining after the new preflight. The count stayed at 264,298. Cash spent remained $0. [Updated preflight](../outputs/reports/openalex_preflight.json)
 
+### Verified download progress
+
+- **11:29 WAT.** Verified the 2016 partition against the grouped count: 14,872 distinct works across 149 list pages. OpenAlex initially truncated one authorship list, and the collector retrieved the full list using the free single-work endpoint. At the progress check, $0.9796 of free daily allowance remained and cash spent was $0. [Extraction manifest](../outputs/reports/extraction_manifest.json)
+
 ### Remaining research work
 
 1. Finish and reconcile all nine years of the OpenAlex download. Run `make counts` to confirm the aggregate inputs.

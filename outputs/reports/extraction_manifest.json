@@ -1,0 +1,14 @@
+{
+  "preflight_generated_at_utc": "2026-12-12T10:25:29.962972+00:00",
+  "starting_daily_remaining_usd": 0.9954,
+  "state": "in_progress",
+  "partitions": {
+    "2016": {
+      "records": 14872,
+      "list_pages": 149,
+      "hydrated_authorships": 1,
+      "filename": "works_2016.jsonl.gz",
+      "uncompressed_sha256": "ae6d5a00d54ba8423d7ac0da162e2e3afbc52a52629d4a170da32aa3139c36f3"
+    }
+  }
+}
