@@ -1,13 +1,19 @@
-country,iso2,iso3,region,baseline_income_group,baseline_gdp_per_capita_ppp,baseline_population,baseline_research_output,comparison_group
-Nigeria,NG,NGA,Africa,lower_middle_income,8786.013365,185872745.333333,,
-Egypt,EG,EGY,Africa,lower_middle_income,13206.784138,97486516.333333,,
-Kenya,KE,KEN,Africa,lower_middle_income,4560.514866,46042252.333333,,
-South Africa,ZA,ZAF,Africa,upper_middle_income,14622.036660,55665722.000000,,
-Pakistan,PK,PAK,Asia,lower_middle_income,4524.222668,214209836.000000,,
-Indonesia,ID,IDN,Asia,lower_middle_income,10506.621070,258843038.333333,,
-Vietnam,VN,VNM,Asia,lower_middle_income,8774.701827,91691978.666667,,
-Bangladesh,BD,BGD,Asia,lower_middle_income,5081.359068,157960083.000000,,
-Malaysia,MY,MYS,Asia,upper_middle_income,26751.470723,30701066.666667,,
-Brazil,BR,BRA,Latin America,upper_middle_income,18927.249263,200079652.666667,,
-Colombia,CO,COL,Latin America,upper_middle_income,16404.663472,46562317.666667,,
-Mexico,MX,MEX,Latin America,upper_middle_income,21094.680843,119733380.000000,,
+iso2,iso3,country,region,fy2016_income_group
+NG,NGA,Nigeria,Africa,lower_middle_income
+EG,EGY,Egypt,Africa,lower_middle_income
+KE,KEN,Kenya,Africa,lower_middle_income
+ZA,ZAF,South Africa,Africa,upper_middle_income
+DZ,DZA,Algeria,Africa,upper_middle_income
+BW,BWA,Botswana,Africa,upper_middle_income
+PK,PAK,Pakistan,Asia,lower_middle_income
+ID,IDN,Indonesia,Asia,lower_middle_income
+BD,BGD,Bangladesh,Asia,lower_middle_income
+MY,MYS,Malaysia,Asia,upper_middle_income
+TH,THA,Thailand,Asia,upper_middle_income
+KZ,KAZ,Kazakhstan,Asia,upper_middle_income
+BO,BOL,Bolivia,Latin America,lower_middle_income
+GT,GTM,Guatemala,Latin America,lower_middle_income
+HN,HND,Honduras,Latin America,lower_middle_income
+BR,BRA,Brazil,Latin America,upper_middle_income
+CO,COL,Colombia,Latin America,upper_middle_income
+MX,MEX,Mexico,Latin America,upper_middle_income

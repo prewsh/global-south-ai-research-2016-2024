@@ -1,7 +1,5 @@
-"""Protect the free allowance and verify that a resumed partition has no repeats."""
+"""Protect the free allowance and validate grouped count responses."""
 
-import importlib.util
-import sqlite3
 import sys
 from decimal import Decimal
 from pathlib import Path
@@ -11,13 +9,6 @@ import pytest
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "src"))
 from openalex import OpenAlex, OpenAlexError, year_counts  # noqa: E402
-
-collector_spec = importlib.util.spec_from_file_location(
-    "collect_publications", ROOT / "src/02_collect_publications.py"
-)
-collector = importlib.util.module_from_spec(collector_spec)
-collector_spec.loader.exec_module(collector)
-
 
 def test_rate_limit_rejects_prepaid_even_with_free_remaining(monkeypatch):
     monkeypatch.setenv("OPENALEX_API_KEY", "test-only")
@@ -52,32 +43,15 @@ def test_grouped_count_fails_on_inconsistent_total():
         year_counts(BrokenGroup(), "publication_year:2024", [2024])
 
 
-def test_stopped_collection_resumes_at_saved_cursor(tmp_path):
-    class FakeOpenAlex:
-        stopped = True
-
+def test_grouped_count_rejects_timeout_even_when_partial_buckets_sum():
+    class TimedOutGroup:
         def works(self, params):
-            cursor = params["cursor"]
-            calls.append(cursor)
-            if cursor == "p2" and self.stopped:
-                raise OpenAlexError("simulated allowance reserve")
-            items = [] if cursor == "done" else [{
-                "id": "https://openalex.org/W1" if cursor == "*" else "https://openalex.org/W2",
-                "publication_year": 2024,
-                "is_authors_truncated": False,
-            }]
-            next_cursor = {"*": "p2", "p2": "done", "done": None}[cursor]
-            return {"response": {"results": items, "meta": {"count": 2, "next_cursor": next_cursor}}}
+            return {
+                "response": {
+                    "meta": {"count": 2, "timed_out": True},
+                    "group_by": [{"key": "2012", "count": 2}],
+                },
+            }
 
-    calls = []
-    client = FakeOpenAlex()
-    path = tmp_path / "state.sqlite3"
-    database = collector.open_checkpoint(path)
-    with pytest.raises(OpenAlexError, match="simulated"):
-        collector.collect_year(database, client, 2024, ["NG"], 2, "first pass")
-    database.close()
-
-    client.stopped = False
-    with sqlite3.connect(path) as database:
-        assert collector.collect_year(database, client, 2024, ["NG"], 2, "first pass") == (2, 3)
-    assert calls == ["*", "p2", "p2", "done"]
+    with pytest.raises(OpenAlexError, match="did not match"):
+        year_counts(TimedOutGroup(), "publication_year:2012", [2012])

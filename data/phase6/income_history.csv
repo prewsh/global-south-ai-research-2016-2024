@@ -1,0 +1,181 @@
+iso2,iso3,country,region,fy2016_income_group,calendar_year,fy2015_income_group,july_fiscal_year,effective_date,gni_reference_calendar_year,july_income_group,january_fiscal_year,january_income_group,transition_direction,baseline_boundary_event
+NG,NGA,Nigeria,Africa,lower_middle_income,2015,lower_middle_income,2016,2015-07-01,2014,lower_middle_income,2015,lower_middle_income,stable,False
+NG,NGA,Nigeria,Africa,lower_middle_income,2016,lower_middle_income,2017,2016-07-01,2015,lower_middle_income,2016,lower_middle_income,stable,False
+NG,NGA,Nigeria,Africa,lower_middle_income,2017,lower_middle_income,2018,2017-07-01,2016,lower_middle_income,2017,lower_middle_income,stable,False
+NG,NGA,Nigeria,Africa,lower_middle_income,2018,lower_middle_income,2019,2018-07-01,2017,lower_middle_income,2018,lower_middle_income,stable,False
+NG,NGA,Nigeria,Africa,lower_middle_income,2019,lower_middle_income,2020,2019-07-01,2018,lower_middle_income,2019,lower_middle_income,stable,False
+NG,NGA,Nigeria,Africa,lower_middle_income,2020,lower_middle_income,2021,2020-07-01,2019,lower_middle_income,2020,lower_middle_income,stable,False
+NG,NGA,Nigeria,Africa,lower_middle_income,2021,lower_middle_income,2022,2021-07-01,2020,lower_middle_income,2021,lower_middle_income,stable,False
+NG,NGA,Nigeria,Africa,lower_middle_income,2022,lower_middle_income,2023,2022-07-01,2021,lower_middle_income,2022,lower_middle_income,stable,False
+NG,NGA,Nigeria,Africa,lower_middle_income,2023,lower_middle_income,2024,2023-07-01,2022,lower_middle_income,2023,lower_middle_income,stable,False
+NG,NGA,Nigeria,Africa,lower_middle_income,2024,lower_middle_income,2025,2024-07-01,2023,lower_middle_income,2024,lower_middle_income,stable,False
+EG,EGY,Egypt,Africa,lower_middle_income,2015,lower_middle_income,2016,2015-07-01,2014,lower_middle_income,2015,lower_middle_income,stable,False
+EG,EGY,Egypt,Africa,lower_middle_income,2016,lower_middle_income,2017,2016-07-01,2015,lower_middle_income,2016,lower_middle_income,stable,False
+EG,EGY,Egypt,Africa,lower_middle_income,2017,lower_middle_income,2018,2017-07-01,2016,lower_middle_income,2017,lower_middle_income,stable,False
+EG,EGY,Egypt,Africa,lower_middle_income,2018,lower_middle_income,2019,2018-07-01,2017,lower_middle_income,2018,lower_middle_income,stable,False
+EG,EGY,Egypt,Africa,lower_middle_income,2019,lower_middle_income,2020,2019-07-01,2018,lower_middle_income,2019,lower_middle_income,stable,False
+EG,EGY,Egypt,Africa,lower_middle_income,2020,lower_middle_income,2021,2020-07-01,2019,lower_middle_income,2020,lower_middle_income,stable,False
+EG,EGY,Egypt,Africa,lower_middle_income,2021,lower_middle_income,2022,2021-07-01,2020,lower_middle_income,2021,lower_middle_income,stable,False
+EG,EGY,Egypt,Africa,lower_middle_income,2022,lower_middle_income,2023,2022-07-01,2021,lower_middle_income,2022,lower_middle_income,stable,False
+EG,EGY,Egypt,Africa,lower_middle_income,2023,lower_middle_income,2024,2023-07-01,2022,lower_middle_income,2023,lower_middle_income,stable,False
+EG,EGY,Egypt,Africa,lower_middle_income,2024,lower_middle_income,2025,2024-07-01,2023,lower_middle_income,2024,lower_middle_income,stable,False
+KE,KEN,Kenya,Africa,lower_middle_income,2015,low_income,2016,2015-07-01,2014,lower_middle_income,2015,low_income,up,True
+KE,KEN,Kenya,Africa,lower_middle_income,2016,low_income,2017,2016-07-01,2015,lower_middle_income,2016,lower_middle_income,stable,False
+KE,KEN,Kenya,Africa,lower_middle_income,2017,low_income,2018,2017-07-01,2016,lower_middle_income,2017,lower_middle_income,stable,False
+KE,KEN,Kenya,Africa,lower_middle_income,2018,low_income,2019,2018-07-01,2017,lower_middle_income,2018,lower_middle_income,stable,False
+KE,KEN,Kenya,Africa,lower_middle_income,2019,low_income,2020,2019-07-01,2018,lower_middle_income,2019,lower_middle_income,stable,False
+KE,KEN,Kenya,Africa,lower_middle_income,2020,low_income,2021,2020-07-01,2019,lower_middle_income,2020,lower_middle_income,stable,False
+KE,KEN,Kenya,Africa,lower_middle_income,2021,low_income,2022,2021-07-01,2020,lower_middle_income,2021,lower_middle_income,stable,False
+KE,KEN,Kenya,Africa,lower_middle_income,2022,low_income,2023,2022-07-01,2021,lower_middle_income,2022,lower_middle_income,stable,False
+KE,KEN,Kenya,Africa,lower_middle_income,2023,low_income,2024,2023-07-01,2022,lower_middle_income,2023,lower_middle_income,stable,False
+KE,KEN,Kenya,Africa,lower_middle_income,2024,low_income,2025,2024-07-01,2023,lower_middle_income,2024,lower_middle_income,stable,False
+ZA,ZAF,South Africa,Africa,upper_middle_income,2015,upper_middle_income,2016,2015-07-01,2014,upper_middle_income,2015,upper_middle_income,stable,False
+ZA,ZAF,South Africa,Africa,upper_middle_income,2016,upper_middle_income,2017,2016-07-01,2015,upper_middle_income,2016,upper_middle_income,stable,False
+ZA,ZAF,South Africa,Africa,upper_middle_income,2017,upper_middle_income,2018,2017-07-01,2016,upper_middle_income,2017,upper_middle_income,stable,False
+ZA,ZAF,South Africa,Africa,upper_middle_income,2018,upper_middle_income,2019,2018-07-01,2017,upper_middle_income,2018,upper_middle_income,stable,False
+ZA,ZAF,South Africa,Africa,upper_middle_income,2019,upper_middle_income,2020,2019-07-01,2018,upper_middle_income,2019,upper_middle_income,stable,False
+ZA,ZAF,South Africa,Africa,upper_middle_income,2020,upper_middle_income,2021,2020-07-01,2019,upper_middle_income,2020,upper_middle_income,stable,False
+ZA,ZAF,South Africa,Africa,upper_middle_income,2021,upper_middle_income,2022,2021-07-01,2020,upper_middle_income,2021,upper_middle_income,stable,False
+ZA,ZAF,South Africa,Africa,upper_middle_income,2022,upper_middle_income,2023,2022-07-01,2021,upper_middle_income,2022,upper_middle_income,stable,False
+ZA,ZAF,South Africa,Africa,upper_middle_income,2023,upper_middle_income,2024,2023-07-01,2022,upper_middle_income,2023,upper_middle_income,stable,False
+ZA,ZAF,South Africa,Africa,upper_middle_income,2024,upper_middle_income,2025,2024-07-01,2023,upper_middle_income,2024,upper_middle_income,stable,False
+DZ,DZA,Algeria,Africa,upper_middle_income,2015,upper_middle_income,2016,2015-07-01,2014,upper_middle_income,2015,upper_middle_income,stable,False
+DZ,DZA,Algeria,Africa,upper_middle_income,2016,upper_middle_income,2017,2016-07-01,2015,upper_middle_income,2016,upper_middle_income,stable,False
+DZ,DZA,Algeria,Africa,upper_middle_income,2017,upper_middle_income,2018,2017-07-01,2016,upper_middle_income,2017,upper_middle_income,stable,False
+DZ,DZA,Algeria,Africa,upper_middle_income,2018,upper_middle_income,2019,2018-07-01,2017,upper_middle_income,2018,upper_middle_income,stable,False
+DZ,DZA,Algeria,Africa,upper_middle_income,2019,upper_middle_income,2020,2019-07-01,2018,upper_middle_income,2019,upper_middle_income,stable,False
+DZ,DZA,Algeria,Africa,upper_middle_income,2020,upper_middle_income,2021,2020-07-01,2019,lower_middle_income,2020,upper_middle_income,down,False
+DZ,DZA,Algeria,Africa,upper_middle_income,2021,upper_middle_income,2022,2021-07-01,2020,lower_middle_income,2021,lower_middle_income,stable,False
+DZ,DZA,Algeria,Africa,upper_middle_income,2022,upper_middle_income,2023,2022-07-01,2021,lower_middle_income,2022,lower_middle_income,stable,False
+DZ,DZA,Algeria,Africa,upper_middle_income,2023,upper_middle_income,2024,2023-07-01,2022,lower_middle_income,2023,lower_middle_income,stable,False
+DZ,DZA,Algeria,Africa,upper_middle_income,2024,upper_middle_income,2025,2024-07-01,2023,upper_middle_income,2024,lower_middle_income,up,False
+BW,BWA,Botswana,Africa,upper_middle_income,2015,upper_middle_income,2016,2015-07-01,2014,upper_middle_income,2015,upper_middle_income,stable,False
+BW,BWA,Botswana,Africa,upper_middle_income,2016,upper_middle_income,2017,2016-07-01,2015,upper_middle_income,2016,upper_middle_income,stable,False
+BW,BWA,Botswana,Africa,upper_middle_income,2017,upper_middle_income,2018,2017-07-01,2016,upper_middle_income,2017,upper_middle_income,stable,False
+BW,BWA,Botswana,Africa,upper_middle_income,2018,upper_middle_income,2019,2018-07-01,2017,upper_middle_income,2018,upper_middle_income,stable,False
+BW,BWA,Botswana,Africa,upper_middle_income,2019,upper_middle_income,2020,2019-07-01,2018,upper_middle_income,2019,upper_middle_income,stable,False
+BW,BWA,Botswana,Africa,upper_middle_income,2020,upper_middle_income,2021,2020-07-01,2019,upper_middle_income,2020,upper_middle_income,stable,False
+BW,BWA,Botswana,Africa,upper_middle_income,2021,upper_middle_income,2022,2021-07-01,2020,upper_middle_income,2021,upper_middle_income,stable,False
+BW,BWA,Botswana,Africa,upper_middle_income,2022,upper_middle_income,2023,2022-07-01,2021,upper_middle_income,2022,upper_middle_income,stable,False
+BW,BWA,Botswana,Africa,upper_middle_income,2023,upper_middle_income,2024,2023-07-01,2022,upper_middle_income,2023,upper_middle_income,stable,False
+BW,BWA,Botswana,Africa,upper_middle_income,2024,upper_middle_income,2025,2024-07-01,2023,upper_middle_income,2024,upper_middle_income,stable,False
+PK,PAK,Pakistan,Asia,lower_middle_income,2015,lower_middle_income,2016,2015-07-01,2014,lower_middle_income,2015,lower_middle_income,stable,False
+PK,PAK,Pakistan,Asia,lower_middle_income,2016,lower_middle_income,2017,2016-07-01,2015,lower_middle_income,2016,lower_middle_income,stable,False
+PK,PAK,Pakistan,Asia,lower_middle_income,2017,lower_middle_income,2018,2017-07-01,2016,lower_middle_income,2017,lower_middle_income,stable,False
+PK,PAK,Pakistan,Asia,lower_middle_income,2018,lower_middle_income,2019,2018-07-01,2017,lower_middle_income,2018,lower_middle_income,stable,False
+PK,PAK,Pakistan,Asia,lower_middle_income,2019,lower_middle_income,2020,2019-07-01,2018,lower_middle_income,2019,lower_middle_income,stable,False
+PK,PAK,Pakistan,Asia,lower_middle_income,2020,lower_middle_income,2021,2020-07-01,2019,lower_middle_income,2020,lower_middle_income,stable,False
+PK,PAK,Pakistan,Asia,lower_middle_income,2021,lower_middle_income,2022,2021-07-01,2020,lower_middle_income,2021,lower_middle_income,stable,False
+PK,PAK,Pakistan,Asia,lower_middle_income,2022,lower_middle_income,2023,2022-07-01,2021,lower_middle_income,2022,lower_middle_income,stable,False
+PK,PAK,Pakistan,Asia,lower_middle_income,2023,lower_middle_income,2024,2023-07-01,2022,lower_middle_income,2023,lower_middle_income,stable,False
+PK,PAK,Pakistan,Asia,lower_middle_income,2024,lower_middle_income,2025,2024-07-01,2023,lower_middle_income,2024,lower_middle_income,stable,False
+ID,IDN,Indonesia,Asia,lower_middle_income,2015,lower_middle_income,2016,2015-07-01,2014,lower_middle_income,2015,lower_middle_income,stable,False
+ID,IDN,Indonesia,Asia,lower_middle_income,2016,lower_middle_income,2017,2016-07-01,2015,lower_middle_income,2016,lower_middle_income,stable,False
+ID,IDN,Indonesia,Asia,lower_middle_income,2017,lower_middle_income,2018,2017-07-01,2016,lower_middle_income,2017,lower_middle_income,stable,False
+ID,IDN,Indonesia,Asia,lower_middle_income,2018,lower_middle_income,2019,2018-07-01,2017,lower_middle_income,2018,lower_middle_income,stable,False
+ID,IDN,Indonesia,Asia,lower_middle_income,2019,lower_middle_income,2020,2019-07-01,2018,lower_middle_income,2019,lower_middle_income,stable,False
+ID,IDN,Indonesia,Asia,lower_middle_income,2020,lower_middle_income,2021,2020-07-01,2019,upper_middle_income,2020,lower_middle_income,up,False
+ID,IDN,Indonesia,Asia,lower_middle_income,2021,lower_middle_income,2022,2021-07-01,2020,lower_middle_income,2021,upper_middle_income,down,False
+ID,IDN,Indonesia,Asia,lower_middle_income,2022,lower_middle_income,2023,2022-07-01,2021,lower_middle_income,2022,lower_middle_income,stable,False
+ID,IDN,Indonesia,Asia,lower_middle_income,2023,lower_middle_income,2024,2023-07-01,2022,upper_middle_income,2023,lower_middle_income,up,False
+ID,IDN,Indonesia,Asia,lower_middle_income,2024,lower_middle_income,2025,2024-07-01,2023,upper_middle_income,2024,upper_middle_income,stable,False
+BD,BGD,Bangladesh,Asia,lower_middle_income,2015,low_income,2016,2015-07-01,2014,lower_middle_income,2015,low_income,up,True
+BD,BGD,Bangladesh,Asia,lower_middle_income,2016,low_income,2017,2016-07-01,2015,lower_middle_income,2016,lower_middle_income,stable,False
+BD,BGD,Bangladesh,Asia,lower_middle_income,2017,low_income,2018,2017-07-01,2016,lower_middle_income,2017,lower_middle_income,stable,False
+BD,BGD,Bangladesh,Asia,lower_middle_income,2018,low_income,2019,2018-07-01,2017,lower_middle_income,2018,lower_middle_income,stable,False
+BD,BGD,Bangladesh,Asia,lower_middle_income,2019,low_income,2020,2019-07-01,2018,lower_middle_income,2019,lower_middle_income,stable,False
+BD,BGD,Bangladesh,Asia,lower_middle_income,2020,low_income,2021,2020-07-01,2019,lower_middle_income,2020,lower_middle_income,stable,False
+BD,BGD,Bangladesh,Asia,lower_middle_income,2021,low_income,2022,2021-07-01,2020,lower_middle_income,2021,lower_middle_income,stable,False
+BD,BGD,Bangladesh,Asia,lower_middle_income,2022,low_income,2023,2022-07-01,2021,lower_middle_income,2022,lower_middle_income,stable,False
+BD,BGD,Bangladesh,Asia,lower_middle_income,2023,low_income,2024,2023-07-01,2022,lower_middle_income,2023,lower_middle_income,stable,False
+BD,BGD,Bangladesh,Asia,lower_middle_income,2024,low_income,2025,2024-07-01,2023,lower_middle_income,2024,lower_middle_income,stable,False
+MY,MYS,Malaysia,Asia,upper_middle_income,2015,upper_middle_income,2016,2015-07-01,2014,upper_middle_income,2015,upper_middle_income,stable,False
+MY,MYS,Malaysia,Asia,upper_middle_income,2016,upper_middle_income,2017,2016-07-01,2015,upper_middle_income,2016,upper_middle_income,stable,False
+MY,MYS,Malaysia,Asia,upper_middle_income,2017,upper_middle_income,2018,2017-07-01,2016,upper_middle_income,2017,upper_middle_income,stable,False
+MY,MYS,Malaysia,Asia,upper_middle_income,2018,upper_middle_income,2019,2018-07-01,2017,upper_middle_income,2018,upper_middle_income,stable,False
+MY,MYS,Malaysia,Asia,upper_middle_income,2019,upper_middle_income,2020,2019-07-01,2018,upper_middle_income,2019,upper_middle_income,stable,False
+MY,MYS,Malaysia,Asia,upper_middle_income,2020,upper_middle_income,2021,2020-07-01,2019,upper_middle_income,2020,upper_middle_income,stable,False
+MY,MYS,Malaysia,Asia,upper_middle_income,2021,upper_middle_income,2022,2021-07-01,2020,upper_middle_income,2021,upper_middle_income,stable,False
+MY,MYS,Malaysia,Asia,upper_middle_income,2022,upper_middle_income,2023,2022-07-01,2021,upper_middle_income,2022,upper_middle_income,stable,False
+MY,MYS,Malaysia,Asia,upper_middle_income,2023,upper_middle_income,2024,2023-07-01,2022,upper_middle_income,2023,upper_middle_income,stable,False
+MY,MYS,Malaysia,Asia,upper_middle_income,2024,upper_middle_income,2025,2024-07-01,2023,upper_middle_income,2024,upper_middle_income,stable,False
+TH,THA,Thailand,Asia,upper_middle_income,2015,upper_middle_income,2016,2015-07-01,2014,upper_middle_income,2015,upper_middle_income,stable,False
+TH,THA,Thailand,Asia,upper_middle_income,2016,upper_middle_income,2017,2016-07-01,2015,upper_middle_income,2016,upper_middle_income,stable,False
+TH,THA,Thailand,Asia,upper_middle_income,2017,upper_middle_income,2018,2017-07-01,2016,upper_middle_income,2017,upper_middle_income,stable,False
+TH,THA,Thailand,Asia,upper_middle_income,2018,upper_middle_income,2019,2018-07-01,2017,upper_middle_income,2018,upper_middle_income,stable,False
+TH,THA,Thailand,Asia,upper_middle_income,2019,upper_middle_income,2020,2019-07-01,2018,upper_middle_income,2019,upper_middle_income,stable,False
+TH,THA,Thailand,Asia,upper_middle_income,2020,upper_middle_income,2021,2020-07-01,2019,upper_middle_income,2020,upper_middle_income,stable,False
+TH,THA,Thailand,Asia,upper_middle_income,2021,upper_middle_income,2022,2021-07-01,2020,upper_middle_income,2021,upper_middle_income,stable,False
+TH,THA,Thailand,Asia,upper_middle_income,2022,upper_middle_income,2023,2022-07-01,2021,upper_middle_income,2022,upper_middle_income,stable,False
+TH,THA,Thailand,Asia,upper_middle_income,2023,upper_middle_income,2024,2023-07-01,2022,upper_middle_income,2023,upper_middle_income,stable,False
+TH,THA,Thailand,Asia,upper_middle_income,2024,upper_middle_income,2025,2024-07-01,2023,upper_middle_income,2024,upper_middle_income,stable,False
+KZ,KAZ,Kazakhstan,Asia,upper_middle_income,2015,upper_middle_income,2016,2015-07-01,2014,upper_middle_income,2015,upper_middle_income,stable,False
+KZ,KAZ,Kazakhstan,Asia,upper_middle_income,2016,upper_middle_income,2017,2016-07-01,2015,upper_middle_income,2016,upper_middle_income,stable,False
+KZ,KAZ,Kazakhstan,Asia,upper_middle_income,2017,upper_middle_income,2018,2017-07-01,2016,upper_middle_income,2017,upper_middle_income,stable,False
+KZ,KAZ,Kazakhstan,Asia,upper_middle_income,2018,upper_middle_income,2019,2018-07-01,2017,upper_middle_income,2018,upper_middle_income,stable,False
+KZ,KAZ,Kazakhstan,Asia,upper_middle_income,2019,upper_middle_income,2020,2019-07-01,2018,upper_middle_income,2019,upper_middle_income,stable,False
+KZ,KAZ,Kazakhstan,Asia,upper_middle_income,2020,upper_middle_income,2021,2020-07-01,2019,upper_middle_income,2020,upper_middle_income,stable,False
+KZ,KAZ,Kazakhstan,Asia,upper_middle_income,2021,upper_middle_income,2022,2021-07-01,2020,upper_middle_income,2021,upper_middle_income,stable,False
+KZ,KAZ,Kazakhstan,Asia,upper_middle_income,2022,upper_middle_income,2023,2022-07-01,2021,upper_middle_income,2022,upper_middle_income,stable,False
+KZ,KAZ,Kazakhstan,Asia,upper_middle_income,2023,upper_middle_income,2024,2023-07-01,2022,upper_middle_income,2023,upper_middle_income,stable,False
+KZ,KAZ,Kazakhstan,Asia,upper_middle_income,2024,upper_middle_income,2025,2024-07-01,2023,upper_middle_income,2024,upper_middle_income,stable,False
+BO,BOL,Bolivia,Latin America,lower_middle_income,2015,lower_middle_income,2016,2015-07-01,2014,lower_middle_income,2015,lower_middle_income,stable,False
+BO,BOL,Bolivia,Latin America,lower_middle_income,2016,lower_middle_income,2017,2016-07-01,2015,lower_middle_income,2016,lower_middle_income,stable,False
+BO,BOL,Bolivia,Latin America,lower_middle_income,2017,lower_middle_income,2018,2017-07-01,2016,lower_middle_income,2017,lower_middle_income,stable,False
+BO,BOL,Bolivia,Latin America,lower_middle_income,2018,lower_middle_income,2019,2018-07-01,2017,lower_middle_income,2018,lower_middle_income,stable,False
+BO,BOL,Bolivia,Latin America,lower_middle_income,2019,lower_middle_income,2020,2019-07-01,2018,lower_middle_income,2019,lower_middle_income,stable,False
+BO,BOL,Bolivia,Latin America,lower_middle_income,2020,lower_middle_income,2021,2020-07-01,2019,lower_middle_income,2020,lower_middle_income,stable,False
+BO,BOL,Bolivia,Latin America,lower_middle_income,2021,lower_middle_income,2022,2021-07-01,2020,lower_middle_income,2021,lower_middle_income,stable,False
+BO,BOL,Bolivia,Latin America,lower_middle_income,2022,lower_middle_income,2023,2022-07-01,2021,lower_middle_income,2022,lower_middle_income,stable,False
+BO,BOL,Bolivia,Latin America,lower_middle_income,2023,lower_middle_income,2024,2023-07-01,2022,lower_middle_income,2023,lower_middle_income,stable,False
+BO,BOL,Bolivia,Latin America,lower_middle_income,2024,lower_middle_income,2025,2024-07-01,2023,lower_middle_income,2024,lower_middle_income,stable,False
+GT,GTM,Guatemala,Latin America,lower_middle_income,2015,lower_middle_income,2016,2015-07-01,2014,lower_middle_income,2015,lower_middle_income,stable,False
+GT,GTM,Guatemala,Latin America,lower_middle_income,2016,lower_middle_income,2017,2016-07-01,2015,lower_middle_income,2016,lower_middle_income,stable,False
+GT,GTM,Guatemala,Latin America,lower_middle_income,2017,lower_middle_income,2018,2017-07-01,2016,lower_middle_income,2017,lower_middle_income,stable,False
+GT,GTM,Guatemala,Latin America,lower_middle_income,2018,lower_middle_income,2019,2018-07-01,2017,upper_middle_income,2018,lower_middle_income,up,False
+GT,GTM,Guatemala,Latin America,lower_middle_income,2019,lower_middle_income,2020,2019-07-01,2018,upper_middle_income,2019,upper_middle_income,stable,False
+GT,GTM,Guatemala,Latin America,lower_middle_income,2020,lower_middle_income,2021,2020-07-01,2019,upper_middle_income,2020,upper_middle_income,stable,False
+GT,GTM,Guatemala,Latin America,lower_middle_income,2021,lower_middle_income,2022,2021-07-01,2020,upper_middle_income,2021,upper_middle_income,stable,False
+GT,GTM,Guatemala,Latin America,lower_middle_income,2022,lower_middle_income,2023,2022-07-01,2021,upper_middle_income,2022,upper_middle_income,stable,False
+GT,GTM,Guatemala,Latin America,lower_middle_income,2023,lower_middle_income,2024,2023-07-01,2022,upper_middle_income,2023,upper_middle_income,stable,False
+GT,GTM,Guatemala,Latin America,lower_middle_income,2024,lower_middle_income,2025,2024-07-01,2023,upper_middle_income,2024,upper_middle_income,stable,False
+HN,HND,Honduras,Latin America,lower_middle_income,2015,lower_middle_income,2016,2015-07-01,2014,lower_middle_income,2015,lower_middle_income,stable,False
+HN,HND,Honduras,Latin America,lower_middle_income,2016,lower_middle_income,2017,2016-07-01,2015,lower_middle_income,2016,lower_middle_income,stable,False
+HN,HND,Honduras,Latin America,lower_middle_income,2017,lower_middle_income,2018,2017-07-01,2016,lower_middle_income,2017,lower_middle_income,stable,False
+HN,HND,Honduras,Latin America,lower_middle_income,2018,lower_middle_income,2019,2018-07-01,2017,lower_middle_income,2018,lower_middle_income,stable,False
+HN,HND,Honduras,Latin America,lower_middle_income,2019,lower_middle_income,2020,2019-07-01,2018,lower_middle_income,2019,lower_middle_income,stable,False
+HN,HND,Honduras,Latin America,lower_middle_income,2020,lower_middle_income,2021,2020-07-01,2019,lower_middle_income,2020,lower_middle_income,stable,False
+HN,HND,Honduras,Latin America,lower_middle_income,2021,lower_middle_income,2022,2021-07-01,2020,lower_middle_income,2021,lower_middle_income,stable,False
+HN,HND,Honduras,Latin America,lower_middle_income,2022,lower_middle_income,2023,2022-07-01,2021,lower_middle_income,2022,lower_middle_income,stable,False
+HN,HND,Honduras,Latin America,lower_middle_income,2023,lower_middle_income,2024,2023-07-01,2022,lower_middle_income,2023,lower_middle_income,stable,False
+HN,HND,Honduras,Latin America,lower_middle_income,2024,lower_middle_income,2025,2024-07-01,2023,lower_middle_income,2024,lower_middle_income,stable,False
+BR,BRA,Brazil,Latin America,upper_middle_income,2015,upper_middle_income,2016,2015-07-01,2014,upper_middle_income,2015,upper_middle_income,stable,False
+BR,BRA,Brazil,Latin America,upper_middle_income,2016,upper_middle_income,2017,2016-07-01,2015,upper_middle_income,2016,upper_middle_income,stable,False
+BR,BRA,Brazil,Latin America,upper_middle_income,2017,upper_middle_income,2018,2017-07-01,2016,upper_middle_income,2017,upper_middle_income,stable,False
+BR,BRA,Brazil,Latin America,upper_middle_income,2018,upper_middle_income,2019,2018-07-01,2017,upper_middle_income,2018,upper_middle_income,stable,False
+BR,BRA,Brazil,Latin America,upper_middle_income,2019,upper_middle_income,2020,2019-07-01,2018,upper_middle_income,2019,upper_middle_income,stable,False
+BR,BRA,Brazil,Latin America,upper_middle_income,2020,upper_middle_income,2021,2020-07-01,2019,upper_middle_income,2020,upper_middle_income,stable,False
+BR,BRA,Brazil,Latin America,upper_middle_income,2021,upper_middle_income,2022,2021-07-01,2020,upper_middle_income,2021,upper_middle_income,stable,False
+BR,BRA,Brazil,Latin America,upper_middle_income,2022,upper_middle_income,2023,2022-07-01,2021,upper_middle_income,2022,upper_middle_income,stable,False
+BR,BRA,Brazil,Latin America,upper_middle_income,2023,upper_middle_income,2024,2023-07-01,2022,upper_middle_income,2023,upper_middle_income,stable,False
+BR,BRA,Brazil,Latin America,upper_middle_income,2024,upper_middle_income,2025,2024-07-01,2023,upper_middle_income,2024,upper_middle_income,stable,False
+CO,COL,Colombia,Latin America,upper_middle_income,2015,upper_middle_income,2016,2015-07-01,2014,upper_middle_income,2015,upper_middle_income,stable,False
+CO,COL,Colombia,Latin America,upper_middle_income,2016,upper_middle_income,2017,2016-07-01,2015,upper_middle_income,2016,upper_middle_income,stable,False
+CO,COL,Colombia,Latin America,upper_middle_income,2017,upper_middle_income,2018,2017-07-01,2016,upper_middle_income,2017,upper_middle_income,stable,False
+CO,COL,Colombia,Latin America,upper_middle_income,2018,upper_middle_income,2019,2018-07-01,2017,upper_middle_income,2018,upper_middle_income,stable,False
+CO,COL,Colombia,Latin America,upper_middle_income,2019,upper_middle_income,2020,2019-07-01,2018,upper_middle_income,2019,upper_middle_income,stable,False
+CO,COL,Colombia,Latin America,upper_middle_income,2020,upper_middle_income,2021,2020-07-01,2019,upper_middle_income,2020,upper_middle_income,stable,False
+CO,COL,Colombia,Latin America,upper_middle_income,2021,upper_middle_income,2022,2021-07-01,2020,upper_middle_income,2021,upper_middle_income,stable,False
+CO,COL,Colombia,Latin America,upper_middle_income,2022,upper_middle_income,2023,2022-07-01,2021,upper_middle_income,2022,upper_middle_income,stable,False
+CO,COL,Colombia,Latin America,upper_middle_income,2023,upper_middle_income,2024,2023-07-01,2022,upper_middle_income,2023,upper_middle_income,stable,False
+CO,COL,Colombia,Latin America,upper_middle_income,2024,upper_middle_income,2025,2024-07-01,2023,upper_middle_income,2024,upper_middle_income,stable,False
+MX,MEX,Mexico,Latin America,upper_middle_income,2015,upper_middle_income,2016,2015-07-01,2014,upper_middle_income,2015,upper_middle_income,stable,False
+MX,MEX,Mexico,Latin America,upper_middle_income,2016,upper_middle_income,2017,2016-07-01,2015,upper_middle_income,2016,upper_middle_income,stable,False
+MX,MEX,Mexico,Latin America,upper_middle_income,2017,upper_middle_income,2018,2017-07-01,2016,upper_middle_income,2017,upper_middle_income,stable,False
+MX,MEX,Mexico,Latin America,upper_middle_income,2018,upper_middle_income,2019,2018-07-01,2017,upper_middle_income,2018,upper_middle_income,stable,False
+MX,MEX,Mexico,Latin America,upper_middle_income,2019,upper_middle_income,2020,2019-07-01,2018,upper_middle_income,2019,upper_middle_income,stable,False
+MX,MEX,Mexico,Latin America,upper_middle_income,2020,upper_middle_income,2021,2020-07-01,2019,upper_middle_income,2020,upper_middle_income,stable,False
+MX,MEX,Mexico,Latin America,upper_middle_income,2021,upper_middle_income,2022,2021-07-01,2020,upper_middle_income,2021,upper_middle_income,stable,False
+MX,MEX,Mexico,Latin America,upper_middle_income,2022,upper_middle_income,2023,2022-07-01,2021,upper_middle_income,2022,upper_middle_income,stable,False
+MX,MEX,Mexico,Latin America,upper_middle_income,2023,upper_middle_income,2024,2023-07-01,2022,upper_middle_income,2023,upper_middle_income,stable,False
+MX,MEX,Mexico,Latin America,upper_middle_income,2024,upper_middle_income,2025,2024-07-01,2023,upper_middle_income,2024,upper_middle_income,stable,False

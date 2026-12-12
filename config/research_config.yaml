@@ -1,7 +1,8 @@
-study_years: [2016, 2024]
+study_years: [2015, 2024]
+baseline_years: [2012, 2014]
 sensitivity_year: 2025
-baseline_years: [2013, 2015]
-income_classification: FY16
+baseline_income_fiscal_year: 2016
+alternative_income_fiscal_year: 2015
 publication_types: [article, conference-paper]
 ai_subfields:
   artificial_intelligence: 1702
@@ -12,8 +13,11 @@ openalex:
   requests_per_second: 3
 world_bank_indicators:
   population: SP.POP.TOTL
-  gdp_per_capita_ppp: NY.GDP.PCAP.PP.KD
-  gdp_ppp: NY.GDP.MKTP.PP.KD
+  real_gdp_per_capita_ppp: NY.GDP.PCAP.PP.KD
+  gni_per_capita_atlas: NY.GNP.PCAP.CD
+  real_gni_per_capita: NY.GNP.PCAP.KD
+  real_gdp_per_capita_growth: NY.GDP.PCAP.KD.ZG
+  real_gdp_growth: NY.GDP.MKTP.KD.ZG
   rd_expenditure_pct_gdp: GB.XPD.RSDV.GD.ZS
   researchers_per_million: SP.POP.SCIE.RD.P6
   internet_use_pct: IT.NET.USER.ZS

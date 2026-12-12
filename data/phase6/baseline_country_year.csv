@@ -1,0 +1,55 @@
+iso2,iso3,country,region,fy2016_income_group,year,population,real_gdp_per_capita_ppp,scientific_publications,publications_per_million,publication_count_source
+NG,NGA,Nigeria,Africa,lower_middle_income,2012,176200625,8265.90551181051,9346,53.04180958495465,phase6_grouped_openalex_counts
+NG,NGA,Nigeria,Africa,lower_middle_income,2013,181049443,8581.20782264031,12769,70.52769557540147,archived_2013_2015_openalex_counts
+NG,NGA,Nigeria,Africa,lower_middle_income,2014,185896915,8884.77428628672,15288,82.23912699142963,archived_2013_2015_openalex_counts
+EG,EGY,Egypt,Africa,lower_middle_income,2012,93161001,13076.8052394876,15468,166.03514167908094,phase6_grouped_openalex_counts
+EG,EGY,Egypt,Africa,lower_middle_income,2013,95333553,13058.0748238237,18403,193.0380167410733,archived_2013_2015_openalex_counts
+EG,EGY,Egypt,Africa,lower_middle_income,2014,97528654,13136.3656298099,21658,222.0680703744768,archived_2013_2015_openalex_counts
+KE,KEN,Kenya,Africa,lower_middle_income,2012,43888303,4387.93790075409,2754,62.750204764125876,phase6_grouped_openalex_counts
+KE,KEN,Kenya,Africa,lower_middle_income,2013,44986791,4443.371215682,3274,72.77691800688784,phase6_grouped_openalex_counts
+KE,KEN,Kenya,Africa,lower_middle_income,2014,46051440,4558.55155266374,4149,90.09490256982193,phase6_grouped_openalex_counts
+ZA,ZAF,South Africa,Africa,upper_middle_income,2012,53782567,14563.7624041032,18678,347.2872538791241,phase6_grouped_openalex_counts
+ZA,ZAF,South Africa,Africa,upper_middle_income,2013,54678791,14681.096638957,20643,377.5321220983105,archived_2013_2015_openalex_counts
+ZA,ZAF,South Africa,Africa,upper_middle_income,2014,55594838,14643.3384782936,23514,422.9529367456741,archived_2013_2015_openalex_counts
+DZ,DZA,Algeria,Africa,upper_middle_income,2012,37646166,14697.5396133853,7461,198.18751264072947,phase6_grouped_openalex_counts
+DZ,DZA,Algeria,Africa,upper_middle_income,2013,38414171,14778.1914257233,9072,236.16284729924277,phase6_grouped_openalex_counts
+DZ,DZA,Algeria,Africa,upper_middle_income,2014,39205031,15073.7629403565,10727,273.61284320882186,phase6_grouped_openalex_counts
+BW,BWA,Botswana,Africa,upper_middle_income,2012,2108617,14957.6189142932,417,197.75995356197924,phase6_grouped_openalex_counts
+BW,BWA,Botswana,Africa,upper_middle_income,2013,2140682,16369.4252971454,543,253.65747925193932,phase6_grouped_openalex_counts
+BW,BWA,Botswana,Africa,upper_middle_income,2014,2172044,17052.1924105361,560,257.82166475448935,phase6_grouped_openalex_counts
+PK,PAK,Pakistan,Asia,lower_middle_income,2012,207667125,4292.02110293486,9514,45.81370305964413,phase6_grouped_openalex_counts
+PK,PAK,Pakistan,Asia,lower_middle_income,2013,211073978,4407.14705841377,11083,52.50765681783853,archived_2013_2015_openalex_counts
+PK,PAK,Pakistan,Asia,lower_middle_income,2014,214264647,4520.23463399286,12789,59.6878681530696,archived_2013_2015_openalex_counts
+ID,IDN,Indonesia,Asia,lower_middle_income,2012,252698525,9708.61182531081,24194,95.74254539079719,phase6_grouped_openalex_counts
+ID,IDN,Indonesia,Asia,lower_middle_income,2013,255852467,10121.8141535043,32975,128.8828690481222,phase6_grouped_openalex_counts
+ID,IDN,Indonesia,Asia,lower_middle_income,2014,258877399,10504.3869411088,40784,157.54175589503663,phase6_grouped_openalex_counts
+BD,BGD,Bangladesh,Asia,lower_middle_income,2012,155070101,4592.04840919812,5489,35.39689446645811,phase6_grouped_openalex_counts
+BD,BGD,Bangladesh,Asia,lower_middle_income,2013,156532141,4822.72621378266,6705,42.834653363618145,archived_2013_2015_openalex_counts
+BD,BGD,Bangladesh,Asia,lower_middle_income,2014,157964929,5068.63965672741,7897,49.992109324469105,archived_2013_2015_openalex_counts
+MY,MYS,Malaysia,Asia,upper_middle_income,2012,29662831,25006.3587781537,23538,793.5183260154771,phase6_grouped_openalex_counts
+MY,MYS,Malaysia,Asia,upper_middle_income,2013,30174265,25736.3525554142,26087,864.5446707649714,archived_2013_2015_openalex_counts
+MY,MYS,Malaysia,Asia,upper_middle_income,2014,30696137,26818.4317281659,30462,992.3724278400243,archived_2013_2015_openalex_counts
+TH,THA,Thailand,Asia,upper_middle_income,2012,69436098,17871.5786477565,14386,207.18330111234073,phase6_grouped_openalex_counts
+TH,THA,Thailand,Asia,upper_middle_income,2013,69845114,18244.4071505088,16391,234.67640127267885,phase6_grouped_openalex_counts
+TH,THA,Thailand,Asia,upper_middle_income,2014,70216367,18326.604873747,18228,259.5975949595911,phase6_grouped_openalex_counts
+KZ,KAZ,Kazakhstan,Asia,upper_middle_income,2012,17306106,28881.2417563728,1110,64.13921190590189,phase6_grouped_openalex_counts
+KZ,KAZ,Kazakhstan,Asia,upper_middle_income,2013,17556502,30177.4887221736,1651,94.0392340114221,phase6_grouped_openalex_counts
+KZ,KAZ,Kazakhstan,Asia,upper_middle_income,2014,17816285,30986.4379168995,2234,125.39089939344818,phase6_grouped_openalex_counts
+BO,BOL,Bolivia,Latin America,lower_middle_income,2012,10515807,9884.46163594645,430,40.890822739519656,phase6_grouped_openalex_counts
+BO,BOL,Bolivia,Latin America,lower_middle_income,2013,10682608,10391.3833756917,535,50.08140334270433,phase6_grouped_openalex_counts
+BO,BOL,Bolivia,Latin America,lower_middle_income,2014,10848888,10790.8472887528,602,55.48955800815715,phase6_grouped_openalex_counts
+GT,GTM,Guatemala,Latin America,lower_middle_income,2012,15089647,10126.8330566224,239,15.838674025972907,phase6_grouped_openalex_counts
+GT,GTM,Guatemala,Latin America,lower_middle_income,2013,15387337,10297.8392994827,273,17.741861376013276,phase6_grouped_openalex_counts
+GT,GTM,Guatemala,Latin America,lower_middle_income,2014,15681725,10553.563988977,314,20.02330738486997,phase6_grouped_openalex_counts
+HN,HND,Honduras,Latin America,lower_middle_income,2012,8715076,5600.6077605497,320,36.71798157583479,phase6_grouped_openalex_counts
+HN,HND,Honduras,Latin America,lower_middle_income,2013,8889278,5644.13384802045,171,19.23665791529976,phase6_grouped_openalex_counts
+HN,HND,Honduras,Latin America,lower_middle_income,2014,9063122,5705.16246265484,241,26.59127836963907,phase6_grouped_openalex_counts
+BR,BRA,Brazil,Latin America,upper_middle_income,2012,196876111,18832.2195527075,106601,541.4623412588641,phase6_grouped_openalex_counts
+BR,BRA,Brazil,Latin America,upper_middle_income,2013,198478299,19241.5059815726,117856,593.7979144007073,archived_2013_2015_openalex_counts
+BR,BRA,Brazil,Latin America,upper_middle_income,2014,200085127,19183.172744636,130930,654.3714765965589,archived_2013_2015_openalex_counts
+CO,COL,Colombia,Latin America,upper_middle_income,2012,45715810,15279.4790008058,15348,335.72630562599676,phase6_grouped_openalex_counts
+CO,COL,Colombia,Latin America,upper_middle_income,2013,46151584,15912.2471293239,17356,376.06509887071263,phase6_grouped_openalex_counts
+CO,COL,Colombia,Latin America,upper_middle_income,2014,46565429,16480.3631474161,18306,393.1242639254972,phase6_grouped_openalex_counts
+MX,MEX,Mexico,Latin America,upper_middle_income,2012,116818208,20898.935720908,24722,211.6279681331869,phase6_grouped_openalex_counts
+MX,MEX,Mexico,Latin America,upper_middle_income,2013,118343573,20805.3480406564,27455,231.99400950992074,archived_2013_2015_openalex_counts
+MX,MEX,Mexico,Latin America,upper_middle_income,2014,119784261,21069.7661653886,29198,243.75489531132976,archived_2013_2015_openalex_counts

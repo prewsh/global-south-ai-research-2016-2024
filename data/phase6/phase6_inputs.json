@@ -1,0 +1,881 @@
+{
+  "recorded_at_utc": "2026-12-12T17:51:21.674219+00:00",
+  "world_bank": {
+    "sources": {
+      "income": {
+        "path": "data/raw/worldbank/historical_income.xlsx",
+        "url": "https://ddh-openapi.worldbank.org/resources/DR0095334/download",
+        "sha256": "a4024eb8052150155034559daf053aabbc16336d8290efeb5629e6eeb6515a60",
+        "cached_file_date_utc": "2026-12-12",
+        "fiscal_year_used": "FY16"
+      },
+      "population": {
+        "path": "data/raw/worldbank/SP.POP.TOTL.zip",
+        "url": "https://api.worldbank.org/v2/en/indicator/SP.POP.TOTL?downloadformat=csv",
+        "sha256": "3a11f7a63f61937ea2488dfe08f163bb597fb63b71bb1156a3bccb4b11dbb9d3",
+        "cached_file_date_utc": "2026-12-12",
+        "version": "2026-11-11"
+      },
+      "real_gdp_per_capita_ppp": {
+        "path": "data/raw/worldbank/NY.GDP.PCAP.PP.KD.zip",
+        "url": "https://api.worldbank.org/v2/en/indicator/NY.GDP.PCAP.PP.KD?downloadformat=csv",
+        "sha256": "c344246aa81ab6c0a6ba5729587d9036f6629a3a74eb7a150edaf86750eeba78",
+        "cached_file_date_utc": "2026-12-12",
+        "version": "2026-11-11"
+      }
+    },
+    "income_by_fiscal_year": {
+      "2012": {
+        "BGD": "low_income",
+        "BOL": "lower_middle_income",
+        "BRA": "upper_middle_income",
+        "BWA": "upper_middle_income",
+        "COL": "upper_middle_income",
+        "DZA": "upper_middle_income",
+        "EGY": "lower_middle_income",
+        "GTM": "lower_middle_income",
+        "HND": "lower_middle_income",
+        "IDN": "lower_middle_income",
+        "KAZ": "upper_middle_income",
+        "KEN": "low_income",
+        "MEX": "upper_middle_income",
+        "MYS": "upper_middle_income",
+        "NGA": "lower_middle_income",
+        "PAK": "lower_middle_income",
+        "THA": "upper_middle_income",
+        "ZAF": "upper_middle_income"
+      },
+      "2013": {
+        "BGD": "low_income",
+        "BOL": "lower_middle_income",
+        "BRA": "upper_middle_income",
+        "BWA": "upper_middle_income",
+        "COL": "upper_middle_income",
+        "DZA": "upper_middle_income",
+        "EGY": "lower_middle_income",
+        "GTM": "lower_middle_income",
+        "HND": "lower_middle_income",
+        "IDN": "lower_middle_income",
+        "KAZ": "upper_middle_income",
+        "KEN": "low_income",
+        "MEX": "upper_middle_income",
+        "MYS": "upper_middle_income",
+        "NGA": "lower_middle_income",
+        "PAK": "lower_middle_income",
+        "THA": "upper_middle_income",
+        "ZAF": "upper_middle_income"
+      },
+      "2014": {
+        "BGD": "low_income",
+        "BOL": "lower_middle_income",
+        "BRA": "upper_middle_income",
+        "BWA": "upper_middle_income",
+        "COL": "upper_middle_income",
+        "DZA": "upper_middle_income",
+        "EGY": "lower_middle_income",
+        "GTM": "lower_middle_income",
+        "HND": "lower_middle_income",
+        "IDN": "lower_middle_income",
+        "KAZ": "upper_middle_income",
+        "KEN": "low_income",
+        "MEX": "upper_middle_income",
+        "MYS": "upper_middle_income",
+        "NGA": "lower_middle_income",
+        "PAK": "lower_middle_income",
+        "THA": "upper_middle_income",
+        "ZAF": "upper_middle_income"
+      },
+      "2015": {
+        "BGD": "low_income",
+        "BOL": "lower_middle_income",
+        "BRA": "upper_middle_income",
+        "BWA": "upper_middle_income",
+        "COL": "upper_middle_income",
+        "DZA": "upper_middle_income",
+        "EGY": "lower_middle_income",
+        "GTM": "lower_middle_income",
+        "HND": "lower_middle_income",
+        "IDN": "lower_middle_income",
+        "KAZ": "upper_middle_income",
+        "KEN": "low_income",
+        "MEX": "upper_middle_income",
+        "MYS": "upper_middle_income",
+        "NGA": "lower_middle_income",
+        "PAK": "lower_middle_income",
+        "THA": "upper_middle_income",
+        "ZAF": "upper_middle_income"
+      },
+      "2016": {
+        "BGD": "lower_middle_income",
+        "BOL": "lower_middle_income",
+        "BRA": "upper_middle_income",
+        "BWA": "upper_middle_income",
+        "COL": "upper_middle_income",
+        "DZA": "upper_middle_income",
+        "EGY": "lower_middle_income",
+        "GTM": "lower_middle_income",
+        "HND": "lower_middle_income",
+        "IDN": "lower_middle_income",
+        "KAZ": "upper_middle_income",
+        "KEN": "lower_middle_income",
+        "MEX": "upper_middle_income",
+        "MYS": "upper_middle_income",
+        "NGA": "lower_middle_income",
+        "PAK": "lower_middle_income",
+        "THA": "upper_middle_income",
+        "ZAF": "upper_middle_income"
+      },
+      "2017": {
+        "BGD": "lower_middle_income",
+        "BOL": "lower_middle_income",
+        "BRA": "upper_middle_income",
+        "BWA": "upper_middle_income",
+        "COL": "upper_middle_income",
+        "DZA": "upper_middle_income",
+        "EGY": "lower_middle_income",
+        "GTM": "lower_middle_income",
+        "HND": "lower_middle_income",
+        "IDN": "lower_middle_income",
+        "KAZ": "upper_middle_income",
+        "KEN": "lower_middle_income",
+        "MEX": "upper_middle_income",
+        "MYS": "upper_middle_income",
+        "NGA": "lower_middle_income",
+        "PAK": "lower_middle_income",
+        "THA": "upper_middle_income",
+        "ZAF": "upper_middle_income"
+      },
+      "2018": {
+        "BGD": "lower_middle_income",
+        "BOL": "lower_middle_income",
+        "BRA": "upper_middle_income",
+        "BWA": "upper_middle_income",
+        "COL": "upper_middle_income",
+        "DZA": "upper_middle_income",
+        "EGY": "lower_middle_income",
+        "GTM": "lower_middle_income",
+        "HND": "lower_middle_income",
+        "IDN": "lower_middle_income",
+        "KAZ": "upper_middle_income",
+        "KEN": "lower_middle_income",
+        "MEX": "upper_middle_income",
+        "MYS": "upper_middle_income",
+        "NGA": "lower_middle_income",
+        "PAK": "lower_middle_income",
+        "THA": "upper_middle_income",
+        "ZAF": "upper_middle_income"
+      },
+      "2019": {
+        "BGD": "lower_middle_income",
+        "BOL": "lower_middle_income",
+        "BRA": "upper_middle_income",
+        "BWA": "upper_middle_income",
+        "COL": "upper_middle_income",
+        "DZA": "upper_middle_income",
+        "EGY": "lower_middle_income",
+        "GTM": "upper_middle_income",
+        "HND": "lower_middle_income",
+        "IDN": "lower_middle_income",
+        "KAZ": "upper_middle_income",
+        "KEN": "lower_middle_income",
+        "MEX": "upper_middle_income",
+        "MYS": "upper_middle_income",
+        "NGA": "lower_middle_income",
+        "PAK": "lower_middle_income",
+        "THA": "upper_middle_income",
+        "ZAF": "upper_middle_income"
+      },
+      "2020": {
+        "BGD": "lower_middle_income",
+        "BOL": "lower_middle_income",
+        "BRA": "upper_middle_income",
+        "BWA": "upper_middle_income",
+        "COL": "upper_middle_income",
+        "DZA": "upper_middle_income",
+        "EGY": "lower_middle_income",
+        "GTM": "upper_middle_income",
+        "HND": "lower_middle_income",
+        "IDN": "lower_middle_income",
+        "KAZ": "upper_middle_income",
+        "KEN": "lower_middle_income",
+        "MEX": "upper_middle_income",
+        "MYS": "upper_middle_income",
+        "NGA": "lower_middle_income",
+        "PAK": "lower_middle_income",
+        "THA": "upper_middle_income",
+        "ZAF": "upper_middle_income"
+      },
+      "2021": {
+        "BGD": "lower_middle_income",
+        "BOL": "lower_middle_income",
+        "BRA": "upper_middle_income",
+        "BWA": "upper_middle_income",
+        "COL": "upper_middle_income",
+        "DZA": "lower_middle_income",
+        "EGY": "lower_middle_income",
+        "GTM": "upper_middle_income",
+        "HND": "lower_middle_income",
+        "IDN": "upper_middle_income",
+        "KAZ": "upper_middle_income",
+        "KEN": "lower_middle_income",
+        "MEX": "upper_middle_income",
+        "MYS": "upper_middle_income",
+        "NGA": "lower_middle_income",
+        "PAK": "lower_middle_income",
+        "THA": "upper_middle_income",
+        "ZAF": "upper_middle_income"
+      },
+      "2022": {
+        "BGD": "lower_middle_income",
+        "BOL": "lower_middle_income",
+        "BRA": "upper_middle_income",
+        "BWA": "upper_middle_income",
+        "COL": "upper_middle_income",
+        "DZA": "lower_middle_income",
+        "EGY": "lower_middle_income",
+        "GTM": "upper_middle_income",
+        "HND": "lower_middle_income",
+        "IDN": "lower_middle_income",
+        "KAZ": "upper_middle_income",
+        "KEN": "lower_middle_income",
+        "MEX": "upper_middle_income",
+        "MYS": "upper_middle_income",
+        "NGA": "lower_middle_income",
+        "PAK": "lower_middle_income",
+        "THA": "upper_middle_income",
+        "ZAF": "upper_middle_income"
+      },
+      "2023": {
+        "BGD": "lower_middle_income",
+        "BOL": "lower_middle_income",
+        "BRA": "upper_middle_income",
+        "BWA": "upper_middle_income",
+        "COL": "upper_middle_income",
+        "DZA": "lower_middle_income",
+        "EGY": "lower_middle_income",
+        "GTM": "upper_middle_income",
+        "HND": "lower_middle_income",
+        "IDN": "lower_middle_income",
+        "KAZ": "upper_middle_income",
+        "KEN": "lower_middle_income",
+        "MEX": "upper_middle_income",
+        "MYS": "upper_middle_income",
+        "NGA": "lower_middle_income",
+        "PAK": "lower_middle_income",
+        "THA": "upper_middle_income",
+        "ZAF": "upper_middle_income"
+      },
+      "2024": {
+        "BGD": "lower_middle_income",
+        "BOL": "lower_middle_income",
+        "BRA": "upper_middle_income",
+        "BWA": "upper_middle_income",
+        "COL": "upper_middle_income",
+        "DZA": "lower_middle_income",
+        "EGY": "lower_middle_income",
+        "GTM": "upper_middle_income",
+        "HND": "lower_middle_income",
+        "IDN": "upper_middle_income",
+        "KAZ": "upper_middle_income",
+        "KEN": "lower_middle_income",
+        "MEX": "upper_middle_income",
+        "MYS": "upper_middle_income",
+        "NGA": "lower_middle_income",
+        "PAK": "lower_middle_income",
+        "THA": "upper_middle_income",
+        "ZAF": "upper_middle_income"
+      },
+      "2025": {
+        "BGD": "lower_middle_income",
+        "BOL": "lower_middle_income",
+        "BRA": "upper_middle_income",
+        "BWA": "upper_middle_income",
+        "COL": "upper_middle_income",
+        "DZA": "upper_middle_income",
+        "EGY": "lower_middle_income",
+        "GTM": "upper_middle_income",
+        "HND": "lower_middle_income",
+        "IDN": "upper_middle_income",
+        "KAZ": "upper_middle_income",
+        "KEN": "lower_middle_income",
+        "MEX": "upper_middle_income",
+        "MYS": "upper_middle_income",
+        "NGA": "lower_middle_income",
+        "PAK": "lower_middle_income",
+        "THA": "upper_middle_income",
+        "ZAF": "upper_middle_income"
+      }
+    },
+    "baseline_indicators": {
+      "population": {
+        "BGD": {
+          "2012": "155070101",
+          "2013": "156532141",
+          "2014": "157964929"
+        },
+        "BOL": {
+          "2012": "10515807",
+          "2013": "10682608",
+          "2014": "10848888"
+        },
+        "BRA": {
+          "2012": "196876111",
+          "2013": "198478299",
+          "2014": "200085127"
+        },
+        "BWA": {
+          "2012": "2108617",
+          "2013": "2140682",
+          "2014": "2172044"
+        },
+        "COL": {
+          "2012": "45715810",
+          "2013": "46151584",
+          "2014": "46565429"
+        },
+        "DZA": {
+          "2012": "37646166",
+          "2013": "38414171",
+          "2014": "39205031"
+        },
+        "EGY": {
+          "2012": "93161001",
+          "2013": "95333553",
+          "2014": "97528654"
+        },
+        "GTM": {
+          "2012": "15089647",
+          "2013": "15387337",
+          "2014": "15681725"
+        },
+        "HND": {
+          "2012": "8715076",
+          "2013": "8889278",
+          "2014": "9063122"
+        },
+        "IDN": {
+          "2012": "252698525",
+          "2013": "255852467",
+          "2014": "258877399"
+        },
+        "KAZ": {
+          "2012": "17306106",
+          "2013": "17556502",
+          "2014": "17816285"
+        },
+        "KEN": {
+          "2012": "43888303",
+          "2013": "44986791",
+          "2014": "46051440"
+        },
+        "MEX": {
+          "2012": "116818208",
+          "2013": "118343573",
+          "2014": "119784261"
+        },
+        "MYS": {
+          "2012": "29662831",
+          "2013": "30174265",
+          "2014": "30696137"
+        },
+        "NGA": {
+          "2012": "176200625",
+          "2013": "181049443",
+          "2014": "185896915"
+        },
+        "PAK": {
+          "2012": "207667125",
+          "2013": "211073978",
+          "2014": "214264647"
+        },
+        "THA": {
+          "2012": "69436098",
+          "2013": "69845114",
+          "2014": "70216367"
+        },
+        "ZAF": {
+          "2012": "53782567",
+          "2013": "54678791",
+          "2014": "55594838"
+        }
+      },
+      "real_gdp_per_capita_ppp": {
+        "BGD": {
+          "2012": "4592.04840919812",
+          "2013": "4822.72621378266",
+          "2014": "5068.63965672741"
+        },
+        "BOL": {
+          "2012": "9884.46163594645",
+          "2013": "10391.3833756917",
+          "2014": "10790.8472887528"
+        },
+        "BRA": {
+          "2012": "18832.2195527075",
+          "2013": "19241.5059815726",
+          "2014": "19183.172744636"
+        },
+        "BWA": {
+          "2012": "14957.6189142932",
+          "2013": "16369.4252971454",
+          "2014": "17052.1924105361"
+        },
+        "COL": {
+          "2012": "15279.4790008058",
+          "2013": "15912.2471293239",
+          "2014": "16480.3631474161"
+        },
+        "DZA": {
+          "2012": "14697.5396133853",
+          "2013": "14778.1914257233",
+          "2014": "15073.7629403565"
+        },
+        "EGY": {
+          "2012": "13076.8052394876",
+          "2013": "13058.0748238237",
+          "2014": "13136.3656298099"
+        },
+        "GTM": {
+          "2012": "10126.8330566224",
+          "2013": "10297.8392994827",
+          "2014": "10553.563988977"
+        },
+        "HND": {
+          "2012": "5600.6077605497",
+          "2013": "5644.13384802045",
+          "2014": "5705.16246265484"
+        },
+        "IDN": {
+          "2012": "9708.61182531081",
+          "2013": "10121.8141535043",
+          "2014": "10504.3869411088"
+        },
+        "KAZ": {
+          "2012": "28881.2417563728",
+          "2013": "30177.4887221736",
+          "2014": "30986.4379168995"
+        },
+        "KEN": {
+          "2012": "4387.93790075409",
+          "2013": "4443.371215682",
+          "2014": "4558.55155266374"
+        },
+        "MEX": {
+          "2012": "20898.935720908",
+          "2013": "20805.3480406564",
+          "2014": "21069.7661653886"
+        },
+        "MYS": {
+          "2012": "25006.3587781537",
+          "2013": "25736.3525554142",
+          "2014": "26818.4317281659"
+        },
+        "NGA": {
+          "2012": "8265.90551181051",
+          "2013": "8581.20782264031",
+          "2014": "8884.77428628672"
+        },
+        "PAK": {
+          "2012": "4292.02110293486",
+          "2013": "4407.14705841377",
+          "2014": "4520.23463399286"
+        },
+        "THA": {
+          "2012": "17871.5786477565",
+          "2013": "18244.4071505088",
+          "2014": "18326.604873747"
+        },
+        "ZAF": {
+          "2012": "14563.7624041032",
+          "2013": "14681.096638957",
+          "2014": "14643.3384782936"
+        }
+      }
+    }
+  },
+  "openalex": {
+    "preflight_at_utc": "2026-12-12T17:51:21.702557+00:00",
+    "budget_before": {
+      "daily_budget_usd": 1,
+      "daily_used_usd": 0.3646,
+      "daily_remaining_usd": 0.6354,
+      "prepaid_balance_usd": 0,
+      "resets_at": "2026-12-13T00:00:00.000Z",
+      "per_second_limits": {
+        "all_requests": 30,
+        "searches_with_more_than_5_boolean_operators": 2,
+        "filters_with_more_than_10_topic_or_concept_ids": 1,
+        "semantic_search": 1,
+        "docs": "https://help.openalex.org/api/authentication/#rate-limits"
+      },
+      "endpoint_costs_usd": {
+        "singleton": 0,
+        "list": 0.0001,
+        "search": 0.001,
+        "search_rerank": 0.002,
+        "rerank_extra": 0.001,
+        "content": 0.01,
+        "semantic": 0.001,
+        "text": 0.01
+      }
+    },
+    "budget_after": {
+      "daily_budget_usd": 1,
+      "daily_used_usd": 0.3664,
+      "daily_remaining_usd": 0.6336,
+      "prepaid_balance_usd": 0,
+      "resets_at": "2026-12-13T00:00:00.000Z",
+      "per_second_limits": {
+        "all_requests": 30,
+        "searches_with_more_than_5_boolean_operators": 2,
+        "filters_with_more_than_10_topic_or_concept_ids": 1,
+        "semantic_search": 1,
+        "docs": "https://help.openalex.org/api/authentication/#rate-limits"
+      },
+      "endpoint_costs_usd": {
+        "singleton": 0,
+        "list": 0.0001,
+        "search": 0.001,
+        "search_rerank": 0.002,
+        "rerank_extra": 0.001,
+        "content": 0.01,
+        "semantic": 0.001,
+        "text": 0.01
+      }
+    },
+    "nominal_grouped_query_cost_usd": "0.0001",
+    "reserve_usd": "0.01",
+    "cash_spent_usd": 0,
+    "worst_case_successful_list_calls_planned": 26,
+    "worst_case_nominal_usage_usd": "0.0026",
+    "estimated_active_seconds_without_retries": [
+      20,
+      90
+    ],
+    "duration_seconds": 16.48,
+    "new_successful_list_calls": 18,
+    "cache_hits": 0,
+    "observed_account_usage_change_usd": "0.0018",
+    "archived_baseline_path": "data/processed/baseline_publication_counts.csv",
+    "archived_baseline_sha256": "9427d266fe012356ec1541a5ed0f5d024fedbe4cfa6814486e83fe59056ea8ce",
+    "refreshed_2013_2014_for_all_countries": false,
+    "overlap_checks": [
+      {
+        "iso2": "KE",
+        "year": 2013,
+        "archived_total": 3274,
+        "new_total": 3274,
+        "difference": 0
+      },
+      {
+        "iso2": "KE",
+        "year": 2014,
+        "archived_total": 4149,
+        "new_total": 4149,
+        "difference": 0
+      },
+      {
+        "iso2": "ID",
+        "year": 2013,
+        "archived_total": 32975,
+        "new_total": 32975,
+        "difference": 0
+      },
+      {
+        "iso2": "ID",
+        "year": 2014,
+        "archived_total": 40784,
+        "new_total": 40784,
+        "difference": 0
+      },
+      {
+        "iso2": "CO",
+        "year": 2013,
+        "archived_total": 17356,
+        "new_total": 17356,
+        "difference": 0
+      },
+      {
+        "iso2": "CO",
+        "year": 2014,
+        "archived_total": 18306,
+        "new_total": 18306,
+        "difference": 0
+      }
+    ],
+    "queries": [
+      {
+        "iso2": "NG",
+        "parameters": {
+          "filter": "publication_year:2012,type:article|conference-paper,is_retracted:false,authorships.countries:NG",
+          "group_by": "publication_year",
+          "per_page": 100
+        },
+        "cache_hit": false,
+        "retrieved_at_utc": "2026-12-12T17:51:23.510371+00:00",
+        "annual_counts": {
+          "2012": 9346
+        },
+        "eligible_records_in_grouped_query": 9346
+      },
+      {
+        "iso2": "EG",
+        "parameters": {
+          "filter": "publication_year:2012,type:article|conference-paper,is_retracted:false,authorships.countries:EG",
+          "group_by": "publication_year",
+          "per_page": 100
+        },
+        "cache_hit": false,
+        "retrieved_at_utc": "2026-12-12T17:51:24.279520+00:00",
+        "annual_counts": {
+          "2012": 15468
+        },
+        "eligible_records_in_grouped_query": 15468
+      },
+      {
+        "iso2": "KE",
+        "parameters": {
+          "filter": "publication_year:2012-2014,type:article|conference-paper,is_retracted:false,authorships.countries:KE",
+          "group_by": "publication_year",
+          "per_page": 100
+        },
+        "cache_hit": false,
+        "retrieved_at_utc": "2026-12-12T17:51:25.056242+00:00",
+        "annual_counts": {
+          "2012": 2754,
+          "2013": 3274,
+          "2014": 4149
+        },
+        "eligible_records_in_grouped_query": 10177
+      },
+      {
+        "iso2": "ZA",
+        "parameters": {
+          "filter": "publication_year:2012,type:article|conference-paper,is_retracted:false,authorships.countries:ZA",
+          "group_by": "publication_year",
+          "per_page": 100
+        },
+        "cache_hit": false,
+        "retrieved_at_utc": "2026-12-12T17:51:25.870854+00:00",
+        "annual_counts": {
+          "2012": 18678
+        },
+        "eligible_records_in_grouped_query": 18678
+      },
+      {
+        "iso2": "DZ",
+        "parameters": {
+          "filter": "publication_year:2012-2014,type:article|conference-paper,is_retracted:false,authorships.countries:DZ",
+          "group_by": "publication_year",
+          "per_page": 100
+        },
+        "cache_hit": false,
+        "retrieved_at_utc": "2026-12-12T17:51:26.771190+00:00",
+        "annual_counts": {
+          "2012": 7461,
+          "2013": 9072,
+          "2014": 10727
+        },
+        "eligible_records_in_grouped_query": 27260
+      },
+      {
+        "iso2": "BW",
+        "parameters": {
+          "filter": "publication_year:2012-2014,type:article|conference-paper,is_retracted:false,authorships.countries:BW",
+          "group_by": "publication_year",
+          "per_page": 100
+        },
+        "cache_hit": false,
+        "retrieved_at_utc": "2026-12-12T17:51:27.847806+00:00",
+        "annual_counts": {
+          "2012": 417,
+          "2013": 543,
+          "2014": 560
+        },
+        "eligible_records_in_grouped_query": 1520
+      },
+      {
+        "iso2": "PK",
+        "parameters": {
+          "filter": "publication_year:2012,type:article|conference-paper,is_retracted:false,authorships.countries:PK",
+          "group_by": "publication_year",
+          "per_page": 100
+        },
+        "cache_hit": false,
+        "retrieved_at_utc": "2026-12-12T17:51:28.905619+00:00",
+        "annual_counts": {
+          "2012": 9514
+        },
+        "eligible_records_in_grouped_query": 9514
+      },
+      {
+        "iso2": "ID",
+        "parameters": {
+          "filter": "publication_year:2012-2014,type:article|conference-paper,is_retracted:false,authorships.countries:ID",
+          "group_by": "publication_year",
+          "per_page": 100
+        },
+        "cache_hit": false,
+        "retrieved_at_utc": "2026-12-12T17:51:29.663204+00:00",
+        "annual_counts": {
+          "2012": 24194,
+          "2013": 32975,
+          "2014": 40784
+        },
+        "eligible_records_in_grouped_query": 97953
+      },
+      {
+        "iso2": "BD",
+        "parameters": {
+          "filter": "publication_year:2012,type:article|conference-paper,is_retracted:false,authorships.countries:BD",
+          "group_by": "publication_year",
+          "per_page": 100
+        },
+        "cache_hit": false,
+        "retrieved_at_utc": "2026-12-12T17:51:30.448089+00:00",
+        "annual_counts": {
+          "2012": 5489
+        },
+        "eligible_records_in_grouped_query": 5489
+      },
+      {
+        "iso2": "MY",
+        "parameters": {
+          "filter": "publication_year:2012,type:article|conference-paper,is_retracted:false,authorships.countries:MY",
+          "group_by": "publication_year",
+          "per_page": 100
+        },
+        "cache_hit": false,
+        "retrieved_at_utc": "2026-12-12T17:51:31.283111+00:00",
+        "annual_counts": {
+          "2012": 23538
+        },
+        "eligible_records_in_grouped_query": 23538
+      },
+      {
+        "iso2": "TH",
+        "parameters": {
+          "filter": "publication_year:2012-2014,type:article|conference-paper,is_retracted:false,authorships.countries:TH",
+          "group_by": "publication_year",
+          "per_page": 100
+        },
+        "cache_hit": false,
+        "retrieved_at_utc": "2026-12-12T17:51:32.182738+00:00",
+        "annual_counts": {
+          "2012": 14386,
+          "2013": 16391,
+          "2014": 18228
+        },
+        "eligible_records_in_grouped_query": 49005
+      },
+      {
+        "iso2": "KZ",
+        "parameters": {
+          "filter": "publication_year:2012-2014,type:article|conference-paper,is_retracted:false,authorships.countries:KZ",
+          "group_by": "publication_year",
+          "per_page": 100
+        },
+        "cache_hit": false,
+        "retrieved_at_utc": "2026-12-12T17:51:33.005685+00:00",
+        "annual_counts": {
+          "2012": 1110,
+          "2013": 1651,
+          "2014": 2234
+        },
+        "eligible_records_in_grouped_query": 4995
+      },
+      {
+        "iso2": "BO",
+        "parameters": {
+          "filter": "publication_year:2012-2014,type:article|conference-paper,is_retracted:false,authorships.countries:BO",
+          "group_by": "publication_year",
+          "per_page": 100
+        },
+        "cache_hit": false,
+        "retrieved_at_utc": "2026-12-12T17:51:33.864098+00:00",
+        "annual_counts": {
+          "2012": 430,
+          "2013": 535,
+          "2014": 602
+        },
+        "eligible_records_in_grouped_query": 1567
+      },
+      {
+        "iso2": "GT",
+        "parameters": {
+          "filter": "publication_year:2012-2014,type:article|conference-paper,is_retracted:false,authorships.countries:GT",
+          "group_by": "publication_year",
+          "per_page": 100
+        },
+        "cache_hit": false,
+        "retrieved_at_utc": "2026-12-12T17:51:34.602854+00:00",
+        "annual_counts": {
+          "2012": 239,
+          "2013": 273,
+          "2014": 314
+        },
+        "eligible_records_in_grouped_query": 826
+      },
+      {
+        "iso2": "HN",
+        "parameters": {
+          "filter": "publication_year:2012-2014,type:article|conference-paper,is_retracted:false,authorships.countries:HN",
+          "group_by": "publication_year",
+          "per_page": 100
+        },
+        "cache_hit": false,
+        "retrieved_at_utc": "2026-12-12T17:51:35.368664+00:00",
+        "annual_counts": {
+          "2012": 320,
+          "2013": 171,
+          "2014": 241
+        },
+        "eligible_records_in_grouped_query": 732
+      },
+      {
+        "iso2": "BR",
+        "parameters": {
+          "filter": "publication_year:2012,type:article|conference-paper,is_retracted:false,authorships.countries:BR",
+          "group_by": "publication_year",
+          "per_page": 100
+        },
+        "cache_hit": false,
+        "retrieved_at_utc": "2026-12-12T17:51:36.188016+00:00",
+        "annual_counts": {
+          "2012": 106601
+        },
+        "eligible_records_in_grouped_query": 106601
+      },
+      {
+        "iso2": "CO",
+        "parameters": {
+          "filter": "publication_year:2012-2014,type:article|conference-paper,is_retracted:false,authorships.countries:CO",
+          "group_by": "publication_year",
+          "per_page": 100
+        },
+        "cache_hit": false,
+        "retrieved_at_utc": "2026-12-12T17:51:37.035332+00:00",
+        "annual_counts": {
+          "2012": 15348,
+          "2013": 17356,
+          "2014": 18306
+        },
+        "eligible_records_in_grouped_query": 51010
+      },
+      {
+        "iso2": "MX",
+        "parameters": {
+          "filter": "publication_year:2012,type:article|conference-paper,is_retracted:false,authorships.countries:MX",
+          "group_by": "publication_year",
+          "per_page": 100
+        },
+        "cache_hit": false,
+        "retrieved_at_utc": "2026-12-12T17:51:37.956825+00:00",
+        "annual_counts": {
+          "2012": 24722
+        },
+        "eligible_records_in_grouped_query": 24722
+      }
+    ]
+  }
+}

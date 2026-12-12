@@ -1,6 +1,5 @@
 """Local OpenAlex caching and an authenticated free-budget guard."""
 
-import csv
 import fcntl
 import gzip
 import hashlib
@@ -10,6 +9,7 @@ import time
 from contextlib import contextmanager
 from datetime import datetime, timezone
 from decimal import Decimal
+from fractions import Fraction
 from pathlib import Path
 
 import httpx
@@ -19,15 +19,8 @@ from dotenv import load_dotenv
 ROOT = Path(__file__).resolve().parents[1]
 BASE_URL = "https://api.openalex.org"
 CACHE = ROOT / "data/raw/openalex"
-REPORTS = ROOT / "outputs/reports"
 CONFIG = yaml.safe_load((ROOT / "config/research_config.yaml").read_text())
 RESERVE = Decimal(CONFIG["openalex"]["daily_reserve_usd"])
-PAGE_SIZE = CONFIG["openalex"]["page_size"]
-WORK_FIELDS = (
-    "id", "doi", "display_name", "publication_year", "publication_date", "type",
-    "authorships", "topics", "primary_topic", "is_authors_truncated",
-    "countries_distinct_count",
-)
 
 
 class OpenAlexError(RuntimeError):
@@ -80,7 +73,7 @@ class OpenAlex:
         self.minimum_interval = 1 / CONFIG["openalex"]["requests_per_second"]
         self.last_request = 0.0
 
-        headers = {"Accept": "application/json", "User-Agent": "global-south-ai-research/0.1"}
+        headers = {"Accept": "application/json", "User-Agent": "global-south-scientific-research/0.1"}
         if self.key:
             headers["Authorization"] = f"Bearer {self.key}"
         self.http = httpx.Client(
@@ -203,19 +196,6 @@ class OpenAlex:
         return entry
 
 
-def country_codes():
-    with (ROOT / "config/countries.csv").open(newline="") as stream:
-        return [row["iso2"] for row in csv.DictReader(stream)]
-
-
-def collection_years(sensitivity=False):
-    if sensitivity:
-        year = CONFIG["sensitivity_year"]
-        return range(year, year + 1)
-    start, end = CONFIG["study_years"]
-    return range(start, end + 1)
-
-
 def work_filter(year_start, year_end, countries=(), ai=None, types=None):
     year = str(year_start) if year_start == year_end else f"{year_start}-{year_end}"
     types = CONFIG["publication_types"] if types is None else types
@@ -245,7 +225,8 @@ def unpack_year_counts(entry, years):
     groups = result["group_by"]
     counts = {int(group["key"]): group["count"] for group in groups}
     if (
-        len(counts) != len(groups)
+        result["meta"].get("timed_out")
+        or len(counts) != len(groups)
         or counts.keys() - set(years)
         or any(type(count) is not int or count < 0 for count in counts.values())
         or sum(counts.values()) != result["meta"]["count"]
@@ -254,14 +235,18 @@ def unpack_year_counts(entry, years):
     return {year: counts.get(year, 0) for year in years}
 
 
-def work_page_params(year, countries, cursor):
-    params = {
-        "filter": work_filter(year, year, countries, "expanded"),
-        "per_page": PAGE_SIZE,
-        "select": ",".join(WORK_FIELDS),
-        # "openalex" is the live API's sortable alias for the unique work ID.
-        "sort": "openalex:asc",
-    }
-    if cursor is not None:
-        params["cursor"] = cursor
-    return params
+def parse_country_buckets(response):
+    groups = response["group_by"]
+    buckets = {int(group["key"]): group["count"] for group in groups}
+    if (
+        response["meta"].get("timed_out")
+        or len(buckets) != len(groups)
+        or any(k <= 0 or type(value) is not int or value <= 0 for k, value in buckets.items())
+        or sum(buckets.values()) != response["meta"]["count"]
+    ):
+        raise OpenAlexError("The fractional denominator query returned incomplete or invalid country-count buckets.")
+    return buckets
+
+
+def fractional_total(buckets):
+    return sum((Fraction(number, k) for k, number in buckets.items()), Fraction(0))

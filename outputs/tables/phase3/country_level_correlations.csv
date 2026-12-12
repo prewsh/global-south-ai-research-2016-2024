@@ -1,4 +1,0 @@
-x,y,countries,spearman_rho,permutation_p,ci_low,ci_high,usable_bootstraps
-change_ai_national_share_pct,change_inclusive_leadership_pct,12,-0.22377622377622375,0.48538,-0.8043478260869565,0.4729434587663961,9999
-ai_cagr_pct,change_ai_national_share_pct,12,0.5174825174825175,0.08949,-0.10548484848484845,0.935483870967742,9999
-ai_cagr_pct,change_inclusive_leadership_pct,12,0.14685314685314688,0.64816,-0.5177304964539007,0.7407885745524115,9999
