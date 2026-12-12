@@ -46,9 +46,16 @@ This is the single dated record of research activity, decisions and evidence for
 - **12:03 WAT.** Checked 2021 against the grouped count: 31,632 distinct works across 317 list pages. Complete authorship lists retrieved for 2 initially truncated records.
 - **12:15 WAT.** Checked 2022 against the grouped count: 33,303 distinct works across 334 list pages. Complete authorship lists retrieved for 3 initially truncated records.
 - **12:27 WAT.** Checked 2023 against the grouped count: 40,842 distinct works across 409 list pages. Complete authorship lists retrieved for 3 initially truncated records.
+- **12:43 WAT.** Checked 2024 against the grouped count: 50,583 distinct works across 506 list pages. Complete authorship lists retrieved for 11 initially truncated records.
+
+### Download complete
+
+- **12:43 WAT.** Completed the expanded OpenAlex collection for all 12 countries and all nine years from 2016 through 2024. The nine local compressed JSONL files contain 264,298 works from 2,647 list pages. Each file matched its expected row count and stored checksum. The work IDs were unique across years. Full authorship lists were recovered for 25 works that OpenAlex initially truncated. [Completed extraction manifest](../outputs/reports/extraction_manifest.json)
+- The final account check showed $0.2691 used from the free daily allowance, $0.7309 still available and a $0.00 prepaid balance. Total cash spent was $0.00.
+- The local files are named `works_2016.jsonl.gz` through `works_2024.jsonl.gz` in `data/raw/openalex/`. The repository tracks the collection code, source provenance, and manifest.
 
 ### Remaining research work
 
-1. Finish and reconcile all nine years of the OpenAlex download. Run `make counts` to confirm the aggregate inputs.
+1. Confirm the aggregate inputs for growth and specialization and reconcile the extracted AI records by country and year.
 2. Finish baseline peer comparisons, validate affiliations and publication eligibility, and build the analytical datasets.
 3. Run all four analyses and robustness checks. Generate tables, figures and a findings report that cites the outputs.

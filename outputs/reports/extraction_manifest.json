@@ -1,7 +1,7 @@
 {
   "preflight_generated_at_utc": "2026-12-12T10:25:29.962972+00:00",
   "starting_daily_remaining_usd": 0.9954,
-  "state": "in_progress",
+  "state": "complete",
   "partitions": {
     "2016": {
       "records": 14872,
@@ -58,6 +58,40 @@
       "hydrated_authorships": 3,
       "filename": "works_2023.jsonl.gz",
       "uncompressed_sha256": "da6e9ec307cff318e6e7757e8dfc548725b7dcaf7d083ea74d1059d23ecb4e4e"
+    },
+    "2024": {
+      "records": 50583,
+      "list_pages": 506,
+      "hydrated_authorships": 11,
+      "filename": "works_2024.jsonl.gz",
+      "uncompressed_sha256": "ab60242c39058a932810e29c2b5cbde49f76e897f13ea0ed619f74885f5da67f"
     }
-  }
+  },
+  "finished_at_utc": "2026-12-12T11:43:34.785128+00:00",
+  "final_allowance_check": {
+    "checked_at_utc": "2026-12-12T11:43:50.032433+00:00",
+    "daily_budget_usd": 1,
+    "daily_used_usd": 0.2691,
+    "daily_remaining_usd": 0.7309,
+    "prepaid_balance_usd": 0,
+    "resets_at": "2026-12-13T00:00:00.000Z",
+    "per_second_limits": {
+      "all_requests": 30,
+      "searches_with_more_than_5_boolean_operators": 2,
+      "filters_with_more_than_10_topic_or_concept_ids": 1,
+      "semantic_search": 1,
+      "docs": "https://help.openalex.org/api/authentication/#rate-limits"
+    },
+    "endpoint_costs_usd": {
+      "singleton": 0,
+      "list": 0.0001,
+      "search": 0.001,
+      "search_rerank": 0.002,
+      "rerank_extra": 0.001,
+      "content": 0.01,
+      "semantic": 0.001,
+      "text": 0.01
+    }
+  },
+  "cash_spend_usd": "0.00"
 }
