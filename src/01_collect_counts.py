@@ -42,6 +42,7 @@ def preflight(client, anonymous):
         valid = (
             len(records) == min(PAGE_SIZE, counts[year])
             and all(set(WORK_FIELDS).issubset(work) for work in records)
+            and [work["id"] for work in records] == sorted({work["id"] for work in records})
             and all(work["publication_year"] == year for work in records)
             and all(work["type"] in CONFIG["publication_types"] for work in records)
             and all(isinstance(work["authorships"], list) for work in records)
@@ -164,8 +165,7 @@ def main():
     flags = parser.parse_args()
     anonymous = flags.command in {"scout", "scout-counts"}
     try:
-        with exclusive_run():
-            client = OpenAlex(anonymous=anonymous)
+        with exclusive_run(), OpenAlex(anonymous=anonymous) as client:
             if flags.command in {"scout-counts", "counts"}:
                 counts(client, anonymous)
             else:

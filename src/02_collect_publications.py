@@ -59,6 +59,10 @@ def collect_year(database, client, year, countries, expected, snapshot):
             for work in records
         ):
             raise OpenAlexError(f"OpenAlex returned a work outside the planned {year} partition.")
+        ids = [work["id"] for work in records]
+        last = database.execute("SELECT id FROM works ORDER BY id DESC LIMIT 1").fetchone()
+        if ids != sorted(set(ids)) or (ids and last and ids[0] <= last[0]):
+            raise OpenAlexError(f"OpenAlex IDs did not advance strictly in the {year} partition.")
         try:
             with database:
                 database.executemany(
@@ -157,8 +161,8 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.parse_args()
     try:
-        with exclusive_run():
-            run(OpenAlex())
+        with exclusive_run(), OpenAlex() as client:
+            run(client)
     except OpenAlexError as error:
         parser.exit(1, f"{error}\n")
 

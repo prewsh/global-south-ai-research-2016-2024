@@ -28,7 +28,13 @@ This is the single dated record of research activity, decisions and evidence for
 ### Authenticated preflight and collection start
 
 - At 11:21 WAT, the supplied local OpenAlex key authenticated successfully. The live account limit was $1.00 per day, with $1.00 available at the start and a $0.00 prepaid balance. The 2016 and 2024 pilots returned 100 works each. The 12-country count remained 264,298 works. The projected 2,656 list requests would use up to $0.2656 of the free allowance, with an estimated 215 minutes of active collection and about 191 MB of compressed response cache. The pilots used $0.0003 of the daily allowance. Cash spent is $0. [Authenticated preflight](../outputs/reports/openalex_preflight.json)
-- Started work-level collection at 11:22 WAT. The collector fetches one year at a time, saves each page and cursor locally, and checks each year's distinct work count against the preflight. The first checkpoint confirmed that the collector could continue past the first page. This section will record verified partitions and any differences found.
+- Started work-level collection at 11:22 WAT. The collector fetches one year at a time, saves each page and cursor locally, and checks each year's distinct work count against the preflight. The first checkpoint confirmed that the collector could continue past the first page.
+
+### Pagination correction
+
+- The first pass stopped after 3,900 distinct works from 2016 when a date-sorted OpenAlex page repeated a work ID with the same publication date. The raw pages and checkpoint from that pass are preserved locally for diagnosis, excluded from the active collection, and retained outside Git.
+- The live API accepts `sort=openalex:asc`, which orders by unique OpenAlex ID. Both authenticated 100-work pilots passed with the new order. The collector now checks that IDs strictly increase within and across pages. It also reuses the network connection while still checking the current free allowance before every uncached data request.
+- Restarted the 2016 partition with the validated order at 11:25 WAT. The revised pilot estimated 75 minutes of active collection. OpenAlex showed $0.9954 of free allowance remaining after the new preflight. The count stayed at 264,298. Cash spent remained $0. [Updated preflight](../outputs/reports/openalex_preflight.json)
 
 ### Remaining research work
 

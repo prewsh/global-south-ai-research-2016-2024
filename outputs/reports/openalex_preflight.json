@@ -1,10 +1,10 @@
 {
-  "generated_at_utc": "2026-12-12T10:21:55.741837+00:00",
+  "generated_at_utc": "2026-12-12T10:25:29.962972+00:00",
   "mode": "authenticated",
   "allowance_before_queries": {
     "daily_budget_usd": 1,
-    "daily_used_usd": 0,
-    "daily_remaining_usd": 1,
+    "daily_used_usd": 0.0045,
+    "daily_remaining_usd": 0.9955,
     "prepaid_balance_usd": 0,
     "resets_at": "2026-12-13T00:00:00.000Z",
     "per_second_limits": {
@@ -49,7 +49,7 @@
     "filter": "publication_year:2016,type:article|conference-paper,is_retracted:false,authorships.countries:NG|EG|KE|ZA|PK|ID|VN|BD|MY|BR|CO|MX,topics.subfield.id:1702|1707",
     "per_page": 100,
     "select": "id,doi,display_name,publication_year,publication_date,type,authorships,topics,primary_topic,is_authors_truncated,countries_distinct_count",
-    "sort": "publication_date:asc",
+    "sort": "openalex:asc",
     "cursor": "*"
   },
   "eligible_unique_works": 264298,
@@ -67,19 +67,19 @@
   "pilots": [
     {
       "year": 2016,
-      "retrieved_at_utc": "2026-12-12T10:21:51.505731+00:00",
+      "retrieved_at_utc": "2026-12-12T10:25:05.475042+00:00",
       "records": 100,
-      "compressed_entry_bytes": 60364,
-      "runtime_seconds": 5.598,
-      "reported_database_ms": 108
+      "compressed_entry_bytes": 57942,
+      "runtime_seconds": 1.692,
+      "reported_database_ms": 259
     },
     {
       "year": 2024,
-      "retrieved_at_utc": "2026-12-12T10:21:55.678718+00:00",
+      "retrieved_at_utc": "2026-12-12T10:25:29.920237+00:00",
       "records": 100,
-      "compressed_entry_bytes": 83646,
-      "runtime_seconds": 4.126,
-      "reported_database_ms": 124
+      "compressed_entry_bytes": 55431,
+      "runtime_seconds": 1.695,
+      "reported_database_ms": 212
     }
   ],
   "planned_list_pages": 2647,
@@ -87,15 +87,15 @@
   "planned_authentication_checks_up_to": 2656,
   "estimated_list_usage_usd": "0.2656",
   "estimated_cash_spend_usd": "0.00",
-  "estimated_active_collection_minutes": 215.2,
+  "estimated_active_collection_minutes": 75.0,
   "new_account_pacing": "First $1 is capped at $0.10 per five minutes by OpenAlex.",
-  "estimated_compressed_cache_bytes": 190597235,
-  "available_local_disk_bytes": 25099255808,
+  "estimated_compressed_cache_bytes": 150049166,
+  "available_local_disk_bytes": 25069498368,
   "estimate_excludes": "Reset waits, retries, singleton requests, and derived datasets.",
   "allowance_after_queries": {
     "daily_budget_usd": 1,
-    "daily_used_usd": 0.0003,
-    "daily_remaining_usd": 0.9997,
+    "daily_used_usd": 0.0046,
+    "daily_remaining_usd": 0.9954,
     "prepaid_balance_usd": 0,
     "resets_at": "2026-12-13T00:00:00.000Z",
     "per_second_limits": {

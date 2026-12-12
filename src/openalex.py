@@ -10,10 +10,8 @@ from contextlib import contextmanager
 from datetime import datetime, timezone
 from decimal import Decimal
 from pathlib import Path
-from urllib.error import HTTPError, URLError
-from urllib.parse import urlencode
-from urllib.request import Request, urlopen
 
+import httpx
 import yaml
 from dotenv import load_dotenv
 
@@ -66,39 +64,59 @@ class OpenAlex:
         self.minimum_interval = 1 / CONFIG["openalex"]["requests_per_second"]
         self.last_request = 0.0
 
-    def request(self, path, params=None, *, before_attempt=None):
-        query = f"?{urlencode(params)}" if params else ""
         headers = {"Accept": "application/json", "User-Agent": "global-south-ai-research/0.1"}
         if self.key:
             headers["Authorization"] = f"Bearer {self.key}"
-        request = Request(f"{BASE_URL}{path}{query}", headers=headers)
+        self.http = httpx.Client(
+            base_url=BASE_URL, headers=headers, timeout=35.0, follow_redirects=False
+        )
+
+    def __enter__(self):
+        return self
+
+    def __exit__(self, *exc):
+        self.http.close()
+
+    def request(self, path, params=None, *, before_attempt=None):
         for attempt in range(4):
             if before_attempt:
                 before_attempt()
             time.sleep(max(0, self.minimum_interval - (time.monotonic() - self.last_request)))
             self.last_request = time.monotonic()
+            delay = 2 ** attempt
             try:
-                with urlopen(request, timeout=35) as response:
-                    return json.load(response)
-            except HTTPError as error:
-                if error.code == 429:
+                response = self.http.get(path, params=params)
+            except httpx.RequestError:
+                response = None
+            if response is not None:
+                if response.is_success:
                     try:
-                        reason = json.load(error).get("reason")
-                    except (ValueError, AttributeError):
-                        reason = None
-                    if reason == "daily_budget":
-                        raise OpenAlexError("OpenAlex daily allowance reached. Retry after the reset.") from None
-                if error.code not in {429, 500, 502, 503, 504}:
-                    raise OpenAlexError(f"OpenAlex returned HTTP {error.code} on {path}.") from None
-                retry_after = error.headers.get("Retry-After", "")
-                delay = max(2 ** attempt, int(retry_after) if retry_after.isdigit() else 0)
-                if delay > 60:
-                    raise OpenAlexError(f"OpenAlex asked for a {delay}s pause. Rerun after that pause.") from None
-            except (URLError, TimeoutError, ValueError):
-                delay = 2 ** attempt
+                        return response.json()
+                    except ValueError:
+                        pass
+                else:
+                    delay = self.retry_delay(path, response, delay)
             if attempt < 3:
                 time.sleep(delay)
         raise OpenAlexError(f"OpenAlex did not return a usable response on {path}.")
+
+    @staticmethod
+    def retry_delay(path, response, delay):
+        status = response.status_code
+        if status not in {429, 500, 502, 503, 504}:
+            raise OpenAlexError(f"OpenAlex returned HTTP {status} on {path}.")
+        if status == 429:
+            try:
+                reason = response.json().get("reason")
+            except (ValueError, AttributeError):
+                reason = None
+            if reason == "daily_budget":
+                raise OpenAlexError("OpenAlex daily allowance reached. Retry after the reset.")
+        retry_after = response.headers.get("Retry-After", "")
+        delay = max(delay, int(retry_after) if retry_after.isdigit() else 0)
+        if delay > 60:
+            raise OpenAlexError(f"OpenAlex asked for a {delay}s pause. Rerun after that pause.")
+        return delay
 
     def allowance(self):
         if not self.key:
@@ -205,7 +223,8 @@ def work_page_params(year, countries, cursor):
         "filter": work_filter(year, year, countries, "expanded"),
         "per_page": PAGE_SIZE,
         "select": ",".join(WORK_FIELDS),
-        "sort": "publication_date:asc",
+        # "openalex" is the live API's sortable alias for the unique work ID.
+        "sort": "openalex:asc",
     }
     if cursor is not None:
         params["cursor"] = cursor
