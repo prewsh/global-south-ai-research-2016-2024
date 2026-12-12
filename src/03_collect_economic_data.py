@@ -141,7 +141,9 @@ def main():
         countries = list(csv.DictReader(stream))
     iso3_codes = {row["iso3"] for row in countries}
     baseline = range(config["baseline_years"][0], config["baseline_years"][1] + 1)
-    years = range(baseline.start, config["study_years"][1] + 1)
+    study_end = config["study_years"][1]
+    extension_year = config["sensitivity_year"]
+    years = [*range(baseline.start, study_end + 1), extension_year]
     manifest = {}
     history = cached_source("data/raw/worldbank/historical_income.xlsx", HISTORY_URL, manifest)
     income = read_income_groups(history, config["income_classification"])
@@ -173,9 +175,15 @@ def main():
     for filename, (url, version, checksum) in CSET_SOURCES.items():
         cached_source(f"data/validation/{filename}", url, manifest, version, checksum)
     write_csv("config/countries.csv", countries, countries[0].keys())
-    write_csv("data/processed/worldbank_indicators.csv", panel, panel[0].keys())
+    primary = [row for row in panel if row["year"] <= study_end]
+    extension = [row for row in panel if row["year"] == extension_year]
+    write_csv("data/processed/worldbank_indicators.csv", primary, panel[0].keys())
+    write_csv(f"data/processed/worldbank_indicators_{extension_year}.csv", extension, panel[0].keys())
     (ROOT / "data/validation/source_manifest.json").write_text(json.dumps(manifest, indent=2) + "\n")
-    print(f"Saved {len(panel)} World Bank country-year rows and FY2016 groups for {len(countries)} countries.")
+    print(
+        f"Saved {len(primary)} primary and {len(extension)} extension World Bank rows "
+        f"and verified FY2016 groups for {len(countries)} countries."
+    )
 
 
 if __name__ == "__main__":

@@ -54,8 +54,24 @@ This is the single dated record of research activity, decisions and evidence for
 - The final account check showed $0.2691 used from the free daily allowance, $0.7309 still available and a $0.00 prepaid balance. Total cash spent was $0.00.
 - The local files are named `works_2016.jsonl.gz` through `works_2024.jsonl.gz` in `data/raw/openalex/`. The repository tracks the collection code, source provenance, and manifest.
 
-### Remaining research work
+### Phase 1 supplementary collection
 
-1. Confirm the aggregate inputs for growth and specialization and reconcile the extracted AI records by country and year.
-2. Finish baseline peer comparisons, validate affiliations and publication eligibility, and build the analytical datasets.
-3. Run all four analyses and robustness checks. Generate tables, figures and a findings report that cites the outputs.
+- Reviewed the protocol, repository, notes and completed extraction manifest. Confirmed that all nine 2016–2024 corpus files were present and that the completed manifest recorded 264,298 works. Preserved the existing corpus and did not request those work records again.
+- Audited all 38 original grouped OpenAlex responses against their filters, counts, retrieval timestamps and saved tables. Reused the 108 national and nine worldwide annual counts from those official API responses. Rebuilt the 36 annual national scientific counts for 2013–2015 and checked the 12 baseline averages. Archived the original annual buckets in Git so a collaborator can repeat the audit without the local cache or another API request. [Query manifest](../outputs/reports/openalex_scout_counts.json) · [Baseline annual counts](../data/processed/baseline_publication_counts.csv)
+- Checked the SHA-256 values of the existing World Bank, UNCTAD and CSET files against the source manifest. Verified the FY2016 income classification for all 12 countries from the cached World Bank workbook. UNCTAD's dated extract includes all 12 focal countries in the developing group and retains 16 source entries without an automatic ISO2 match for later review. [Source manifest](../data/validation/source_manifest.json) · [UNCTAD crosswalk](../data/validation/unctad_development_status.csv)
+- Extracted 12 separate World Bank rows for 2025 from the existing six archives, with no new downloads. Population and both PPP GDP measures are present for all 12 countries. The source has no 2025 values for R&D expenditure, researcher density or internet use in the focal sample. Those cells are blank. The original 144 rows for 2013–2024 remain unchanged. [2025 World Bank indicators](../data/processed/worldbank_indicators_2025.csv)
+- At 13:23 WAT, the authenticated 2025 pilot returned 100 of 65,615 eligible expanded-AI publications. The list-request estimate was $0.0658 of free usage, against $0.7307 remaining after the pilot and a $0.00 prepaid balance. Started a separate 2025 download using the existing uniquely sorted cursor and per-request free-allowance guard. [2025 preflight](../outputs/reports/openalex_preflight_2025.json)
+
+### Phase 1 complete
+
+- At 13:42 WAT, the collection finished with 65,615 distinct 2025 works across 657 list pages. The compressed local file contains the expected number of rows and matches its checksum. The 2025 IDs had zero overlaps with the 2016–2024 corpus. The collector recovered complete authorship lists for 15 works whose initial records were truncated. [2025 extraction manifest](../outputs/reports/extraction_manifest_2025.json)
+- Completed 78 additional grouped queries. They supply the national and worldwide 2025 total and AI counts, plus strict AI, expanded AI and article-only counts for the primary and sensitivity periods. All count subsets passed the consistency checks. The original 2016–2024 primary and worldwide query results and the 2013–2015 baseline results were reused from the cache. [2025 count table](../data/processed/publication_counts_2025.csv) · [Primary sensitivity count inputs](../data/processed/publication_sensitivity_counts.csv) · [Supplementary count manifest](../outputs/reports/openalex_supplementary_counts.json)
+- Phase 1 used $0.0736 of free OpenAlex allowance. The final check showed $0.6573 of free allowance remaining and a zero prepaid balance. Cash spent was $0.
+
+### Phase 2 approval gate
+
+1. Validate eligibility and the three AI definitions, then write structured publication and authorship Parquet files. Keep 2025 in its own extension.
+2. Apply the collaboration and local first-author definitions, calculate fractional credit using all recorded affiliation countries, and flag ambiguous or missing affiliations.
+3. Reconcile publication and country-year counts against the source aggregates. Produce the 108-row primary analytical dataset, the 12-row 2025 extension and a detailed data quality report.
+
+Later analysis will assess peer comparability, validate source records against original metadata, and answer the four research questions. Fractional specialization requires a compatible fractional scientific-output denominator.

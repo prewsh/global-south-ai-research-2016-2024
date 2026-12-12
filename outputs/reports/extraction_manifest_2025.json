@@ -1,0 +1,27 @@
+{
+  "preflight_generated_at_utc": "2026-12-12T12:23:26.871815+00:00",
+  "starting_daily_remaining_usd": 0.7307,
+  "state": "complete",
+  "partitions": {
+    "2025": {
+      "records": 65615,
+      "list_pages": 657,
+      "hydrated_authorships": 15,
+      "filename": "works_2025.jsonl.gz",
+      "uncompressed_sha256": "e26cc54846b8ed5167990f8c3a2b38e259d1163f54b4590b36a557175b2dd3eb"
+    }
+  },
+  "finished_at_utc": "2026-12-12T12:42:50.070287+00:00",
+  "verification": {
+    "gzip_checksum_and_count_match": true,
+    "openalex_id_overlap_with_primary": 0,
+    "source_checksums_match": true
+  },
+  "phase_1_budget": {
+    "checked_at_utc": "2026-12-12T12:49:17.440977+00:00",
+    "additional_free_usage_usd": "0.0736",
+    "cash_spend_usd": "0.00",
+    "remaining_daily_free_usage_usd": 0.6573,
+    "prepaid_balance_usd": 0
+  }
+}

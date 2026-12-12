@@ -28,3 +28,10 @@ outputs/reports/*
 !outputs/reports/openalex_scout_counts.json
 !outputs/reports/openalex_preflight.json
 !outputs/reports/extraction_manifest.json
+!data/processed/baseline_publication_counts.csv
+!data/processed/publication_sensitivity_counts.csv
+!data/processed/publication_counts_2025.csv
+!data/processed/worldbank_indicators_2025.csv
+!outputs/reports/openalex_preflight_2025.json
+!outputs/reports/extraction_manifest_2025.json
+!outputs/reports/openalex_supplementary_counts.json

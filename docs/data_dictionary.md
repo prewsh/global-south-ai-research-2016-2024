@@ -1,6 +1,6 @@
 # Data dictionary
 
-## Preliminary OpenAlex tables
+## OpenAlex aggregate inputs
 
 | File | Row unit | Variables |
 | --- | --- | --- |
@@ -8,11 +8,19 @@
 | `scout_publication_counts_world.csv` | Publication year | Equivalent worldwide totals and primary AI counts. Each eligible OpenAlex work counts once, and worldwide totals include works with missing country affiliations. |
 | `scout_baseline_research_output.csv` | Study country | `baseline_research_output` is the arithmetic mean of eligible total publication counts in 2013, 2014 and 2015. |
 
-The collection code also writes authenticated versions of these tables with the same schemas and the `scout_` prefix removed.
+The `scout_` tables were retrieved anonymously from the official API. Phase 1 checked the saved tables against the original cached responses. Source timestamps, filters and annual buckets are preserved in [the original query manifest](../outputs/reports/openalex_scout_counts.json). Publication-level reconciliation takes place during data preparation.
+
+| File | Row unit | Variables |
+| --- | --- | --- |
+| `baseline_publication_counts.csv` | Study country and baseline publication year, 2013–2015 | `country` (ISO2), `year` and `total_publications` (eligible whole-count works), unpacked from the cached responses. |
+| `publication_sensitivity_counts.csv` | Study country or world and publication year, 2016–2024 | `scope` (ISO2, or `world`), `year`, `total_publications`, `primary_ai_publications`, `strict_ai_publications`, `expanded_ai_publications`, `total_articles`, and `primary_ai_articles`. The article counts exclude conference papers. All values use whole counts. |
+| `publication_counts_2025.csv` | Study country or world in 2025 | Same columns and definitions as `publication_sensitivity_counts.csv`, with all 2025 counts retrieved separately from the primary published totals. |
+
+The sensitivity publication-count tables use the three AI definitions in the protocol. They supply whole-count denominators for specialization and article-only sensitivity checks. Fractional specialization requires a separate denominator based on fractional weights.
 
 ## World Bank indicators
 
-`worldbank_indicators.csv` has one row per study country (ISO3) and year (2013–2024). A blank cell is a missing source value.
+`worldbank_indicators.csv` has one row per study country (ISO3) and year (2013–2024). `worldbank_indicators_2025.csv` uses the same schema for 2025. A blank cell is a missing source value.
 
 | Column | World Bank indicator | Unit |
 | --- | --- | --- |

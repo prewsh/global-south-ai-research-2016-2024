@@ -21,3 +21,17 @@ counts:
 .PHONY: publications
 publications:
 	$(PYTHON) src/02_collect_publications.py
+
+.PHONY: preflight-extension publications-extension
+preflight-extension:
+	$(PYTHON) src/01_collect_counts.py preflight-extension
+
+publications-extension:
+	$(PYTHON) src/02_collect_publications.py --extension
+
+.PHONY: audit-counts supplementary-counts
+audit-counts:
+	$(PYTHON) src/collect_supplementary_counts.py --audit-only
+
+supplementary-counts:
+	$(PYTHON) src/collect_supplementary_counts.py

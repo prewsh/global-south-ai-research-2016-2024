@@ -1,16 +1,17 @@
 """Resume and verify a year-partitioned collection after authenticated preflight."""
 
 import argparse
-import csv
 import gzip
 import hashlib
 import json
 import re
 import sqlite3
 from contextlib import closing
+from decimal import Decimal
 
 from openalex import (
-    CACHE, CONFIG, PAGE_SIZE, REPORTS, ROOT, WORK_FIELDS, OpenAlex, OpenAlexError,
+    CACHE, PAGE_SIZE, REPORTS, RESERVE, WORK_FIELDS, OpenAlex, OpenAlexError,
+    collection_years, country_codes,
     exclusive_run, utc_now, work_page_params, write_json,
 )
 
@@ -112,15 +113,17 @@ def export_partition(database, year):
     return path.name, digest.hexdigest()
 
 
-def run(client):
+def run(client, sensitivity=False):
     allowance, _ = client.allowance()
-    preflight_path = REPORTS / "openalex_preflight.json"
+    years = collection_years(sensitivity)
+    start, end = years.start, years.stop - 1
+    suffix = f"_{start}" if sensitivity else ""
+    preflight_path = REPORTS / f"openalex_preflight{suffix}.json"
     if not preflight_path.exists():
-        raise OpenAlexError("Run make preflight before collecting publications.")
+        target = "preflight-extension" if sensitivity else "preflight"
+        raise OpenAlexError(f"Run make {target} before collecting publications.")
     plan = json.loads(preflight_path.read_text())
-    with (ROOT / "config/countries.csv").open(newline="") as stream:
-        countries = [row["iso2"] for row in csv.DictReader(stream)]
-    start, end = CONFIG["study_years"]
+    countries = country_codes()
     expected = plan.get("eligible_works_by_year", {})
     if (
         plan.get("mode") != "authenticated"
@@ -129,13 +132,18 @@ def run(client):
         or set(expected) != {str(year) for year in range(start, end + 1)}
     ):
         raise OpenAlexError("The authenticated preflight does not match the configured study.")
+    if sensitivity and not (CACHE / f"checkpoint_{start}.sqlite3").exists():
+        remaining = Decimal(str(allowance["daily_remaining_usd"]))
+        estimate = Decimal(plan["estimated_list_usage_usd"])
+        if remaining - estimate < RESERVE:
+            raise OpenAlexError("The extension estimate would cross the daily free allowance reserve.")
     manifest = {
         "preflight_generated_at_utc": plan["generated_at_utc"],
         "starting_daily_remaining_usd": allowance["daily_remaining_usd"],
         "state": "in_progress",
         "partitions": {},
     }
-    manifest_path = REPORTS / "extraction_manifest.json"
+    manifest_path = REPORTS / f"extraction_manifest{suffix}.json"
     write_json(manifest_path, manifest)
     for year in range(start, end + 1):
         with closing(open_checkpoint(CACHE / f"checkpoint_{year}.sqlite3")) as database:
@@ -159,10 +167,11 @@ def run(client):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.parse_args()
+    parser.add_argument("--extension", action="store_true", help="Collect the sensitivity year only.")
+    args = parser.parse_args()
     try:
         with exclusive_run(), OpenAlex() as client:
-            run(client)
+            run(client, sensitivity=args.extension)
     except OpenAlexError as error:
         parser.exit(1, f"{error}\n")
 

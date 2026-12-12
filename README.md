@@ -18,6 +18,13 @@ The [anonymous scoping report](outputs/reports/openalex_scout.json) gives the pr
 
 Run `make sources` to reproduce the World Bank indicators and the UNCTAD classification extract. The version and checksum of each saved source are recorded in [the source manifest](data/validation/source_manifest.json).
 
+## Supplementary collection
+
+- Run `make audit-counts` to verify the frozen 2016–2024 national and worldwide aggregate tables and rebuild annual 2013–2015 national counts from saved queries. It works with the archived grouped values in Git or the original local responses.
+- Run `make preflight-extension`, review the separate free-allowance estimate, then run `make publications-extension` to collect the 2025 corpus. It writes `data/raw/openalex/works_2025.jsonl.gz` and separate manifests. The 2016–2024 files are outside this run.
+- Run `make supplementary-counts` for the 2025 national and worldwide counts and the grouped counts needed for the AI-definition and publication-type sensitivity checks. It uses the audited primary totals and caches each new query.
+- Run `make sources` to rebuild the World Bank and UNCTAD tables. The 2025 World Bank extension is a separate CSV. Blank values are source gaps.
+
 ## Storage
 
 - `config/` fixes country eligibility, study years and data definitions.

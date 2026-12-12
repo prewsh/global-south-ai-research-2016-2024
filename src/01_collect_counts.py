@@ -10,32 +10,24 @@ import statistics
 from decimal import Decimal
 
 from openalex import (
-    CONFIG, PAGE_SIZE, REPORTS, ROOT, WORK_FIELDS, OpenAlex, OpenAlexError, exclusive_run,
+    CONFIG, PAGE_SIZE, REPORTS, ROOT, WORK_FIELDS, OpenAlex, OpenAlexError,
+    collection_years, country_codes, exclusive_run,
     utc_now, work_filter, work_page_params, write_json, year_counts,
 )
 
 
-def countries():
-    with (ROOT / "config/countries.csv").open(newline="") as stream:
-        return [row["iso2"] for row in csv.DictReader(stream)]
-
-
-def study_years():
-    start, end = CONFIG["study_years"]
-    return range(start, end + 1)
-
-
-def preflight(client, anonymous):
+def preflight(client, anonymous, sensitivity=False):
     allowance, list_cost = (
         (None, Decimal("0.0001")) if anonymous else client.allowance()
     )
-    years = study_years()
-    sample = countries()
+    years = collection_years(sensitivity)
+    sample = country_codes()
     counts, count_entry = year_counts(
         client, work_filter(years.start, years.stop - 1, sample, "expanded"), years
     )
     pilots = []
-    for year in (years.start, years.stop - 1) if not anonymous else (years.stop - 1,):
+    pilot_years = {years.start, years.stop - 1} if not anonymous else {years.stop - 1}
+    for year in sorted(pilot_years):
         entry = client.works(work_page_params(year, sample, "*"))
         response = entry["response"]
         records = response["results"]
@@ -98,18 +90,20 @@ def preflight(client, anonymous):
     }
     if not anonymous:
         report["allowance_after_queries"], _ = client.allowance()
-    filename = "openalex_scout.json" if anonymous else "openalex_preflight.json"
+    report_name = "openalex_scout" if anonymous else "openalex_preflight"
+    suffix = f"_{years.start}" if sensitivity else ""
+    filename = f"{report_name}{suffix}.json"
     write_json(REPORTS / filename, report)
     print(json.dumps(report, indent=2))
 
 
 def counts(client, anonymous=False):
-    years = study_years()
+    years = collection_years()
     baseline_start, baseline_end = CONFIG["baseline_years"]
     baseline_years = range(baseline_start, baseline_end + 1)
     national, worldwide, baseline = [], [], []
     queries = []
-    for iso2 in [*countries(), None]:
+    for iso2 in [*country_codes(), None]:
         scopes = [iso2] if iso2 else []
         total, total_source = year_counts(client, work_filter(years.start, years.stop - 1, scopes), years)
         ai, ai_source = year_counts(client, work_filter(years.start, years.stop - 1, scopes, "primary"), years)
@@ -161,7 +155,7 @@ def counts(client, anonymous=False):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("command", choices=("scout", "scout-counts", "preflight", "counts"))
+    parser.add_argument("command", choices=("scout", "scout-counts", "preflight", "preflight-extension", "counts"))
     flags = parser.parse_args()
     anonymous = flags.command in {"scout", "scout-counts"}
     try:
@@ -169,7 +163,7 @@ def main():
             if flags.command in {"scout-counts", "counts"}:
                 counts(client, anonymous)
             else:
-                preflight(client, anonymous)
+                preflight(client, anonymous, sensitivity=flags.command == "preflight-extension")
     except OpenAlexError as error:
         parser.exit(1, f"{error}\n")
 

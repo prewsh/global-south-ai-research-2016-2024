@@ -2,7 +2,7 @@
 
 ## Scope and four research questions
 
-The study covers 2016–2024 inclusive. The twelve countries are Nigeria, Egypt, Kenya and South Africa in Africa, Pakistan, Indonesia, Vietnam, Bangladesh and Malaysia in Asia, and Brazil, Colombia and Mexico in Latin America. They are a fixed comparative sample. Inference applies to the selected countries.
+The study covers 2016–2024 inclusive. The twelve countries are Nigeria, Egypt, Kenya and South Africa in Africa, Pakistan, Indonesia, Vietnam, Bangladesh and Malaysia in Asia, and Brazil, Colombia and Mexico in Latin America. They are a fixed comparative sample. Inference applies to the selected countries. Collect 2025 as a separate sensitivity extension, with the same eligibility criteria and country scope. Evaluate it for indexing and indicator coverage before using it in sensitivity results.
 
 1. **Growth.** How did annual AI publication output change across these countries?
 2. **Specialization.** How did AI's share of each country's scientific output change relative to worldwide output?
@@ -15,7 +15,7 @@ The main comparison asks whether growth in African AI publication output was acc
 
 Use OpenAlex research articles and full conference papers with publication years from 2016 through 2024. Exclude retracted works, standalone preprints and all work types outside articles and full conference papers. Use identical work-type and date criteria for the AI numerator and total research denominator. Attribute a work to every study country represented by a recorded author affiliation. Count each unique OpenAlex work once in worldwide and 12-country union totals. [OpenAlex work types](https://help.openalex.org/data/work-types/)
 
-The primary AI definition is any assigned topic in subfield 1702, Artificial Intelligence. The strict definition requires the primary topic to be in 1702. The expanded definition accepts any assigned topic in either 1702 or 1707, Computer Vision and Pattern Recognition. Fetch the expanded union once for work-level analysis and derive all three flags locally. [OpenAlex topics](https://help.openalex.org/data/topics/)
+The primary AI definition is any assigned topic in subfield 1702, Artificial Intelligence. The strict definition requires the primary topic to be in 1702. The expanded definition accepts any assigned topic in either 1702 or 1707, Computer Vision and Pattern Recognition. Fetch the expanded union once per publication year for work-level analysis and derive all three flags locally. Keep the 2025 extension and its count and extraction manifests separate from the primary years. [OpenAlex topics](https://help.openalex.org/data/topics/)
 
 Use historical World Bank FY2016 income groups. For economic comparability, average 2013–2015 population, constant PPP GDP per capita and eligible OpenAlex scientific output. Compare distances after standardizing the three baseline measures on a log scale, within income group where feasible. Report component values and distances. Leave peer assignments open until all three measures can be checked. [World Bank classification](https://datahelpdesk.worldbank.org/knowledgebase/articles/906519-world-bank-country-and-lending-groups) · [World Development Indicators](https://datatopics.worldbank.org/world-development-indicators/)
 

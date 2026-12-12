@@ -1,5 +1,6 @@
 """Local OpenAlex caching and an authenticated free-budget guard."""
 
+import csv
 import fcntl
 import gzip
 import hashlib
@@ -53,6 +54,21 @@ def write_json(path, value):
     temporary = path.with_suffix(".tmp")
     temporary.write_text(json.dumps(value, indent=2) + "\n")
     temporary.replace(path)
+
+
+def works_cache_path(params, *, authenticated, work_id=None):
+    scope = "authenticated" if authenticated else "anonymous-scout"
+    path = f"/works/{work_id}" if work_id else "/works"
+    identity = json.dumps([scope, path, params], sort_keys=True)
+    return CACHE / scope / f"{hashlib.sha256(identity.encode()).hexdigest()}.json.gz"
+
+
+def read_works_cache(params, *, authenticated, work_id=None):
+    path = works_cache_path(params, authenticated=authenticated, work_id=work_id)
+    if path.exists():
+        with gzip.open(path, "rt", encoding="utf-8") as stream:
+            return json.load(stream)
+    return None
 
 
 class OpenAlex:
@@ -163,14 +179,11 @@ class OpenAlex:
 
     def works(self, params, *, work_id=None):
         path = f"/works/{work_id}" if work_id else "/works"
-        # Keep anonymous scouting separate from the authenticated study run.
-        scope = "authenticated" if self.key else "anonymous-scout"
-        identity = json.dumps([scope, path, params], sort_keys=True)
-        filename = hashlib.sha256(identity.encode()).hexdigest()
-        cache_path = CACHE / scope / f"{filename}.json.gz"
-        if cache_path.exists():
-            with gzip.open(cache_path, "rt", encoding="utf-8") as stream:
-                return json.load(stream)
+        cache_args = {"authenticated": bool(self.key), "work_id": work_id}
+        cached = read_works_cache(params, **cache_args)
+        if cached is not None:
+            return cached
+        cache_path = works_cache_path(params, **cache_args)
         guard = (lambda: self.require_free_capacity(bool(work_id))) if self.key else None
         started = time.monotonic()
         response = self.request(path, params, before_attempt=guard)
@@ -188,6 +201,19 @@ class OpenAlex:
             json.dump(entry, stream, separators=(",", ":"), ensure_ascii=False)
         temporary.replace(cache_path)
         return entry
+
+
+def country_codes():
+    with (ROOT / "config/countries.csv").open(newline="") as stream:
+        return [row["iso2"] for row in csv.DictReader(stream)]
+
+
+def collection_years(sensitivity=False):
+    if sensitivity:
+        year = CONFIG["sensitivity_year"]
+        return range(year, year + 1)
+    start, end = CONFIG["study_years"]
+    return range(start, end + 1)
 
 
 def work_filter(year_start, year_end, countries=(), ai=None, types=None):
@@ -211,11 +237,21 @@ def work_filter(year_start, year_end, countries=(), ai=None, types=None):
 
 def year_counts(client, filter_value, years):
     entry = client.works({"filter": filter_value, "group_by": "publication_year", "per_page": 100})
+    return unpack_year_counts(entry, years), entry
+
+
+def unpack_year_counts(entry, years):
     result = entry["response"]
-    counts = {int(group["key"]): group["count"] for group in result["group_by"]}
-    if counts.keys() - set(years) or sum(counts.values()) != result["meta"]["count"]:
+    groups = result["group_by"]
+    counts = {int(group["key"]): group["count"] for group in groups}
+    if (
+        len(counts) != len(groups)
+        or counts.keys() - set(years)
+        or any(type(count) is not int or count < 0 for count in counts.values())
+        or sum(counts.values()) != result["meta"]["count"]
+    ):
         raise OpenAlexError("The annual OpenAlex buckets did not match the total result count.")
-    return {year: counts.get(year, 0) for year in years}, entry
+    return {year: counts.get(year, 0) for year in years}
 
 
 def work_page_params(year, countries, cursor):
