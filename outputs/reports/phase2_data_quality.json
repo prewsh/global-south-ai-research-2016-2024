@@ -1,0 +1,301 @@
+{
+  "cash_spend_usd": 0,
+  "openalex_data_requests": 0,
+  "ingest_per_year": {
+    "primary": {
+      "2016": {
+        "source_rows": 14872,
+        "publications": 14872,
+        "authorships": 50074,
+        "publication_country_links": 15122,
+        "excluded": 0,
+        "excluded_by_reason": {},
+        "verified_source_sha256": "ae6d5a00d54ba8423d7ac0da162e2e3afbc52a52629d4a170da32aa3139c36f3"
+      },
+      "2017": {
+        "source_rows": 17696,
+        "publications": 17696,
+        "authorships": 59308,
+        "publication_country_links": 18005,
+        "excluded": 0,
+        "excluded_by_reason": {},
+        "verified_source_sha256": "b8ad4838a190f75610a5b5bed8ed5077d941ed49078c61539d1692d383e50daa"
+      },
+      "2018": {
+        "source_rows": 21979,
+        "publications": 21979,
+        "authorships": 76956,
+        "publication_country_links": 22408,
+        "excluded": 0,
+        "excluded_by_reason": {},
+        "verified_source_sha256": "5e8716a582ba6ec048fd184c0ed8683b65059abfbe49a8913137192787d35b90"
+      },
+      "2019": {
+        "source_rows": 25514,
+        "publications": 25514,
+        "authorships": 90741,
+        "publication_country_links": 26101,
+        "excluded": 0,
+        "excluded_by_reason": {},
+        "verified_source_sha256": "db1a67fe145bbb83b1e0ce0bb9c149eb3725ecf77930427a1b08ea035f1fc28b"
+      },
+      "2020": {
+        "source_rows": 27877,
+        "publications": 27877,
+        "authorships": 100528,
+        "publication_country_links": 28567,
+        "excluded": 0,
+        "excluded_by_reason": {},
+        "verified_source_sha256": "b0556d670045898d298ed619798e115b7a9e84b58db8068dce0f20e5ff9876b2"
+      },
+      "2021": {
+        "source_rows": 31632,
+        "publications": 31632,
+        "authorships": 117503,
+        "publication_country_links": 32598,
+        "excluded": 0,
+        "excluded_by_reason": {},
+        "verified_source_sha256": "ca18460c57d78651aae10b8dd7ac3ce63125ee3222c0b76750f9986554fc677f"
+      },
+      "2022": {
+        "source_rows": 33303,
+        "publications": 33303,
+        "authorships": 130530,
+        "publication_country_links": 34456,
+        "excluded": 0,
+        "excluded_by_reason": {},
+        "verified_source_sha256": "52c846c830d28576964c5dcd6937bd6ab7180ad439e5c88fafc0c4562e5ac1f4"
+      },
+      "2023": {
+        "source_rows": 40842,
+        "publications": 40842,
+        "authorships": 158418,
+        "publication_country_links": 42116,
+        "excluded": 0,
+        "excluded_by_reason": {},
+        "verified_source_sha256": "da6e9ec307cff318e6e7757e8dfc548725b7dcaf7d083ea74d1059d23ecb4e4e"
+      },
+      "2024": {
+        "source_rows": 50583,
+        "publications": 50583,
+        "authorships": 200092,
+        "publication_country_links": 52282,
+        "excluded": 0,
+        "excluded_by_reason": {},
+        "verified_source_sha256": "ab60242c39058a932810e29c2b5cbde49f76e897f13ea0ed619f74885f5da67f"
+      }
+    },
+    "extension": {
+      "2025": {
+        "source_rows": 65615,
+        "publications": 65615,
+        "authorships": 262877,
+        "publication_country_links": 67990,
+        "excluded": 0,
+        "excluded_by_reason": {},
+        "verified_source_sha256": "e26cc54846b8ed5167990f8c3a2b38e259d1163f54b4590b36a557175b2dd3eb"
+      }
+    }
+  },
+  "primary": {
+    "publications": {
+      "works": 264298,
+      "distinct_ids": 264298,
+      "missing_doi": 23989,
+      "missing_title": 166,
+      "missing_or_invalid_publication_date": 0,
+      "publication_date_year_disagrees": 0,
+      "retraction_filter_only": 264298,
+      "primary_ai_works": 179655,
+      "strict_ai_works": 70173,
+      "strict_without_primary": 0,
+      "expanded_ai_works": 264298,
+      "works_without_authorships": 0,
+      "works_without_country": 0,
+      "works_with_country_missing_for_byline_author": 17428,
+      "works_with_incomplete_affiliations": 17428,
+      "works_with_unknown_first_author_country": 6839,
+      "first_author_position_unusable": 0,
+      "multinational_first_author": 10948,
+      "multi_institution_first_author": 24934,
+      "works_with_any_multinational_author": 23098,
+      "initially_truncated": 25,
+      "fully_retrieved_after_truncation": 25,
+      "unresolved_truncation": 0,
+      "at_source_author_limit": 0,
+      "api_distinct_country_count_disagrees": 0,
+      "institution_added_country": 0,
+      "works_with_unmapped_development_status": 10,
+      "works_without_focal_link": 0,
+      "unmapped_development_codes": {
+        "XK": 10
+      }
+    },
+    "authorships": {
+      "rows": 984150,
+      "unique_authorships": 984150,
+      "missing_openalex_author_id": 37111,
+      "no_byline_position": 3,
+      "country_missing": 28730,
+      "missing_or_partial_country": 28730,
+      "no_matched_institutions": 54450,
+      "with_unlinked_affiliation_text": 58380,
+      "multinational_affiliations": 32644
+    },
+    "publication_country": {
+      "rows": 271655,
+      "unique_links": 271655,
+      "unknown_collaboration": 16227,
+      "known_mixed_partners": 13690,
+      "single_multinational_author_only": 924,
+      "international_affiliations_without_cross_border_confirmation": 924,
+      "confirmed_cross_border_coauthorship": 75334,
+      "confirmed_cross_border_missing_inclusive_first_author": 734,
+      "confirmed_cross_border_missing_exclusive_first_author": 734,
+      "invalid_fractional_rows": 0
+    },
+    "country_year_rows": 108,
+    "world_bank_missing_country_years": {
+      "population": 0,
+      "gdp_per_capita_ppp": 0,
+      "gdp_ppp": 0,
+      "rd_expenditure_pct_gdp": 49,
+      "researchers_per_million": 60,
+      "internet_use_pct": 3
+    }
+  },
+  "extension": {
+    "publications": {
+      "works": 65615,
+      "distinct_ids": 65615,
+      "missing_doi": 5539,
+      "missing_title": 14,
+      "missing_or_invalid_publication_date": 0,
+      "publication_date_year_disagrees": 0,
+      "retraction_filter_only": 65615,
+      "primary_ai_works": 46312,
+      "strict_ai_works": 17963,
+      "strict_without_primary": 0,
+      "expanded_ai_works": 65615,
+      "works_without_authorships": 0,
+      "works_without_country": 0,
+      "works_with_country_missing_for_byline_author": 5831,
+      "works_with_incomplete_affiliations": 5831,
+      "works_with_unknown_first_author_country": 2422,
+      "first_author_position_unusable": 0,
+      "multinational_first_author": 2178,
+      "multi_institution_first_author": 5335,
+      "works_with_any_multinational_author": 5066,
+      "initially_truncated": 15,
+      "fully_retrieved_after_truncation": 15,
+      "unresolved_truncation": 0,
+      "at_source_author_limit": 0,
+      "api_distinct_country_count_disagrees": 0,
+      "institution_added_country": 0,
+      "works_with_unmapped_development_status": 1,
+      "works_without_focal_link": 0,
+      "unmapped_development_codes": {
+        "XK": 1
+      }
+    },
+    "authorships": {
+      "rows": 262877,
+      "unique_authorships": 262877,
+      "missing_openalex_author_id": 20723,
+      "no_byline_position": 0,
+      "country_missing": 10652,
+      "missing_or_partial_country": 10652,
+      "no_matched_institutions": 18194,
+      "with_unlinked_affiliation_text": 13745,
+      "multinational_affiliations": 7135
+    },
+    "publication_country": {
+      "rows": 67990,
+      "unique_links": 67990,
+      "unknown_collaboration": 5399,
+      "known_mixed_partners": 3641,
+      "single_multinational_author_only": 203,
+      "international_affiliations_without_cross_border_confirmation": 203,
+      "confirmed_cross_border_coauthorship": 19127,
+      "confirmed_cross_border_missing_inclusive_first_author": 397,
+      "confirmed_cross_border_missing_exclusive_first_author": 397,
+      "invalid_fractional_rows": 0
+    },
+    "country_year_rows": 12,
+    "world_bank_missing_country_years": {
+      "population": 0,
+      "gdp_per_capita_ppp": 0,
+      "gdp_ppp": 0,
+      "rd_expenditure_pct_gdp": 12,
+      "researchers_per_million": 12,
+      "internet_use_pct": 12
+    }
+  },
+  "deduplication": {
+    "shared_doi_groups": 1,
+    "work_ids_in_groups": 2,
+    "shared_dois_across_publication_years": 0
+  },
+  "reconciliation": {
+    "primary": {
+      "ai_expanded": {
+        "comparison_cells": 108,
+        "exact_matches": 108,
+        "absolute_differences_total": 0,
+        "max_absolute_difference": 0,
+        "signed_difference_total": 0
+      },
+      "ai_primary": {
+        "comparison_cells": 108,
+        "exact_matches": 108,
+        "absolute_differences_total": 0,
+        "max_absolute_difference": 0,
+        "signed_difference_total": 0
+      },
+      "ai_strict": {
+        "comparison_cells": 108,
+        "exact_matches": 108,
+        "absolute_differences_total": 0,
+        "max_absolute_difference": 0,
+        "signed_difference_total": 0
+      },
+      "ai_primary_article": {
+        "comparison_cells": 108,
+        "exact_matches": 108,
+        "absolute_differences_total": 0,
+        "max_absolute_difference": 0,
+        "signed_difference_total": 0
+      }
+    },
+    "extension": {
+      "ai_expanded": {
+        "comparison_cells": 12,
+        "exact_matches": 12,
+        "absolute_differences_total": 0,
+        "max_absolute_difference": 0,
+        "signed_difference_total": 0
+      },
+      "ai_primary": {
+        "comparison_cells": 12,
+        "exact_matches": 12,
+        "absolute_differences_total": 0,
+        "max_absolute_difference": 0,
+        "signed_difference_total": 0
+      },
+      "ai_strict": {
+        "comparison_cells": 12,
+        "exact_matches": 12,
+        "absolute_differences_total": 0,
+        "max_absolute_difference": 0,
+        "signed_difference_total": 0
+      },
+      "ai_primary_article": {
+        "comparison_cells": 12,
+        "exact_matches": 12,
+        "absolute_differences_total": 0,
+        "max_absolute_difference": 0,
+        "signed_difference_total": 0
+      }
+    }
+  }
+}

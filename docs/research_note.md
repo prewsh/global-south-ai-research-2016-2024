@@ -75,3 +75,18 @@ This is the single dated record of research activity, decisions and evidence for
 3. Reconcile publication and country-year counts against the source aggregates. Produce the 108-row primary analytical dataset, the 12-row 2025 extension and a detailed data quality report.
 
 Later analysis will assess peer comparability, validate source records against original metadata, and answer the four research questions. Fractional specialization requires a compatible fractional scientific-output denominator.
+
+## Phase 2 data preparation
+
+- Made the GitHub repository public at the project owner's request after checking the Git history for the local credential, recognizable secret patterns, raw data paths and large tracked files. Confirmed that GitHub reported public visibility and that the branch could be read without GitHub credentials.
+- Processed 264,298 publications, 984,150 authorship rows and 271,655 work–country links in the 2016–2024 corpus. Processed 65,615 publications and 262,877 authorship rows separately for 2025. All ten source exports matched their archived checksums. No work was excluded and no OpenAlex work ID appeared twice. The exported works omit the record-level retraction field, so retraction eligibility relies on the recorded non-retracted API filter.
+- Built 108 primary and 12 extension country-year rows. All 480 comparisons agreed with the saved OpenAlex country-year aggregates for the primary, strict, expanded and primary article-only definitions. This comparison checks the focal-country AI corpus. The annual scientific denominators and worldwide counts are the saved grouped counts. [Primary panel](../data/processed/country_year_2016_2024.csv) · [2025 panel](../data/processed/country_year_2025.csv) · [Count reconciliation](../outputs/tables/phase2_count_reconciliation.csv)
+- In the 2016–2024 expanded corpus, 17,428 works have at least one byline author without a recorded country and 6,839 have an unresolved first-author country. In the 2025 extension, these counts are 5,831 and 2,422. The preparation preserves these fields and nullable leadership status. The frozen UNCTAD crosswalk leaves `XK` unmapped, which affects 10 primary-period works and one extension work. [Data quality report](../outputs/reports/phase2_data_quality.json)
+- One normalized DOI maps to two distinct OpenAlex work IDs. Their recorded titles differ. Both IDs remain in the corpus, and the candidate pair is saved in the local DOI audit for publisher-level validation. All 40 initially truncated lists were expanded during collection and are marked in the prepared data.
+- Kept confirmed cross-border co-authorship distinct from affiliation-based collaboration and used all recorded countries in fractional weights. Phase 2 made no OpenAlex data requests and spent $0. No estimates or hypothesis tests were run.
+
+### Phase 3 approval gate
+
+1. Calculate the four sets of research metrics using the prepared counts and documented denominators, including annual trends and pooled three-year periods.
+2. Assess baseline comparability with the three baseline measures, compare the African countries with economic peers, and report cases with weak comparability.
+3. Run the planned exploratory associations, convergence analysis and repeated-country comparisons. Save the statistics and reproducible scripts and report evidential limits before the Phase 4 gate.

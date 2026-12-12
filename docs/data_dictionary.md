@@ -34,3 +34,35 @@ The sensitivity publication-count tables use the three AI definitions in the pro
 ## UNCTAD crosswalk
 
 `unctad_development_status.csv` records the source economy name and `m49` membership code, the mapped ISO2 code where available, and `development_group` (`developing` or `developed`). Read `m49` as text to preserve leading zeros and UNCTAD-specific suffixes.
+
+## Phase 2 publication datasets
+
+The same schemas are used in `data/processed/phase2/primary/` and `data/processed/phase2/extension/`. Parquet field types and names are defined in [the preparation script](../src/prepare_publications.py).
+
+| File | Row key | Contents |
+| --- | --- | --- |
+| `publications.parquet` | `work_id` | OpenAlex ID, normalized DOI, title, year/date, work type, topical subfields and the three AI flags, two affiliation-country lists, authorship coverage and truncation flags, and first-author metadata. `retraction_verified_by` records whether eligibility was checked from the exported field or the archived extraction filter. |
+| `authorships.parquet` | `work_id`, `byline_index` | Authorship in original OpenAlex list order, with positions, author and institution identifiers, country lists, corresponding-author indicator, and raw affiliation text for later validation. An empty country list leaves the author’s institutional country unresolved. Missing author IDs do not erase authorships. |
+| `publication_country.parquet` | `work_id`, `country` | One link per focal country with a recorded affiliation on the publication. Stores eligibility variants, fractional credit, collaboration category, foreign and unresolved partners, confirmation of cross-border co-authorship, and nullable local first-author flags. |
+
+`ai_primary`, `ai_strict` and `ai_expanded` are the protocol definitions. `api_author_countries` aggregates the OpenAlex authorship country field. `countries` also incorporates countries listed on matched institutions. `api_focal_membership` identifies links supported directly by the API authorship country field. `fractional_credit` is one divided by the number of distinct recorded countries on the work, including non-focal countries and countries without a UNCTAD match.
+
+`first_author_local_inclusive` is true with a recorded focal-country affiliation. `first_author_local_exclusive` is true with exactly the focal country and adequate affiliation coverage. An explicitly foreign affiliation resolves exclusive status as false. A null flag represents insufficient evidence for that definition. First-author leadership uses confirmed cross-border co-authorship among distinct byline entries.
+
+`collaboration` is one of `domestic`, `south_south`, `north_south` or `unknown`. `mixed_north_south_partners` flags both a known developed and known developing foreign partner. `single_author_multinational_only` flags the cases where one byline author carries the focal-country and foreign evidence and a cross-border pair of authors cannot be confirmed.
+
+## Phase 2 country-year inputs
+
+`country_year_2016_2024.csv` and `country_year_2025.csv` match the period-specific `country_year.parquet` files. The row key is `country` (ISO2) and `year`. Both use the same schema.
+
+| Column group | Meaning |
+| --- | --- |
+| Country and baseline fields | ISO2, ISO3, country name, region, FY2016 income group, and 2013–2015 means of population, PPP GDP per capita and eligible scientific output. |
+| World Bank fields | Annual inputs listed above. Blank values preserve source gaps. |
+| `*_api` and `*_world_api` | National and worldwide grouped whole counts. Article-only columns use articles in both numerators and denominators. |
+| `ai_*_local` | Whole counts from the local work–country links by AI definition, including a primary article-only count. |
+| `primary_collaboration_*_local` | Primary-AI counts in the four exclusive collaboration categories. Their sum is the local primary-AI count. The other collaboration flags may overlap. |
+| `primary_local_first_*_numerator_local` and `*_denominator_local` | Inclusive or exclusive local first-author counts and their eligible bases among confirmed cross-border works. Each denominator counts links with that status known. |
+| `ai_*_fractional_local` | Sum of country credits by AI definition. Treat these as fractional publication output; the panel’s scientific-output denominators use whole counts. |
+
+The [count reconciliation](../outputs/tables/phase2_count_reconciliation.csv) compares each local AI definition with its focal-country aggregate. `corpus_api_minus_grouped` uses the original API country field, and `institution_country_increment` measures any additional link based on recorded institution codes. The [data quality report](../outputs/reports/phase2_data_quality.json) contains coverage, exclusions, duplicate checks and missing-data counts. The local `shared_doi_audit.parquet` stores candidate records for review by DOI.

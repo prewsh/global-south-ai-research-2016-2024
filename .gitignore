@@ -35,3 +35,7 @@ outputs/reports/*
 !outputs/reports/openalex_preflight_2025.json
 !outputs/reports/extraction_manifest_2025.json
 !outputs/reports/openalex_supplementary_counts.json
+!data/processed/country_year_2016_2024.csv
+!data/processed/country_year_2025.csv
+!outputs/reports/phase2_data_quality.json
+!outputs/tables/phase2_count_reconciliation.csv

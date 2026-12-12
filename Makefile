@@ -35,3 +35,13 @@ audit-counts:
 
 supplementary-counts:
 	$(PYTHON) src/collect_supplementary_counts.py
+
+.PHONY: prepare-publications country-year phase2
+prepare-publications:
+	$(PYTHON) src/prepare_publications.py
+
+country-year:
+	$(PYTHON) src/build_country_year.py
+
+phase2: prepare-publications
+	$(MAKE) country-year

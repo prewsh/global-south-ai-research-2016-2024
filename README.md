@@ -25,6 +25,12 @@ Run `make sources` to reproduce the World Bank indicators and the UNCTAD classif
 - Run `make supplementary-counts` for the 2025 national and worldwide counts and the grouped counts needed for the AI-definition and publication-type sensitivity checks. It uses the audited primary totals and caches each new query.
 - Run `make sources` to rebuild the World Bank and UNCTAD tables. The 2025 World Bank extension is a separate CSV. Blank values are source gaps.
 
+## Prepare the analysis inputs
+
+Run `make phase2` with the verified local OpenAlex exports in `data/raw/openalex`. The target checks those files against their extraction manifests and runs offline. It creates separate Parquet datasets in `data/processed/phase2/primary` and `data/processed/phase2/extension`. To rebuild the annual panels and quality report from existing Parquet, run `make country-year`.
+
+The [2016–2024 country-year CSV](data/processed/country_year_2016_2024.csv), [2025 extension CSV](data/processed/country_year_2025.csv), [reconciliation table](outputs/tables/phase2_count_reconciliation.csv) and [quality report](outputs/reports/phase2_data_quality.json) are available in Git. The original cached archives and the work- and author-level Parquet datasets are stored locally. See the [data dictionary](docs/data_dictionary.md) for keys and units.
+
 ## Storage
 
 - `config/` fixes country eligibility, study years and data definitions.
