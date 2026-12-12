@@ -42,3 +42,8 @@ outputs/reports/*
 !outputs/tables/phase3/
 !outputs/reports/phase3_run_manifest.json
 !outputs/reports/phase3_findings.md
+!outputs/tables/phase4/
+!outputs/reports/phase4_run_manifest.json
+!outputs/reports/phase4_robustness_validation.md
+
+!outputs/reports/phase4_fractional_query_manifest.json

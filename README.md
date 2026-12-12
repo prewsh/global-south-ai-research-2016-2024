@@ -35,6 +35,10 @@ The [2016–2024 country-year CSV](data/processed/country_year_2016_2024.csv), [
 
 Run `make phase3` from the prepared Phase 2 datasets. It uses the saved 2016–2024 country-year panel and local primary work–country Parquet, and makes no API requests. The [Phase 3 method](docs/phase3_analysis_method.md), [result tables](outputs/tables/phase3) and [preliminary findings](outputs/reports/phase3_findings.md) are public. The 2025 extension is reserved for sensitivity analysis.
 
+## Robustness and external validation
+
+Run `make phase4` with the prepared datasets, frozen CSET archives and archived grouped counts to rebuild the quantitative checks offline. `make phase4-fractional` is the guarded OpenAlex collection command for the fractional denominator buckets if they ever need refreshing. The [validation method](docs/phase4_validation_method.md), [Phase 4 tables](outputs/tables/phase4) and [robustness and validation report](outputs/reports/phase4_robustness_validation.md) describe the checks and results.
+
 ## Storage
 
 - `config/` fixes country eligibility, study years and data definitions.

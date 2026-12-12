@@ -50,4 +50,4 @@ The mean local-first share change in the African sample was 11.0 percentage poin
 
 ## Work remaining
 
-Phase 4 will test whether the conclusions hold under different AI definitions, document types, counting and affiliation rules, exclusion of influential countries, and inclusion of 2025. It will compare a stratified sample with publisher records and check comparable trends against CSET. The worldwide fractional scientific-output denominator still requires a compatible source before fractional specialization can be measured. Phase 5 will use the validated results for figures, final tables and the paper-ready summary.
+Phase 4 will test whether the conclusions hold under different AI definitions, document types, counting and affiliation rules, exclusion of influential countries, and inclusion of 2025. It will compare a stratified sample with publisher records and check comparable trends against CSET. The follow-up [Phase 4 report](phase4_robustness_validation.md) documents a compatible grouped denominator and the fractional specialization results. Phase 5 will use the validated results for figures, final tables and the paper-ready summary.

@@ -49,3 +49,14 @@ phase2: prepare-publications
 .PHONY: phase3
 phase3:
 	$(PYTHON) src/analyze_phase3.py
+
+.PHONY: phase4 phase4-fractional
+phase4:
+	$(PYTHON) src/phase4_sensitivity.py
+	$(PYTHON) src/phase4_cset_validation.py
+	$(PYTHON) src/select_publisher_audit.py
+	$(PYTHON) src/phase4_publisher_impact.py
+	$(PYTHON) src/phase4_fractional_denominators.py --from-manifest
+
+phase4-fractional:
+	$(PYTHON) src/phase4_fractional_denominators.py
