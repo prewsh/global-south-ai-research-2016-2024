@@ -1,0 +1,67 @@
+{
+  "source_commit": "34b39b3e3aa58d95a51e955cefe2900ef9ddd1c6",
+  "source_checksums_file": "source_checksums.json",
+  "source_checksums_sha256": "fc3f09f49f022542dc0d5be38baa42c988318e4f79c636ff8f7ae5303f6caecf",
+  "source_files_verified": 14,
+  "cash_spent_usd": 0,
+  "openalex_requests": 0,
+  "api_requests": 0,
+  "countries": 18,
+  "primary_country_years": 180,
+  "baseline_country_years": 54,
+  "primary_inputs_observed": {
+    "population": 180,
+    "real_gdp_per_capita_ppp": 180,
+    "gni_per_capita_atlas": 180,
+    "real_gni_per_capita": 153,
+    "real_gdp_per_capita_growth": 180,
+    "real_gdp_growth": 180,
+    "rd_expenditure_pct_gdp": 100,
+    "researchers_per_million": 88,
+    "internet_use_pct": 176,
+    "research_intensity": 180,
+    "real_gdp_per_capita_ppp_growth_pct": 180,
+    "real_gdp_per_capita_ppp_lag1": 180,
+    "real_gdp_per_capita_ppp_lag2": 180,
+    "delta_log_real_gdp_per_capita_ppp_lag2": 180
+  },
+  "extension_countries_with_publications": 11,
+  "transition_events": {
+    "july": 8,
+    "january": 7
+  },
+  "outputs": {
+    "panel_2015_2024.csv": {
+      "rows": 180,
+      "sha256": "38a7c7db5e89e0c9adf9cb39aa83767c461fbc25c35574aaa5890f7d89e728ce"
+    },
+    "baseline_2012_2014.csv": {
+      "rows": 54,
+      "sha256": "39d58b52f69b2c985a9a04c255647b7cd1434a3445bbf2ad4c6d963e3372755f"
+    },
+    "extension_2025.csv": {
+      "rows": 18,
+      "sha256": "874256c9ae27fba7266f25e9ed7fa3bc0cfe23a78633fd59ab31281e1eee22cf"
+    },
+    "field_panel_2015_2024.csv": {
+      "rows": 4860,
+      "sha256": "75b388f6968fe5db69418e00daad2c96ed16c16d56f7bafae20ea1b209dc7841"
+    },
+    "field_baseline_2012_2014.csv": {
+      "rows": 1458,
+      "sha256": "9033ca8b7136f1f479acfb12ca249d73300aee25a608364b2b4700e94ea6e6e7"
+    },
+    "income_transitions.csv": {
+      "rows": 15,
+      "sha256": "06f8ebf463e6c6c55f2ebd0794acfa2b62673db633941c9f80bd4d31d12e8181"
+    },
+    "income_trajectories.csv": {
+      "rows": 54,
+      "sha256": "e4e1c900f1c5d373aabf3717b9ae55e7405a3f99b0cdfa9dc28635d74b494bae"
+    },
+    "missing_data.csv": {
+      "rows": 315,
+      "sha256": "8d7f39bd29c275e5ae836237fdaafc2511e0428a9d9a3b6cb3ca5aab3a2530dc"
+    }
+  }
+}

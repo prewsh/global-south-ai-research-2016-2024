@@ -26,3 +26,8 @@ phase7-collect:
 	$(PYTHON) src/collect_phase7_fields.py --collect
 	$(PYTHON) src/build_phase7_bibliometrics.py --collect
 	$(PYTHON) src/collect_phase7_sources.py --collect
+
+.PHONY: phase8
+
+phase8:
+	$(PYTHON) src/build_phase8_panel.py

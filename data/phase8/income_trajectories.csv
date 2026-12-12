@@ -1,0 +1,55 @@
+iso2,iso3,country,region,classification_window,first_year,last_year,upward_events,downward_events,transition_events,trajectory
+NG,NGA,Nigeria,Africa,july,2015,2024,0,0,0,stable
+NG,NGA,Nigeria,Africa,july_post_baseline,2016,2024,0,0,0,stable
+NG,NGA,Nigeria,Africa,january,2015,2024,0,0,0,stable
+EG,EGY,Egypt,Africa,july,2015,2024,0,0,0,stable
+EG,EGY,Egypt,Africa,july_post_baseline,2016,2024,0,0,0,stable
+EG,EGY,Egypt,Africa,january,2015,2024,0,0,0,stable
+KE,KEN,Kenya,Africa,july,2015,2024,1,0,1,upward
+KE,KEN,Kenya,Africa,july_post_baseline,2016,2024,0,0,0,stable
+KE,KEN,Kenya,Africa,january,2015,2024,1,0,1,upward
+ZA,ZAF,South Africa,Africa,july,2015,2024,0,0,0,stable
+ZA,ZAF,South Africa,Africa,july_post_baseline,2016,2024,0,0,0,stable
+ZA,ZAF,South Africa,Africa,january,2015,2024,0,0,0,stable
+DZ,DZA,Algeria,Africa,july,2015,2024,1,1,2,reversal
+DZ,DZA,Algeria,Africa,july_post_baseline,2016,2024,1,1,2,reversal
+DZ,DZA,Algeria,Africa,january,2015,2024,0,1,1,downward
+BW,BWA,Botswana,Africa,july,2015,2024,0,0,0,stable
+BW,BWA,Botswana,Africa,july_post_baseline,2016,2024,0,0,0,stable
+BW,BWA,Botswana,Africa,january,2015,2024,0,0,0,stable
+PK,PAK,Pakistan,Asia,july,2015,2024,0,0,0,stable
+PK,PAK,Pakistan,Asia,july_post_baseline,2016,2024,0,0,0,stable
+PK,PAK,Pakistan,Asia,january,2015,2024,0,0,0,stable
+ID,IDN,Indonesia,Asia,july,2015,2024,2,1,3,reversal
+ID,IDN,Indonesia,Asia,july_post_baseline,2016,2024,2,1,3,reversal
+ID,IDN,Indonesia,Asia,january,2015,2024,2,1,3,reversal
+BD,BGD,Bangladesh,Asia,july,2015,2024,1,0,1,upward
+BD,BGD,Bangladesh,Asia,july_post_baseline,2016,2024,0,0,0,stable
+BD,BGD,Bangladesh,Asia,january,2015,2024,1,0,1,upward
+MY,MYS,Malaysia,Asia,july,2015,2024,0,0,0,stable
+MY,MYS,Malaysia,Asia,july_post_baseline,2016,2024,0,0,0,stable
+MY,MYS,Malaysia,Asia,january,2015,2024,0,0,0,stable
+TH,THA,Thailand,Asia,july,2015,2024,0,0,0,stable
+TH,THA,Thailand,Asia,july_post_baseline,2016,2024,0,0,0,stable
+TH,THA,Thailand,Asia,january,2015,2024,0,0,0,stable
+KZ,KAZ,Kazakhstan,Asia,july,2015,2024,0,0,0,stable
+KZ,KAZ,Kazakhstan,Asia,july_post_baseline,2016,2024,0,0,0,stable
+KZ,KAZ,Kazakhstan,Asia,january,2015,2024,0,0,0,stable
+BO,BOL,Bolivia,Latin America,july,2015,2024,0,0,0,stable
+BO,BOL,Bolivia,Latin America,july_post_baseline,2016,2024,0,0,0,stable
+BO,BOL,Bolivia,Latin America,january,2015,2024,0,0,0,stable
+GT,GTM,Guatemala,Latin America,july,2015,2024,1,0,1,upward
+GT,GTM,Guatemala,Latin America,july_post_baseline,2016,2024,1,0,1,upward
+GT,GTM,Guatemala,Latin America,january,2015,2024,1,0,1,upward
+HN,HND,Honduras,Latin America,july,2015,2024,0,0,0,stable
+HN,HND,Honduras,Latin America,july_post_baseline,2016,2024,0,0,0,stable
+HN,HND,Honduras,Latin America,january,2015,2024,0,0,0,stable
+BR,BRA,Brazil,Latin America,july,2015,2024,0,0,0,stable
+BR,BRA,Brazil,Latin America,july_post_baseline,2016,2024,0,0,0,stable
+BR,BRA,Brazil,Latin America,january,2015,2024,0,0,0,stable
+CO,COL,Colombia,Latin America,july,2015,2024,0,0,0,stable
+CO,COL,Colombia,Latin America,july_post_baseline,2016,2024,0,0,0,stable
+CO,COL,Colombia,Latin America,january,2015,2024,0,0,0,stable
+MX,MEX,Mexico,Latin America,july,2015,2024,0,0,0,stable
+MX,MEX,Mexico,Latin America,july_post_baseline,2016,2024,0,0,0,stable
+MX,MEX,Mexico,Latin America,january,2015,2024,0,0,0,stable

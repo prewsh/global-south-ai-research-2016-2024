@@ -16,7 +16,7 @@ Income values use `low_income`, `lower_middle_income`, `upper_middle_income` and
 
 Population is a person count and GDP per capita PPP is in constant 2021 international dollars. Scientific publications are whole attributed work counts. Annual research intensity is publications per million residents. Pooled baseline intensity uses the three-year sum of publications and the three-year sum of population. The distance is the root mean square of the three signed standardized log gaps. A pair passes the baseline screen at root mean square ≤ 1 and maximum absolute standardized gap ≤ 1.5.
 
-Archived inputs in [data/processed](../data/processed/) are provenance and reuse candidates. Their coverage and definitions are recorded in the [methodology amendment](methodology_amendment.md). The 180-row merged analytical panel is a Phase 8 product. Any missing source value in that panel will be null, with its coverage documented.
+Archived inputs in [data/processed](../data/processed/) are provenance and reuse candidates. Their coverage and definitions are recorded in the [methodology amendment](methodology_amendment.md). The 180-row merged analytical panel is available with its missing-value checks. [Phase 8 preparation](phase8_preparation.md)
 
 ## Phase 7 source tables
 
@@ -36,3 +36,24 @@ Archived inputs in [data/processed](../data/processed/) are provenance and reuse
 OpenAlex `scope` uses ISO alpha-2 or `world`. `period` is `baseline` (2012–2014) or `primary` (2015–2024). A source value of `verified_archive` denotes an archived figure or a matching current grouped count. `phase7_field_total` is a science total derived from the matching field response. `phase7_grouped` denotes a new annual aggregate for an uncovered or refreshed scope. Publisher adjustments are tracked in separate columns. Primary AI uses any assigned OpenAlex topic in subfield 1702. Strict AI requires the primary topic to be in that subfield.
 
 World Bank GDP per capita PPP uses constant 2021 international dollars. Atlas GNI per capita uses current US dollars. Real GNI per capita uses constant 2015 US dollars. GDP growth, GDP per capita growth, R&D expenditure and internet use are percentages. Researcher density is full-time equivalents per million inhabitants. [Source versions and metadata](../data/phase7/external_source_manifest.json) · [Coverage report](phase7_collection.md)
+
+## Phase 8 analytical panels
+
+The [primary panel](../data/phase8/panel_2015_2024.csv), [baseline](../data/phase8/baseline_2012_2014.csv) and [extension](../data/phase8/extension_2025.csv) have the same columns, keyed by `iso2` (or `iso3`) and `year`. The [primary](../data/phase8/field_panel_2015_2024.csv) and [baseline](../data/phase8/field_baseline_2012_2014.csv) field panels add `field_id` to that key. The [events table](../data/phase8/income_transitions.csv) adds `alignment` to the country-year key and preserves the effective date recorded for each move. The [trajectory table](../data/phase8/income_trajectories.csv) uses `iso2` and `classification_window`. [Validation details](phase8_preparation.md)
+
+| Columns | Units and interpretation |
+| --- | --- |
+| `fy2016_income_group`, `fy2015_income_group` | Fixed baseline group and alternative group for comparison. |
+| `january_*`, `july_*`, `previous_*_income_group` | Income class, its World Bank fiscal year, effective date, GNI reference year and change from the previous observation under the same alignment. The previous July group is observed in January of the current calendar year. |
+| Source indicators and `*_uis` | World Bank variables use the Phase 7 units. The direct UNESCO R&D variables and their qualifiers remain separately sourced. |
+| `*_publications`, `world_*_publications` | Eligible whole or fractional counts by definition. Each worldwide count is repeated across countries within a year. |
+| `research_intensity`, `fractional_research_intensity` | Whole or fractional scientific publications per million residents. |
+| `*_global_share_pct` | National output divided by worldwide output using the same count basis, expressed as a percentage. |
+| `*_national_share_pct`, `*_world_share_pct` | AI share of science in the national or world corpus for the stated AI and count definitions, expressed as a percentage. |
+| `*_relative_specialization` | National AI share divided by the worldwide share for the same definition. An index of 1 means the shares are equal. |
+| `*_growth_pct`, `research_economic_growth_gap_pp` | Adjacent-year percentage growth. The gap subtracts derived real GDP per capita PPP growth from research intensity growth in percentage points. |
+| `log_*`, `delta_log_*`, `*_lag1`, `*_lag2` | Natural logs, adjacent-year differences in natural logs, and values from one or two calendar years earlier. |
+| `missing_*` | Boolean flags for missing original or scope-specific input data. The missingness table also counts blank source qualifiers, which may indicate no qualifier on an observed value. [Missingness table](../data/phase8/missing_data.csv). |
+| `field_publications`, `world_field_publications`, `*_field_share_pct`, `relative_field_specialization` | Counts, shares and the ratio of the national share to the world share for each primary field. The unclassified bucket has counts and shares. |
+
+The [quality manifest](../data/phase8/quality_manifest.json) records model-input coverage and output checksums. The archived 2025 inputs omit some national and economic series, field counts, fractional counts and the new July group. Missing extension values stay blank. [Source fingerprints](../data/phase8/source_checksums.json)

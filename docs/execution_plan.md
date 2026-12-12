@@ -5,8 +5,8 @@ The expanded study uses a $0 budget. Each phase ends with a report on completed 
 | Phase | Status | Work and output |
 | --- | --- | --- |
 | 6 · Design | Complete | Revised protocol, targeted literature matrix, verified sample and income history, baseline comparison, repository amendment. |
-| 7 · Collect | Complete, ready for review | [Reconciled OpenAlex series, nine World Bank indicators, income histories, UNESCO data and external benchmarks](phase7_collection.md). |
-| 8 · Prepare | Pending | Validated 180-row research and economic panel, separate baseline and extension, lag variables, income transitions and join checks. |
+| 7 · Collect | Complete | [Reconciled OpenAlex series, nine World Bank indicators, income histories, UNESCO data and external benchmarks](phase7_collection.md). |
+| 8 · Prepare | Complete, ready for review | [Validated 180-row analytical panel, separate baseline and extension, field shares, income transitions and checks](phase8_preparation.md). |
 | 9 · Analyze | Pending | Five research-question results, within-country associations, divergence and transition descriptions, regional and disciplinary comparisons. |
 | 10 · Validate | Pending | Sensitivity and external validation reports, including counting, coverage, income timing, influential countries and uncertainty. |
 | 11 · Package | Pending | Public datasets, independently reviewed code, manuscript-ready charts and tables, findings and final execution report. |
@@ -25,9 +25,17 @@ The expanded study uses a $0 budget. Each phase ends with a report on completed 
 The upper planning scenario for one complete query per grouped scope is **285 grouped requests** for core collections before reuse. This allows 38 year-grouped science and AI requests (18 countries plus world, two metrics) and 247 primary-field requests (19 scopes × 13 years, including the baseline). At the Phase 6 list rate, this uses **$0.0285 of free allowance** before retries, with roughly 4–8 minutes of active request time at the observed Phase 6 pace. It is a planning estimate. Capture the final count, runtime and live allowance in the Phase 7 preflight after validating fields and known exclusions. Article-only science and AI would add up to 38 grouped calls. A separate full fractional collection would add roughly 470 grouped calls before reuse, subject to grouping and denominator feasibility. Cash spending remains $0. No work-level extraction is planned for the main analysis. [Measured Phase 6 request and allowance data](../data/phase6/phase6_inputs.json)
 
 
-## Phase 8 next actions
+## Phase 8 preparation steps
 
 1. Check the country code and year keys across the frozen sources and build the 180-row primary dataset, with the 54-row baseline separate.
 2. Join historical income classifications and label changes against the correct fiscal year. Preserve both the July primary alignment and the January sensitivity.
 3. Compute research intensity, publication shares and growth, and create the one- and two-year economic lags. Use baseline values for 2015 growth. Preserve missingness and compatible numerator and denominator universes.
 4. Verify the expected 18 × 10 panel, the original transition ledger, and field and science totals. Summarize coverage and stop for review. [Phase 7 handoff](phase7_collection.md#phase-8-handoff)
+
+
+## Phase 9 next actions
+
+1. Describe annual publication growth, research intensity and global publication share across all 18 countries.
+2. Examine when research intensity and real GDP per capita grew at different rates. Fit the specified country and year fixed-effects and first-difference models, check contemporaneous and lagged associations, and record which observations each model uses.
+3. Compare the income transition histories and stable cases descriptively. Examine regional patterns within the fixed baseline income groups and check whether the available countries support exploratory interactions.
+4. Compare field composition and AI specialization using the verified national and worldwide denominators. Organize the findings and uncertainty around the five research questions, then stop for review. [Analysis protocol](research_protocol.md#outcomes-and-analysis)

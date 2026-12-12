@@ -1,0 +1,19 @@
+{
+  "source_commit": "34b39b3e3aa58d95a51e955cefe2900ef9ddd1c6",
+  "sha256": {
+    "config/countries.csv": "ec5b612e111156bc59f3c07be4854f4de2cc1c9910889b1440a3fac074f8beba",
+    "config/research_config.yaml": "2e0d3c1c9621200457d4b5bf3668819cddccd884dfe3fed114118ef382fb97cd",
+    "data/phase6/income_transitions.csv": "9233913c26d2089a21a8effc47c6705c6086c5a3c38ca085239fa4f118c43da5",
+    "data/phase7/external_source_manifest.json": "69cf31110c07b945f602bd416695abcb2c15ed18a7239535e94054bcec4863d1",
+    "data/phase7/income_source_history.csv": "20ea508f89ed35e5d7f41d675cf0b678f8a44d0d1bdfb546967142a96fdb2722",
+    "data/phase7/openalex_annual_counts.csv": "5ebbe0e148c0277ca48cb2f9b89f8adf5df30e0ee873cbbacdb3a732108f1f6e",
+    "data/phase7/openalex_field_counts.csv": "b52f0784038622c386e4028c0adaac688cdc304c97153f363ffea1a9727e77ec",
+    "data/phase7/openalex_field_queries.json": "fe625f456702941cd27bfc1322f7f3489d1b36032f8235197395fc24e737b675",
+    "data/phase7/openalex_fractional_counts.csv": "c288b7b616180d0055e7e4be3b030eb8edd350001ee4249cec05fa0432d749ae",
+    "data/phase7/publisher_exclusion_ledger.csv": "b5deb9b6773dfae6874f1a252a783a2d4de35acf653a302a95ad63b36d987c2d",
+    "data/phase7/uis_research_inputs.csv": "4963f5e61c300259f732eba13e017e53ef8efd98d4ed98e3ca4447dde29224cf",
+    "data/phase7/world_bank_indicators.csv": "538ac0d20b69941e2c6b167a1d5a87d2d9a39f5c1b3e3b23f8be85f0b910f471",
+    "data/processed/publication_counts_2025.csv": "ba56e2867ec352781a1bc9045f7d3ab547393d154c854722a88dc308cd07daf0",
+    "data/processed/worldbank_indicators_2025.csv": "015a6504ca2fc4c25dbf8236f530f4eca25a52b93f78caf4c07731798fd6fbd3"
+  }
+}

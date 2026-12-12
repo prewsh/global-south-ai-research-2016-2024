@@ -1,0 +1,16 @@
+iso2,iso3,country,year,alignment,previous_group,income_group,direction,fiscal_year,effective_date,gni_reference_year,study_boundary
+KE,KEN,Kenya,2015,july,low_income,lower_middle_income,up,2016,2015-07-01,2014,True
+KE,KEN,Kenya,2016,january,low_income,lower_middle_income,up,2016,2015-07-01,2014,False
+DZ,DZA,Algeria,2020,july,upper_middle_income,lower_middle_income,down,2021,2020-07-01,2019,False
+DZ,DZA,Algeria,2024,july,lower_middle_income,upper_middle_income,up,2025,2024-07-01,2023,False
+DZ,DZA,Algeria,2021,january,upper_middle_income,lower_middle_income,down,2021,2020-07-01,2019,False
+ID,IDN,Indonesia,2020,july,lower_middle_income,upper_middle_income,up,2021,2020-07-01,2019,False
+ID,IDN,Indonesia,2021,july,upper_middle_income,lower_middle_income,down,2022,2021-07-01,2020,False
+ID,IDN,Indonesia,2023,july,lower_middle_income,upper_middle_income,up,2024,2023-07-01,2022,False
+ID,IDN,Indonesia,2021,january,lower_middle_income,upper_middle_income,up,2021,2020-07-01,2019,False
+ID,IDN,Indonesia,2022,january,upper_middle_income,lower_middle_income,down,2022,2021-07-01,2020,False
+ID,IDN,Indonesia,2024,january,lower_middle_income,upper_middle_income,up,2024,2023-07-01,2022,False
+BD,BGD,Bangladesh,2015,july,low_income,lower_middle_income,up,2016,2015-07-01,2014,True
+BD,BGD,Bangladesh,2016,january,low_income,lower_middle_income,up,2016,2015-07-01,2014,False
+GT,GTM,Guatemala,2018,july,lower_middle_income,upper_middle_income,up,2019,2018-07-01,2017,False
+GT,GTM,Guatemala,2019,january,lower_middle_income,upper_middle_income,up,2019,2018-07-01,2017,False
