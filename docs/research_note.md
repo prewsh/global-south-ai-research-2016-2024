@@ -45,6 +45,7 @@ This is the single dated record of research activity, decisions and evidence for
 - **11:55 WAT.** Checked 2020 against the grouped count: 27,877 distinct works across 279 list pages. Complete authorship lists retrieved for 2 initially truncated records.
 - **12:03 WAT.** Checked 2021 against the grouped count: 31,632 distinct works across 317 list pages. Complete authorship lists retrieved for 2 initially truncated records.
 - **12:15 WAT.** Checked 2022 against the grouped count: 33,303 distinct works across 334 list pages. Complete authorship lists retrieved for 3 initially truncated records.
+- **12:27 WAT.** Checked 2023 against the grouped count: 40,842 distinct works across 409 list pages. Complete authorship lists retrieved for 3 initially truncated records.
 
 ### Remaining research work
 

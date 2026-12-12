@@ -51,6 +51,13 @@
       "hydrated_authorships": 3,
       "filename": "works_2022.jsonl.gz",
       "uncompressed_sha256": "52c846c830d28576964c5dcd6937bd6ab7180ad439e5c88fafc0c4562e5ac1f4"
+    },
+    "2023": {
+      "records": 40842,
+      "list_pages": 409,
+      "hydrated_authorships": 3,
+      "filename": "works_2023.jsonl.gz",
+      "uncompressed_sha256": "da6e9ec307cff318e6e7757e8dfc548725b7dcaf7d083ea74d1059d23ecb4e4e"
     }
   }
 }
