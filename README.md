@@ -2,6 +2,8 @@
 
 A comparative bibliometric study of AI publication growth, specialization, collaboration and first authorship in twelve countries across Africa, Asia and Latin America.
 
+Start with the **[final research package](docs/phase5_output_index.md)** or the **[findings report](docs/findings.md)**. Run `make phase5` to reproduce the paper tables and figures offline from the public aggregate inputs.
+
 The [research note](docs/research_note.md) is the single running record of what we did, how we did it and what remains open. The [research protocol](docs/research_protocol.md) defines the scope and planned methods.
 
 ## Run locally

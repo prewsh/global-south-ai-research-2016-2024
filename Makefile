@@ -60,3 +60,8 @@ phase4:
 
 phase4-fractional:
 	$(PYTHON) src/phase4_fractional_denominators.py
+
+.PHONY: phase5
+phase5:
+	$(PYTHON) src/build_final_tables.py
+	$(PYTHON) src/plot_final_figures.py

@@ -47,3 +47,7 @@ outputs/reports/*
 !outputs/reports/phase4_robustness_validation.md
 
 !outputs/reports/phase4_fractional_query_manifest.json
+!outputs/figures/phase5/
+!outputs/tables/final/
+!outputs/reports/phase5_run_manifest.json
+!outputs/reports/final_research_execution.md

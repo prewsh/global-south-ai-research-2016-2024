@@ -307,13 +307,7 @@ def byline_and_partners():
     return leadership, partners
 
 
-def main():
-    OUTPUT.mkdir(parents=True, exist_ok=True)
-    panel = checked_panel()
-    annual, pooled, changes = summarize(panel)
-    profiles, all_pairs, matches = peer_comparisons(panel, changes)
-    region_period, regional_comparisons = regions_and_tests(pooled, changes)
-    leadership, partners = byline_and_partners()
+def statistical_results(annual, changes):
     rng = np.random.default_rng(SEED)
     associations = []
     for x, y in (
@@ -327,6 +321,18 @@ def main():
     convergence_result = convergence([r["early_relative_specialization"] for r in changes],
                                      [r["recent_relative_specialization"] for r in changes], rng)
     panels = [panel_jackknife(annual, metric) for metric in ("ai_national_share_pct", "inclusive_leadership_pct")]
+
+    return associations, convergence_result, panels
+
+
+def main():
+    OUTPUT.mkdir(parents=True, exist_ok=True)
+    panel = checked_panel()
+    annual, pooled, changes = summarize(panel)
+    profiles, all_pairs, matches = peer_comparisons(panel, changes)
+    region_period, regional_comparisons = regions_and_tests(pooled, changes)
+    leadership, partners = byline_and_partners()
+    associations, convergence_result, panels = statistical_results(annual, changes)
 
     tables = {
         "annual_metrics": annual, "pooled_period_metrics": pooled, "country_changes": changes,

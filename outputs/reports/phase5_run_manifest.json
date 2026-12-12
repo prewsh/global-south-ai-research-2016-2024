@@ -1,0 +1,57 @@
+{
+  "analysis_years": [
+    2016,
+    2024
+  ],
+  "extension_status": "2025 sensitivity only",
+  "cash_spent_usd": 0,
+  "new_openalex_requests": 0,
+  "primary_ai_numerators_changed_by_abstract_correction": false,
+  "confirmed_abstracts_excluded": 2,
+  "correction_sha256": "5ebeaae8f8fe63113c19e091bedca1d8652fe2a834ccf8db23418cd0a2f55724",
+  "table_rows": {
+    "01_baseline_and_peers": 12,
+    "02_publication_growth": 12,
+    "03_ai_specialization": 36,
+    "04_collaboration": 36,
+    "05_first_author_leadership": 36,
+    "06_statistical_comparisons": 31,
+    "07_robustness": 15,
+    "08_data_completeness": 2
+  },
+  "table_sha256": {
+    "01_baseline_and_peers": "da7474f083851782b3df96b46edd511522c34cfbf8843bdab128f0adee1f6950",
+    "02_publication_growth": "af112e1b9a9f033a2f9f02d80e256a540de3eea2182410ff839481a2675a8215",
+    "03_ai_specialization": "daa4777f19cfdee4a020890e8a5cb7b137a4a15145ac9dbcfc7e298fe9b45730",
+    "04_collaboration": "0506f05df3f8fc05e846c0e4fada8b2e1014175222430a2dc47755c13b40fcde",
+    "05_first_author_leadership": "6f3e3f6e2360c8808c315cc44a45e7274b6505f28b1be05e6596a2d9db708519",
+    "06_statistical_comparisons": "167e13f4f0fffef2a0778162f6e953ab65cc451e92b1114b27001bde8e850e0e",
+    "07_robustness": "db402f9ec09cc421679e967b5d7eb2a09b2fbff841034add42a7c015fd9f3d95",
+    "08_data_completeness": "97daab326d1198949ffbb8bd97d5b04cd446a0454bf31b208e559e86ee93c510"
+  },
+  "figure_formats": [
+    "svg",
+    "pdf",
+    "png"
+  ],
+  "figure_sha256": {
+    "figure_01_ai_publication_growth.svg": "6528dcc5144055c79d1728331f3b33b7c05bba3d4523c07839710635f7e55d97",
+    "figure_01_ai_publication_growth.pdf": "e883c346bf57ce8cb58eba8ee9a03406d23a1de206f1b51626d0cd6687872544",
+    "figure_01_ai_publication_growth.png": "34acdf88640eb99a1591f6056dbc15b2a6c0271606b0dd17166beecda7bd3d85",
+    "figure_02_ai_specialization.svg": "46cfed1949176e2608bd73691f4fd240c5c0b1f4abb1697d6a043ad6d9c87039",
+    "figure_02_ai_specialization.pdf": "fd737a31c126da70ccf9e6319bba52e282b7ddd5a8358fe40cf406e5d0749f04",
+    "figure_02_ai_specialization.png": "88195d86022c322ef1c74fdea5936a2734bd2c1f5b4cde5892733ad86b48ef6f",
+    "figure_03_collaboration_patterns.svg": "a3ff450c2da5bc6906fe60b33f52aeb6fd44f0480ea4c8ff5771c0db75cbd37a",
+    "figure_03_collaboration_patterns.pdf": "301beaad37ee12d2021ec10c6e22520eae820e716f27aae72ff2fab9f9fa4671",
+    "figure_03_collaboration_patterns.png": "97d3760fbf82f2e82ee692e259000a745c17d3645645b32fbe741d76d1f79510",
+    "figure_04_first_author_leadership.svg": "59f06dd27b78b4286ebe4927905c1327e2f9c1c4a261b4cbea2e261df18b41bf",
+    "figure_04_first_author_leadership.pdf": "eb2449e215559f9fe264414688ad1f9213c6aaf922d7fac6a4c66e6360c37f07",
+    "figure_04_first_author_leadership.png": "2bd6eea10ded205691dd005dc9ed024e7ec4b98052349567d7d780da298bbf7d",
+    "figure_05_specialization_and_leadership.svg": "11ae4c5b215a82d3980db4bb0c17f3a426c546bec7e0aba5c184d629c5a0b933",
+    "figure_05_specialization_and_leadership.pdf": "62ad18b68e3de75750eb0b4ac76ec61e785bafde373d065f2bb9f90cc861c753",
+    "figure_05_specialization_and_leadership.png": "66759d7358c2bf291f9c011224f8c7ef279cec18b9ca827c3139be5aeb5bc2fb",
+    "figure_06_foreign_partners.svg": "47379f5fce215375cb3eedeb8dadd52606b0527832a638f360760ca2ceb59160",
+    "figure_06_foreign_partners.pdf": "3bcc99d535d348e4d792f200cf7f0600acfae2c9a5515ceb57d113d98f3cdf3c",
+    "figure_06_foreign_partners.png": "9d0f5c9a8db314e87f379c2be6fc0ee3698b59c8235af9ce0484a7f277f1d41f"
+  }
+}

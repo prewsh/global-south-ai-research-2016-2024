@@ -66,3 +66,9 @@ The same schemas are used in `data/processed/phase2/primary/` and `data/processe
 | `ai_*_fractional_local` | Sum of country credits by AI definition. Treat these as fractional publication output; the panel’s scientific-output denominators use whole counts. |
 
 The [count reconciliation](../outputs/tables/phase2_count_reconciliation.csv) compares each local AI definition with its focal-country aggregate. `corpus_api_minus_grouped` uses the original API country field, and `institution_country_increment` measures any additional link based on recorded institution codes. The [data quality report](../outputs/reports/phase2_data_quality.json) contains coverage, exclusions, duplicate checks and missing-data counts. The local `shared_doi_audit.parquet` stores candidate records for review by DOI.
+
+## Final paper tables
+
+The [package index](phase5_output_index.md) links the eight paper tables and six figures. The `support_*.csv` files in `outputs/tables/final` preserve the annual and pooled-period metrics, country changes, regional summaries and peer matches used in the report and figure generation. Percentage-valued shares have the suffix `_pct`. A share change has units of percentage points. `relative_specialization` is a unitless ratio to the worldwide AI share. `ai_per_million` uses annual population or the sum of annual population exposures within a pooled period.
+
+For the final reporting tables, the verified publisher correction removes two source-confirmed 2017 conference abstracts from the affected South African and worldwide scientific counts. The primary AI subset and the leadership and collaboration measures retain their original counts. Table 8 labels which metadata completeness measures are from the frozen corpus and which counts reflect the verified exclusion. The [publisher exclusion table](../outputs/tables/phase4/publisher_exclusion_impact.csv) records the exact corrections.
