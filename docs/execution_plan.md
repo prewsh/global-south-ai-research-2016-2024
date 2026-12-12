@@ -7,9 +7,9 @@ The expanded study uses a $0 budget. Each phase ends with a report on completed 
 | 6 · Design | Complete | Revised protocol, targeted literature matrix, verified sample and income history, baseline comparison, repository amendment. |
 | 7 · Collect | Complete | [Reconciled OpenAlex series, nine World Bank indicators, income histories, UNESCO data and external benchmarks](phase7_collection.md). |
 | 8 · Prepare | Complete | [Validated 180-row analytical panel, separate baseline and extension, field shares, income transitions and checks](phase8_preparation.md). |
-| 9 · Analyze | Complete, ready for review | [Five research-question results and numerical verification](phase9_findings.md). |
-| 10 · Validate | Pending | Sensitivity and external validation reports, including counting, coverage, income timing, influential countries and uncertainty. |
-| 11 · Package | Pending | Public datasets, independently reviewed code, manuscript-ready charts and tables, findings and final execution report. |
+| 9 · Analyze | Complete and reviewed | [Five research-question results and numerical verification](phase9_findings.md). |
+| 10 · Validate | Complete, ready for review | [Validated findings](validated_findings.md), [external benchmarks](phase10_external_validation.md), [coverage audit](phase10_publication_coverage.md) and [robustness checks](phase10_robustness.md). |
+| 11 · Package | Awaiting approval | Public datasets, independently reviewed code, manuscript-ready charts and tables, findings and final execution report. |
 | 12 · Write | Pending | Manuscript, abstract with observed results and supplementary materials after findings review. |
 
 ## Phase 7 collection plan used
@@ -41,9 +41,17 @@ The upper planning scenario for one complete query per grouped scope is **285 gr
 4. Compare field composition and AI specialization using the verified national and worldwide denominators. Organize the findings and uncertainty around the five research questions, then stop for review. [Analysis protocol](research_protocol.md#outcomes-and-analysis)
 
 
-## Phase 10 next actions
+## Phase 10 validation steps
 
-1. Compare like-for-like OpenAlex growth with the frozen NSF, World Bank and CSET benchmarks. Check whether coverage or journal/source composition explains unusually large changes, including Indonesia's publication series.
+1. Compare matched OpenAlex growth with the frozen NSF/Scopus and CSET benchmarks. Use World Bank publication metadata to document the overlap with NSF/Scopus. Check whether coverage or journal/source composition explains unusually large changes, including Indonesia's publication series.
 2. Check whole and fractional counts, article-only and strict AI definitions, alternative economic indicators, the FY2015 comparison, and January transition timing.
 3. Examine the effect of individual countries, pandemic-period exclusions and the divergence threshold. Use the 2025 extension only for countries with matched data and report that subset separately.
 4. Review uncertainty, model support and influence. Document which Phase 9 findings hold up, then stop for the Phase 10 review. [Phase 9 findings](phase9_findings.md)
+
+
+## Phase 11 proposed work
+
+1. Prepare a versioned package of cleaned public data, reproducible scripts, an updated data dictionary and source manifests.
+2. Prepare manuscript-ready figures and tables using the Phase 10 assessments and link each number to its source output.
+3. Reproduce the package from a fresh checkout, verify figure and table values, and record remaining limitations and any independent review.
+4. Bring the final research package back for review before manuscript drafting.

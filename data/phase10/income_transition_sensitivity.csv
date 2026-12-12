@@ -1,0 +1,5 @@
+alignment,boundary_2015_excluded,transition_countries,stable_countries,events,upward_events,downward_events,reversal_countries,transition_country_codes,transition_median_intensity_cagr,stable_median_intensity_cagr
+july,False,5,13,8,6,2,2,BD|DZ|GT|ID|KE,11.172349842997109,7.74200266003453
+july,True,3,15,6,4,2,2,DZ|GT|ID,11.172349842997109,9.953064972137572
+january,False,5,13,7,5,2,1,BD|DZ|GT|ID|KE,11.172349842997109,7.74200266003453
+january,True,5,13,7,5,2,1,BD|DZ|GT|ID|KE,11.172349842997109,7.74200266003453

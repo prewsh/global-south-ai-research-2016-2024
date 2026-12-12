@@ -1,0 +1,15 @@
+baseline_income_definition,region,income_class,countries,median_intensity_cagr_pct,median_gdp_pc_cagr_pct
+fy2015_income_group,Africa,low_income,1,9.953064972137572,2.494917133602259
+fy2015_income_group,Africa,lower_middle_income,2,11.802518942486895,0.6725546328922027
+fy2015_income_group,Africa,upper_middle_income,3,3.9818587374388814,0.18986892871037941
+fy2015_income_group,Asia,low_income,1,12.501029346788739,5.254589465206916
+fy2015_income_group,Asia,lower_middle_income,2,22.76841443855416,2.551925297519353
+fy2015_income_group,Asia,upper_middle_income,3,13.065759643839003,1.7059572771443765
+fy2015_income_group,Latin America,lower_middle_income,3,10.344713206687217,1.4060669400577375
+fy2015_income_group,Latin America,upper_middle_income,3,4.725040244792367,0.7604656012608846
+fy2016_income_group,Africa,lower_middle_income,3,10.638599531269776,2.494917133602259
+fy2016_income_group,Africa,upper_middle_income,3,3.9818587374388814,0.18986892871037941
+fy2016_income_group,Asia,lower_middle_income,3,16.391526098332363,3.2052517721603557
+fy2016_income_group,Asia,upper_middle_income,3,13.065759643839003,1.7059572771443765
+fy2016_income_group,Latin America,lower_middle_income,3,10.344713206687217,1.4060669400577375
+fy2016_income_group,Latin America,upper_middle_income,3,4.725040244792367,0.7604656012608846

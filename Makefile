@@ -36,3 +36,10 @@ phase8:
 
 phase9:
 	$(PYTHON) src/run_phase9_analysis.py
+
+.PHONY: phase10
+
+phase10:
+	$(PYTHON) src/collect_phase10_coverage.py
+	$(PYTHON) src/collect_phase10_index_dates.py
+	$(PYTHON) src/run_phase10_validation.py

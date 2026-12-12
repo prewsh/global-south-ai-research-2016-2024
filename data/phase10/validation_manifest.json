@@ -1,0 +1,109 @@
+{
+  "countries": 18,
+  "main_country_years": 180,
+  "models": 70,
+  "packages": {
+    "numpy": "2.2.6",
+    "pandas": "2.3.3",
+    "patsy": "1.0.3",
+    "scipy": "1.15.3",
+    "statsmodels": "0.14.5"
+  },
+  "cash_spent_usd": 0,
+  "input_sha256": {
+    "data/phase8/panel_2015_2024.csv": "38a7c7db5e89e0c9adf9cb39aa83767c461fbc25c35574aaa5890f7d89e728ce",
+    "data/phase8/baseline_2012_2014.csv": "39d58b52f69b2c985a9a04c255647b7cd1434a3445bbf2ad4c6d963e3372755f",
+    "data/phase8/extension_2025.csv": "874256c9ae27fba7266f25e9ed7fa3bc0cfe23a78633fd59ab31281e1eee22cf",
+    "data/phase8/field_panel_2015_2024.csv": "75b388f6968fe5db69418e00daad2c96ed16c16d56f7bafae20ea1b209dc7841",
+    "data/phase8/income_transitions.csv": "06f8ebf463e6c6c55f2ebd0794acfa2b62673db633941c9f80bd4d31d12e8181",
+    "data/phase9/field_pooled_shares.csv": "d3352fa7f4bb23ec532858f8db8e8e08163b926c86b71190767a959521c14a31",
+    "data/phase9/model_estimates.csv": "b658050538ed0514a6816f25841bde5203b42eea44ed363d871df1184ca172e1",
+    "data/phase8/quality_manifest.json": "8c0aa52a51a4e5c4b8407cf77951585baa3d633e6a6602fc32fad4a15f6a3f6d",
+    "data/phase9/analysis_manifest.json": "4659b8be200b7ecf3f37be10f9f23366319f5d8d006f07f47a08ab98982ece98",
+    "data/phase7/external_publication_benchmarks.csv": "9ad66326fdf6dfba12f0440edd49e653d13a6e0df93349c9de410aa19a728e24",
+    "data/phase7/cset_ai_benchmark.csv": "c7c6e93b5a9bccd469036e0ec186c79dfed5c4e5e83cd5ece3521d4e8f6f1359",
+    "data/phase10/coverage/coverage_budget.json": "1ad032c3fc937890188f624292b472563b7d6f63c02674e4b14b9965242bbf05",
+    "data/phase10/coverage/coverage_queries.json.gz": "3c7f213cdf8f082fed8c503fca9588ba543bea97e9e904f49821a1da0229a4c8",
+    "data/phase10/coverage/coverage_annual.csv": "bce5974535c2d03a573e6aaaea824bac13f88f65b5674f391559273be9f23dd7",
+    "data/phase10/coverage/venue_country_year.csv": "df5cafb4d98ec11fb94b720d3534471dcd63e2617ed61f6198c858feaccbb71b",
+    "data/phase10/coverage/venue_query_reconciliation.csv": "eee0343223fb5c91a5199fad8f92f592a8550701180790942237afe69e4f1b71",
+    "data/phase10/coverage/host_top_buckets.csv": "b36d36c5844595f09f290af3c57fc859a01d36b802d4253ce86c6c87cabb6b23",
+    "data/phase10/coverage/index_date_sample_manifest.json": "d4420c2b0ac61397f52612daa3ef8e1045025e2249a1f2ce2bad3a5eb536de89",
+    "data/phase10/coverage/index_date_sample_summary.csv": "4f46a12284a589db2b7bf9a65a594ccfae2f06404847faa9d62c6c076962b389"
+  },
+  "preferred_nsf_benchmark_coverage": {
+    "NSF_2026_S17": 11,
+    "NSF_SDISC-21": 7
+  },
+  "coverage_audit_cells_matching_phase9": 180,
+  "outputs": {
+    "external_country_validation.csv": {
+      "rows": 65,
+      "sha256": "54649b2ef86261ab255a918f6d8051f9ac10b68a2a812f10e27a5fdd5bb77641"
+    },
+    "external_annual_validation.csv": {
+      "rows": 596,
+      "sha256": "bf13786eab0d10d7ba7b0721ccf229cc29edf4480553375989d62c81473627eb"
+    },
+    "external_benchmark_summary.csv": {
+      "rows": 16,
+      "sha256": "87be4f16cbef0580dce23be8da22adb40d0848a91c8cab5f1f1e37eeabcf7e5c"
+    },
+    "divergence_sensitivity.csv": {
+      "rows": 101,
+      "sha256": "ce94fdafb0f2c3d5dc617449929e53fe6051a7bc2d6cbb4de755e4ef24b9008e"
+    },
+    "income_transition_sensitivity.csv": {
+      "rows": 4,
+      "sha256": "b64c793c3719c66843622825c22bcbc475bb8540f4ec7f42d40d735dc9917c8d"
+    },
+    "baseline_income_sensitivity.csv": {
+      "rows": 14,
+      "sha256": "1b5c93b0e0581e1435fc6fad88a3829458ba8fefb746800662d385a03002f05d"
+    },
+    "country_coverage_validation.csv": {
+      "rows": 18,
+      "sha256": "e345e25ee928fdb77e364dbd5899dec5c05908bade9c9ef9c9315423dd161e69"
+    },
+    "document_type_annual.csv": {
+      "rows": 180,
+      "sha256": "cefd3a14eeba67a2367b5ba84d91b5213bf7d328d5486e9963455a5b7706e904"
+    },
+    "field_growth_decomposition.csv": {
+      "rows": 486,
+      "sha256": "cb8991f750a47a2781e890aada6027c94788c07582ef86ab90d02d307af3042a"
+    },
+    "leading_venue_growth.csv": {
+      "rows": 270,
+      "sha256": "84c1e7c6ce6458372f2669419833eec5911c0882bfd80cbb70b3825750632790"
+    },
+    "leading_host_growth.csv": {
+      "rows": 270,
+      "sha256": "ee315097598cdce1e06cbde7947dec826e0c7f1992c5326b5e391c7563f149bf"
+    },
+    "ai_definition_sensitivity.csv": {
+      "rows": 72,
+      "sha256": "a2b57dea8d21be15383ebade49f2f8b6b4dba396017f9aa537d169fe9a0dd903"
+    },
+    "ai_definition_summary.csv": {
+      "rows": 8,
+      "sha256": "91bff96d33e37dde6051e7022f352b7257c927df32f45c5ef32f2448e1e5ef5a"
+    },
+    "field_share_sensitivity.csv": {
+      "rows": 81,
+      "sha256": "308c7cc80a0180c22e73b55320836746059f3fd5aa7439323f866ef1a6ace69b"
+    },
+    "statistical_sensitivity.csv": {
+      "rows": 70,
+      "sha256": "7cc85b46e30391408c166c7061978492e8825bb4bf30e68f16251de67488f773"
+    },
+    "statistical_model_membership.csv": {
+      "rows": 12600,
+      "sha256": "7a7016b59e2fc5dfdfb18cce7d3f51d6dd4521f180e17b12d6a5fe0ecd8887bf"
+    },
+    "statistical_influence.csv": {
+      "rows": 360,
+      "sha256": "0dd67ac98b7f6458d59a0a8ce6700c5ea39526c68c46058e6a857c50ba9411f9"
+    }
+  }
+}

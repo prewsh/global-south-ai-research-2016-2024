@@ -1,0 +1,9 @@
+definition,excluded_country,countries,national_ai_share_increased,relative_ai_specialization_increased,above_world_benchmark_in_2024
+whole_primary,,18,16,5,3
+whole_primary,ID,17,16,5,3
+whole_strict,,18,17,6,3
+whole_strict,ID,17,17,6,3
+article_primary,,18,17,7,4
+article_primary,ID,17,17,7,4
+fractional_primary,,18,16,7,2
+fractional_primary,ID,17,16,7,2

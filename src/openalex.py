@@ -49,19 +49,28 @@ def write_json(path, value):
     temporary.replace(path)
 
 
-def works_cache_path(params, *, authenticated, work_id=None):
+def endpoint_cache_path(path, params, *, authenticated):
     scope = "authenticated" if authenticated else "anonymous-scout"
-    path = f"/works/{work_id}" if work_id else "/works"
     identity = json.dumps([scope, path, params], sort_keys=True)
     return CACHE / scope / f"{hashlib.sha256(identity.encode()).hexdigest()}.json.gz"
 
 
-def read_works_cache(params, *, authenticated, work_id=None):
-    path = works_cache_path(params, authenticated=authenticated, work_id=work_id)
+def works_cache_path(params, *, authenticated, work_id=None):
+    path = f"/works/{work_id}" if work_id else "/works"
+    return endpoint_cache_path(path, params, authenticated=authenticated)
+
+
+def read_endpoint_cache(path, params, *, authenticated):
+    path = endpoint_cache_path(path, params, authenticated=authenticated)
     if path.exists():
         with gzip.open(path, "rt", encoding="utf-8") as stream:
             return json.load(stream)
     return None
+
+
+def read_works_cache(params, *, authenticated, work_id=None):
+    path = f"/works/{work_id}" if work_id else "/works"
+    return read_endpoint_cache(path, params, authenticated=authenticated)
 
 
 class OpenAlex:
@@ -172,12 +181,18 @@ class OpenAlex:
 
     def works(self, params, *, work_id=None):
         path = f"/works/{work_id}" if work_id else "/works"
-        cache_args = {"authenticated": bool(self.key), "work_id": work_id}
-        cached = read_works_cache(params, **cache_args)
+        return self._cached_request(path, params, singleton=bool(work_id))
+
+    def sources(self, params):
+        return self._cached_request("/sources", params, singleton=False)
+
+    def _cached_request(self, path, params, *, singleton):
+        cache_args = {"authenticated": bool(self.key)}
+        cached = read_endpoint_cache(path, params, **cache_args)
         if cached is not None:
             return cached
-        cache_path = works_cache_path(params, **cache_args)
-        guard = (lambda: self.require_free_capacity(bool(work_id))) if self.key else None
+        cache_path = endpoint_cache_path(path, params, **cache_args)
+        guard = (lambda: self.require_free_capacity(singleton)) if self.key else None
         started = time.monotonic()
         response = self.request(path, params, before_attempt=guard)
         entry = {
