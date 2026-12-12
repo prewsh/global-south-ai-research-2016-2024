@@ -90,3 +90,17 @@ Later analysis will assess peer comparability, validate source records against o
 1. Calculate the four sets of research metrics using the prepared counts and documented denominators, including annual trends and pooled three-year periods.
 2. Assess baseline comparability with the three baseline measures, compare the African countries with economic peers, and report cases with weak comparability.
 3. Run the planned exploratory associations, convergence analysis and repeated-country comparisons. Save the statistics and reproducible scripts and report evidential limits before the Phase 4 gate.
+
+## Phase 3 main analysis
+
+- Analyzed the 108 verified primary-period country-years and used the local work–country data for partner links and first authorship by collaboration type. Preserved 2025 for sensitivity analysis. Phase 3 made no OpenAlex data requests and spent $0. [Run manifest](../outputs/reports/phase3_run_manifest.json) · [Methods](phase3_analysis_method.md)
+- All 12 sampled countries increased their annual primary AI publication counts from 2016 to 2024. AI's share of national research increased between the early and recent pooled periods in all four sampled African countries. Their 2022–2024 relative specialization indexes were each below the global benchmark. [Country changes](../outputs/tables/phase3/country_changes.csv)
+- For the four African countries, the equal-country mean domestic share fell from 59.9% to 51.1% between pooled 2016–2018 and 2022–2024. The South–South and North–South shares increased. Mean inclusive local-first share among confirmed cross-border works with known first-author affiliation fell from 57.1% to 40.4%. All four countries had both a lower local-first share and more local-first publications in absolute terms. [Pooled metrics](../outputs/tables/phase3/pooled_period_metrics.csv) · [Regional summary](../outputs/tables/phase3/regional_period_summary.csv)
+- Used FY2016 income groups and standardized log baseline population, PPP GDP per capita and scientific output for peer comparisons. The nearest same-income matches were Egypt–Indonesia, Kenya–Vietnam, Nigeria–Pakistan and South Africa–Colombia. Three African countries had no same-income Latin American candidate. [Peer comparisons](../outputs/tables/phase3/peer_comparisons.csv)
+- Saved exploratory country-level Spearman associations, convergence estimates, income-stratified reference comparisons, and annual models accounting for repeated observations within countries. The small, purposive country sample limits inference. Results are associations within the sample. The main findings and their table references are in the preliminary report. [Phase 3 findings](../outputs/reports/phase3_findings.md)
+
+### Phase 4 approval gate
+
+1. Run the pre-specified sensitivity comparisons using alternate AI definitions, fractional AI output, article-only counts, alternate collaboration and leadership rules, 2025, and country-exclusion checks. Use whole-count specialization where the available scientific denominator is whole-count.
+2. Validate a stratified set of publication records against publisher or proceedings metadata and compare common measures with CSET where scope aligns.
+3. Record which Phase 3 findings survive those checks and which should be qualified before preparing the final research outputs.

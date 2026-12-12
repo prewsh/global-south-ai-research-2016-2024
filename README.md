@@ -31,6 +31,10 @@ Run `make phase2` with the verified local OpenAlex exports in `data/raw/openalex
 
 The [2016–2024 country-year CSV](data/processed/country_year_2016_2024.csv), [2025 extension CSV](data/processed/country_year_2025.csv), [reconciliation table](outputs/tables/phase2_count_reconciliation.csv) and [quality report](outputs/reports/phase2_data_quality.json) are available in Git. The original cached archives and the work- and author-level Parquet datasets are stored locally. See the [data dictionary](docs/data_dictionary.md) for keys and units.
 
+## Main research analysis
+
+Run `make phase3` from the prepared Phase 2 datasets. It uses the saved 2016–2024 country-year panel and local primary work–country Parquet, and makes no API requests. The [Phase 3 method](docs/phase3_analysis_method.md), [result tables](outputs/tables/phase3) and [preliminary findings](outputs/reports/phase3_findings.md) are public. The 2025 extension is reserved for sensitivity analysis.
+
 ## Storage
 
 - `config/` fixes country eligibility, study years and data definitions.

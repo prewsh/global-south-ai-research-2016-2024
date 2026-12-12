@@ -45,3 +45,7 @@ country-year:
 
 phase2: prepare-publications
 	$(MAKE) country-year
+
+.PHONY: phase3
+phase3:
+	$(PYTHON) src/analyze_phase3.py

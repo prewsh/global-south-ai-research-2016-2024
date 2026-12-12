@@ -39,3 +39,6 @@ outputs/reports/*
 !data/processed/country_year_2025.csv
 !outputs/reports/phase2_data_quality.json
 !outputs/tables/phase2_count_reconciliation.csv
+!outputs/tables/phase3/
+!outputs/reports/phase3_run_manifest.json
+!outputs/reports/phase3_findings.md
