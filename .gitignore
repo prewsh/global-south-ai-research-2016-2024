@@ -29,6 +29,7 @@ data/validation/*
 
 outputs/figures/*
 !outputs/figures/.gitkeep
+!outputs/figures/phase9/
 outputs/tables/*
 !outputs/tables/.gitkeep
 outputs/reports/*

@@ -1,0 +1,355 @@
+model,contrast,omitted_country,estimate
+gdp_levels_lag0,pooled,BD,2.1485328997277087
+gdp_levels_lag0,pooled,BO,1.7196184961598784
+gdp_levels_lag0,pooled,BR,1.6178203666074382
+gdp_levels_lag0,pooled,BW,1.6497029966480479
+gdp_levels_lag0,pooled,CO,1.6214722007782203
+gdp_levels_lag0,pooled,DZ,1.411982829811302
+gdp_levels_lag0,pooled,EG,1.6628044521649303
+gdp_levels_lag0,pooled,GT,1.6249633974159206
+gdp_levels_lag0,pooled,HN,1.6571777549908433
+gdp_levels_lag0,pooled,ID,1.1375359507004095
+gdp_levels_lag0,pooled,KE,1.6948697650915614
+gdp_levels_lag0,pooled,KZ,1.5865806631154546
+gdp_levels_lag0,pooled,MX,1.5378318101983213
+gdp_levels_lag0,pooled,MY,1.6874538075984264
+gdp_levels_lag0,pooled,NG,2.153716902552003
+gdp_levels_lag0,pooled,PK,1.5851182228475558
+gdp_levels_lag0,pooled,TH,1.6438771375565642
+gdp_levels_lag0,pooled,ZA,1.5189704161885205
+gdp_levels_lag1,pooled,BD,2.140388325058029
+gdp_levels_lag1,pooled,BO,1.6710052942149436
+gdp_levels_lag1,pooled,BR,1.5777393887523399
+gdp_levels_lag1,pooled,BW,1.6565463760130423
+gdp_levels_lag1,pooled,CO,1.588772894887345
+gdp_levels_lag1,pooled,DZ,1.358730764222486
+gdp_levels_lag1,pooled,EG,1.6427963223639728
+gdp_levels_lag1,pooled,GT,1.5994712947366811
+gdp_levels_lag1,pooled,HN,1.618655267466879
+gdp_levels_lag1,pooled,ID,1.1537361288213033
+gdp_levels_lag1,pooled,KE,1.6609094373972206
+gdp_levels_lag1,pooled,KZ,1.6075967749140951
+gdp_levels_lag1,pooled,MX,1.5274908988856146
+gdp_levels_lag1,pooled,MY,1.672186430092393
+gdp_levels_lag1,pooled,NG,2.163186942833648
+gdp_levels_lag1,pooled,PK,1.5246084714084318
+gdp_levels_lag1,pooled,TH,1.6235479386155058
+gdp_levels_lag1,pooled,ZA,1.5083749109257234
+gdp_levels_lag2,pooled,BD,2.1909814986500997
+gdp_levels_lag2,pooled,BO,1.722421924309996
+gdp_levels_lag2,pooled,BR,1.6061757367046656
+gdp_levels_lag2,pooled,BW,1.6706465453859576
+gdp_levels_lag2,pooled,CO,1.6183801943673901
+gdp_levels_lag2,pooled,DZ,1.407182212898879
+gdp_levels_lag2,pooled,EG,1.6781576232971647
+gdp_levels_lag2,pooled,GT,1.639482980223353
+gdp_levels_lag2,pooled,HN,1.6360089271684257
+gdp_levels_lag2,pooled,ID,1.1894894918957106
+gdp_levels_lag2,pooled,KE,1.6903640591291857
+gdp_levels_lag2,pooled,KZ,1.668805257522094
+gdp_levels_lag2,pooled,MX,1.5773590451362398
+gdp_levels_lag2,pooled,MY,1.7245233932440027
+gdp_levels_lag2,pooled,NG,2.1645721053632854
+gdp_levels_lag2,pooled,PK,1.5384329270337882
+gdp_levels_lag2,pooled,TH,1.6554764387520424
+gdp_levels_lag2,pooled,ZA,1.5527509187623412
+region_levels_lag0,Africa,BD,0.8872422436965388
+region_levels_lag0,Asia,BD,4.810408161016867
+region_levels_lag0,Latin America,BD,0.6284037144784048
+region_levels_lag0,Asia minus Africa,BD,3.923165917320328
+region_levels_lag0,Latin America minus Africa,BD,-0.258838529218134
+region_levels_lag0,Africa,BO,0.621412130717455
+region_levels_lag0,Asia,BO,2.444589104054698
+region_levels_lag0,Latin America,BO,-0.033794614119871204
+region_levels_lag0,Asia minus Africa,BO,1.823176973337243
+region_levels_lag0,Latin America minus Africa,BO,-0.6552067448373262
+region_levels_lag0,Africa,BR,0.556718637454903
+region_levels_lag0,Asia,BR,2.3461477048980237
+region_levels_lag0,Latin America,BR,0.21090461860419343
+region_levels_lag0,Asia minus Africa,BR,1.7894290674431206
+region_levels_lag0,Latin America minus Africa,BR,-0.3458140188507096
+region_levels_lag0,Africa,BW,0.6810110857366674
+region_levels_lag0,Asia,BW,2.3505774701650792
+region_levels_lag0,Latin America,BW,-0.0876180106407701
+region_levels_lag0,Asia minus Africa,BW,1.6695663844284119
+region_levels_lag0,Latin America minus Africa,BW,-0.7686290963774375
+region_levels_lag0,Africa,CO,0.5520026794252592
+region_levels_lag0,Asia,CO,2.3206366925787743
+region_levels_lag0,Latin America,CO,0.3931717544545833
+region_levels_lag0,Asia minus Africa,CO,1.7686340131535152
+region_levels_lag0,Latin America minus Africa,CO,-0.15883092497067586
+region_levels_lag0,Africa,DZ,0.39221231212012125
+region_levels_lag0,Asia,DZ,2.154886626713647
+region_levels_lag0,Latin America,DZ,-0.46495501022305985
+region_levels_lag0,Asia minus Africa,DZ,1.7626743145935257
+region_levels_lag0,Latin America minus Africa,DZ,-0.857167322343181
+region_levels_lag0,Africa,EG,0.164590910328903
+region_levels_lag0,Asia,EG,2.435742904028721
+region_levels_lag0,Latin America,EG,-0.015225166815235672
+region_levels_lag0,Asia minus Africa,EG,2.271151993699818
+region_levels_lag0,Latin America minus Africa,EG,-0.17981607714413866
+region_levels_lag0,Africa,GT,0.5554259122978608
+region_levels_lag0,Asia,GT,2.420117562720464
+region_levels_lag0,Latin America,GT,-0.8745079009481236
+region_levels_lag0,Asia minus Africa,GT,1.864691650422603
+region_levels_lag0,Latin America minus Africa,GT,-1.4299338132459845
+region_levels_lag0,Africa,HN,0.5837080499528425
+region_levels_lag0,Asia,HN,2.387069257129674
+region_levels_lag0,Latin America,HN,0.20947504100545924
+region_levels_lag0,Asia minus Africa,HN,1.8033612071768315
+region_levels_lag0,Latin America minus Africa,HN,-0.3742330089473833
+region_levels_lag0,Africa,ID,0.5802145160134496
+region_levels_lag0,Asia,ID,1.6650182665216144
+region_levels_lag0,Latin America,ID,-0.040319612899081925
+region_levels_lag0,Asia minus Africa,ID,1.084803750508165
+region_levels_lag0,Latin America minus Africa,ID,-0.6205341289125316
+region_levels_lag0,Africa,KE,0.4951557932816425
+region_levels_lag0,Asia,KE,2.4151436252679575
+region_levels_lag0,Latin America,KE,-0.01319852546266844
+region_levels_lag0,Asia minus Africa,KE,1.9199878319863148
+region_levels_lag0,Latin America minus Africa,KE,-0.5083543187443109
+region_levels_lag0,Africa,KZ,0.6394231080005305
+region_levels_lag0,Asia,KZ,2.278941602308956
+region_levels_lag0,Latin America,KZ,0.09078802318357942
+region_levels_lag0,Asia minus Africa,KZ,1.6395184943084256
+region_levels_lag0,Latin America minus Africa,KZ,-0.548635084816951
+region_levels_lag0,Africa,MX,0.5087062757224262
+region_levels_lag0,Asia,MX,2.287915690129995
+region_levels_lag0,Latin America,MX,-0.33508840934145667
+region_levels_lag0,Asia minus Africa,MX,1.7792094144075685
+region_levels_lag0,Latin America minus Africa,MX,-0.8437946850638829
+region_levels_lag0,Africa,MY,0.5387208594859783
+region_levels_lag0,Asia,MY,2.5736957436192736
+region_levels_lag0,Latin America,MY,-0.10644472958380234
+region_levels_lag0,Asia minus Africa,MY,2.0349748841332955
+region_levels_lag0,Latin America minus Africa,MY,-0.6451655890697806
+region_levels_lag0,Africa,NG,1.282940871901432
+region_levels_lag0,Asia,NG,2.679746042542768
+region_levels_lag0,Latin America,NG,0.38438944008115844
+region_levels_lag0,Asia minus Africa,NG,1.3968051706413362
+region_levels_lag0,Latin America minus Africa,NG,-0.8985514318202734
+region_levels_lag0,Africa,PK,0.6120276637976646
+region_levels_lag0,Asia,PK,2.3074550870497963
+region_levels_lag0,Latin America,PK,0.03968832387151201
+region_levels_lag0,Asia minus Africa,PK,1.6954274232521316
+region_levels_lag0,Latin America minus Africa,PK,-0.5723393399261526
+region_levels_lag0,Africa,TH,0.5980326833546665
+region_levels_lag0,Asia,TH,2.401364744642184
+region_levels_lag0,Latin America,TH,0.011469508849925467
+region_levels_lag0,Asia minus Africa,TH,1.8033320612875174
+region_levels_lag0,Latin America minus Africa,TH,-0.586563174504741
+region_levels_lag0,Africa,ZA,0.30960305840800967
+region_levels_lag0,Asia,ZA,2.2682426298287477
+region_levels_lag0,Latin America,ZA,-0.2166662378854575
+region_levels_lag0,Asia minus Africa,ZA,1.958639571420738
+region_levels_lag0,Latin America minus Africa,ZA,-0.5262692962934672
+gdp_changes_lag0,pooled,BD,0.8579834825613939
+gdp_changes_lag0,pooled,BO,0.8402985347098934
+gdp_changes_lag0,pooled,BR,0.7868706038855668
+gdp_changes_lag0,pooled,BW,0.6506393403099089
+gdp_changes_lag0,pooled,CO,0.7685199060060475
+gdp_changes_lag0,pooled,DZ,0.6720300468579595
+gdp_changes_lag0,pooled,EG,0.809807161104403
+gdp_changes_lag0,pooled,GT,0.7634978011346449
+gdp_changes_lag0,pooled,HN,0.9066660784772935
+gdp_changes_lag0,pooled,ID,0.5082358729742835
+gdp_changes_lag0,pooled,KE,0.8036953512062646
+gdp_changes_lag0,pooled,KZ,0.8037170700034054
+gdp_changes_lag0,pooled,MX,0.7081089174974262
+gdp_changes_lag0,pooled,MY,0.8412561249767901
+gdp_changes_lag0,pooled,NG,0.8301551784660851
+gdp_changes_lag0,pooled,PK,0.7264981629105567
+gdp_changes_lag0,pooled,TH,0.7580121027689893
+gdp_changes_lag0,pooled,ZA,0.6647024744836797
+gdp_changes_lag1,pooled,BD,0.7520193689174738
+gdp_changes_lag1,pooled,BO,0.7513464126699506
+gdp_changes_lag1,pooled,BR,0.7297991616301913
+gdp_changes_lag1,pooled,BW,0.9639513896009232
+gdp_changes_lag1,pooled,CO,0.7085990688072695
+gdp_changes_lag1,pooled,DZ,0.4859563201854394
+gdp_changes_lag1,pooled,EG,0.713451778816723
+gdp_changes_lag1,pooled,GT,0.6707209173016939
+gdp_changes_lag1,pooled,HN,0.7790857264255917
+gdp_changes_lag1,pooled,ID,0.46044296687064895
+gdp_changes_lag1,pooled,KE,0.704941238415888
+gdp_changes_lag1,pooled,KZ,0.668161863730823
+gdp_changes_lag1,pooled,MX,0.6340843651179096
+gdp_changes_lag1,pooled,MY,0.7847581113884152
+gdp_changes_lag1,pooled,NG,0.8275337268433098
+gdp_changes_lag1,pooled,PK,0.6465726899648723
+gdp_changes_lag1,pooled,TH,0.7011949982877373
+gdp_changes_lag1,pooled,ZA,0.5709115625293265
+gdp_changes_lag2,pooled,BD,0.6705726491931814
+gdp_changes_lag2,pooled,BO,0.7772687016063549
+gdp_changes_lag2,pooled,BR,0.6210142734674433
+gdp_changes_lag2,pooled,BW,0.8272952372880099
+gdp_changes_lag2,pooled,CO,0.6475175632459683
+gdp_changes_lag2,pooled,DZ,0.5485666302107267
+gdp_changes_lag2,pooled,EG,0.6124632989292765
+gdp_changes_lag2,pooled,GT,0.5899580596921657
+gdp_changes_lag2,pooled,HN,0.6419655299534052
+gdp_changes_lag2,pooled,ID,0.40015230615857666
+gdp_changes_lag2,pooled,KE,0.6276113594302608
+gdp_changes_lag2,pooled,KZ,0.6217306583469878
+gdp_changes_lag2,pooled,MX,0.603877640664361
+gdp_changes_lag2,pooled,MY,0.6805142297313659
+gdp_changes_lag2,pooled,NG,0.7869257242021654
+gdp_changes_lag2,pooled,PK,0.5729875581946338
+gdp_changes_lag2,pooled,TH,0.6423544515868087
+gdp_changes_lag2,pooled,ZA,0.5271055588231611
+region_changes_lag0,Africa,BD,0.65603509786889
+region_changes_lag0,Asia,BD,1.0816384525267948
+region_changes_lag0,Latin America,BD,0.2166947483216784
+region_changes_lag0,Asia minus Africa,BD,0.4256033546579048
+region_changes_lag0,Latin America minus Africa,BD,-0.43934034954721163
+region_changes_lag0,Africa,BO,0.5513627577884863
+region_changes_lag0,Asia,BO,0.48270652329189584
+region_changes_lag0,Latin America,BO,-0.0061091850206042445
+region_changes_lag0,Asia minus Africa,BO,-0.06865623449659047
+region_changes_lag0,Latin America minus Africa,BO,-0.5574719428090905
+region_changes_lag0,Africa,BR,0.5315070038524128
+region_changes_lag0,Asia,BR,0.45603004961286536
+region_changes_lag0,Latin America,BR,0.11535968228984678
+region_changes_lag0,Asia minus Africa,BR,-0.07547695423954742
+region_changes_lag0,Latin America minus Africa,BR,-0.416147321562566
+region_changes_lag0,Africa,BW,0.20512113615471259
+region_changes_lag0,Asia,BW,0.35583379505288765
+region_changes_lag0,Latin America,BW,0.013108644171960034
+region_changes_lag0,Asia minus Africa,BW,0.15071265889817506
+region_changes_lag0,Latin America minus Africa,BW,-0.19201249198275255
+region_changes_lag0,Africa,CO,0.5362136011375295
+region_changes_lag0,Asia,CO,0.452409563212862
+region_changes_lag0,Latin America,CO,0.06908953473582632
+region_changes_lag0,Asia minus Africa,CO,-0.08380403792466745
+region_changes_lag0,Latin America minus Africa,CO,-0.4671240664017031
+region_changes_lag0,Africa,DZ,0.5701863486172473
+region_changes_lag0,Asia,DZ,0.3128437782394643
+region_changes_lag0,Latin America,DZ,-0.005566057571013931
+region_changes_lag0,Asia minus Africa,DZ,-0.25734257037778296
+region_changes_lag0,Latin America minus Africa,DZ,-0.5757524061882612
+region_changes_lag0,Africa,EG,0.40837599730690405
+region_changes_lag0,Asia,EG,0.44331196223859737
+region_changes_lag0,Latin America,EG,0.0917703972299998
+region_changes_lag0,Asia minus Africa,EG,0.03493596493169332
+region_changes_lag0,Latin America minus Africa,EG,-0.31660560007690425
+region_changes_lag0,Africa,GT,0.49125871377417507
+region_changes_lag0,Asia,GT,0.3807974404738369
+region_changes_lag0,Latin America,GT,0.06677952123190893
+region_changes_lag0,Asia minus Africa,GT,-0.11046127330033817
+region_changes_lag0,Latin America minus Africa,GT,-0.4244791925422661
+region_changes_lag0,Africa,HN,0.499571133091302
+region_changes_lag0,Asia,HN,0.45984801803415704
+region_changes_lag0,Latin America,HN,0.3287144013485108
+region_changes_lag0,Asia minus Africa,HN,-0.039723115057144986
+region_changes_lag0,Latin America minus Africa,HN,-0.1708567317427912
+region_changes_lag0,Africa,ID,0.5223194818764771
+region_changes_lag0,Asia,ID,0.05819140392920713
+region_changes_lag0,Latin America,ID,0.07113243012943905
+region_changes_lag0,Asia minus Africa,ID,-0.46412807794727
+region_changes_lag0,Latin America minus Africa,ID,-0.4511870517470381
+region_changes_lag0,Africa,KE,0.5160661921279457
+region_changes_lag0,Asia,KE,0.4580704918802067
+region_changes_lag0,Latin America,KE,0.09245527827825106
+region_changes_lag0,Asia minus Africa,KE,-0.05799570024773898
+region_changes_lag0,Latin America minus Africa,KE,-0.4236109138496946
+region_changes_lag0,Africa,KZ,0.5954306389428524
+region_changes_lag0,Asia,KZ,0.8907875016136286
+region_changes_lag0,Latin America,KZ,0.14917596477474235
+region_changes_lag0,Asia minus Africa,KZ,0.2953568626707762
+region_changes_lag0,Latin America minus Africa,KZ,-0.44625467416811004
+region_changes_lag0,Africa,MX,0.5396602781069604
+region_changes_lag0,Asia,MX,0.46548578746924885
+region_changes_lag0,Latin America,MX,-0.038323097822126354
+region_changes_lag0,Asia minus Africa,MX,-0.07417449063771153
+region_changes_lag0,Latin America minus Africa,MX,-0.5779833759290868
+region_changes_lag0,Africa,MY,0.5512006365313242
+region_changes_lag0,Asia,MY,0.3674959809527771
+region_changes_lag0,Latin America,MY,0.11084468581366837
+region_changes_lag0,Asia minus Africa,MY,-0.18370465557854715
+region_changes_lag0,Latin America minus Africa,MY,-0.4403559507176559
+region_changes_lag0,Africa,NG,0.8044782854386802
+region_changes_lag0,Asia,NG,0.46136172853744
+region_changes_lag0,Latin America,NG,0.09265908616006523
+region_changes_lag0,Asia minus Africa,NG,-0.34311655690124016
+region_changes_lag0,Latin America minus Africa,NG,-0.7118191992786149
+region_changes_lag0,Africa,PK,0.512873137252063
+region_changes_lag0,Asia,PK,0.3420315609227206
+region_changes_lag0,Latin America,PK,0.06764964996865762
+region_changes_lag0,Asia minus Africa,PK,-0.17084157632934238
+region_changes_lag0,Latin America minus Africa,PK,-0.44522348728340533
+region_changes_lag0,Africa,TH,0.5210588926690292
+region_changes_lag0,Asia,TH,0.23391304273641297
+region_changes_lag0,Latin America,TH,0.06668027140400402
+region_changes_lag0,Asia minus Africa,TH,-0.28714584993261616
+region_changes_lag0,Latin America minus Africa,TH,-0.45437862126502515
+region_changes_lag0,Africa,ZA,0.43369995179377124
+region_changes_lag0,Asia,ZA,0.42825121950685835
+region_changes_lag0,Latin America,ZA,0.07219209298357435
+region_changes_lag0,Asia minus Africa,ZA,-0.005448732286912894
+region_changes_lag0,Latin America minus Africa,ZA,-0.36150785881019687
+real_gni_levels,pooled,BD,2.4157229007234142
+real_gni_levels,pooled,BO,2.815437337642923
+real_gni_levels,pooled,BR,2.376305113249324
+real_gni_levels,pooled,BW,2.5319782335983825
+real_gni_levels,pooled,CO,2.4891844197024247
+real_gni_levels,pooled,DZ,2.7139124169041824
+real_gni_levels,pooled,EG,2.431491880123188
+real_gni_levels,pooled,GT,2.4542256575084385
+real_gni_levels,pooled,HN,2.4337448318822794
+real_gni_levels,pooled,ID,1.5938062692214905
+real_gni_levels,pooled,KE,2.732551266465199
+real_gni_levels,pooled,KZ,2.109869828464691
+real_gni_levels,pooled,MX,2.3652736398132608
+real_gni_levels,pooled,MY,2.5016213123811886
+real_gni_levels,pooled,NG,2.415722900723417
+real_gni_levels,pooled,PK,2.276828274993555
+real_gni_levels,pooled,TH,2.4157229007234204
+real_gni_levels,pooled,ZA,2.4310065863284525
+matched_gdp_levels,pooled,BD,3.105299645290369
+matched_gdp_levels,pooled,BO,3.4917072217996843
+matched_gdp_levels,pooled,BR,3.1361157915880304
+matched_gdp_levels,pooled,BW,3.1946364988205884
+matched_gdp_levels,pooled,CO,3.132509001816764
+matched_gdp_levels,pooled,DZ,2.8504483886517202
+matched_gdp_levels,pooled,EG,3.3592473778282033
+matched_gdp_levels,pooled,GT,3.1050383322060444
+matched_gdp_levels,pooled,HN,3.1776718257720247
+matched_gdp_levels,pooled,ID,2.1150294046214246
+matched_gdp_levels,pooled,KE,3.344106203365
+matched_gdp_levels,pooled,KZ,2.9878031356833836
+matched_gdp_levels,pooled,MX,3.053508813106126
+matched_gdp_levels,pooled,MY,3.274161248033946
+matched_gdp_levels,pooled,NG,3.105299645290392
+matched_gdp_levels,pooled,PK,3.0324399336157333
+matched_gdp_levels,pooled,TH,3.105299645290398
+matched_gdp_levels,pooled,ZA,3.2965067332887346
+real_gni_changes,pooled,BO,0.16763462624752337
+real_gni_changes,pooled,BR,0.08870863671628725
+real_gni_changes,pooled,BW,-0.034031240465119024
+real_gni_changes,pooled,CO,0.13551430829549183
+real_gni_changes,pooled,DZ,0.5085348837258189
+real_gni_changes,pooled,EG,0.14101328375362332
+real_gni_changes,pooled,GT,0.18272982127876305
+real_gni_changes,pooled,HN,-0.03940766907816324
+real_gni_changes,pooled,ID,-0.06047656840411369
+real_gni_changes,pooled,KE,0.18199979577054043
+real_gni_changes,pooled,KZ,0.2273877762016993
+real_gni_changes,pooled,MX,0.11003578265297938
+real_gni_changes,pooled,MY,0.15441402437873847
+real_gni_changes,pooled,PK,0.11641586900788632
+real_gni_changes,pooled,ZA,0.10357567185003137
+matched_gdp_changes,pooled,BO,1.1888551570068764
+matched_gdp_changes,pooled,BR,1.043096784102659
+matched_gdp_changes,pooled,BW,0.8795928653996498
+matched_gdp_changes,pooled,CO,1.0531815663658608
+matched_gdp_changes,pooled,DZ,0.9150245514841964
+matched_gdp_changes,pooled,EG,1.1319367849691904
+matched_gdp_changes,pooled,GT,1.0259858446920678
+matched_gdp_changes,pooled,HN,1.1673660227191995
+matched_gdp_changes,pooled,ID,0.6488832548097769
+matched_gdp_changes,pooled,KE,1.0963280865815053
+matched_gdp_changes,pooled,KZ,1.0516622522357642
+matched_gdp_changes,pooled,MX,0.9644997366125317
+matched_gdp_changes,pooled,MY,1.093759117027817
+matched_gdp_changes,pooled,PK,0.9853925499109932
+matched_gdp_changes,pooled,ZA,0.9113333163776454

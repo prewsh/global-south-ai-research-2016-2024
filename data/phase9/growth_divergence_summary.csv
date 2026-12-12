@@ -1,0 +1,73 @@
+region,neutral_threshold_pp,category,country_years,all_country_years,share_pct,median_gap_pp_all_categories
+Africa,0,economy_grows_research_grows,33,60,55.0,9.057903482293682
+Africa,0,economy_contracts_research_grows,16,60,26.666666666666668,9.057903482293682
+Africa,0,economy_grows_research_contracts,6,60,10.0,9.057903482293682
+Africa,0,economy_contracts_research_contracts,5,60,8.333333333333334,9.057903482293682
+Africa,0,neutral_on_at_least_one_axis,0,60,0.0,9.057903482293682
+Africa,0,missing,0,60,0.0,9.057903482293682
+Africa,0.5,economy_grows_research_grows,31,60,51.666666666666664,9.057903482293682
+Africa,0.5,economy_contracts_research_grows,13,60,21.666666666666668,9.057903482293682
+Africa,0.5,economy_grows_research_contracts,3,60,5.0,9.057903482293682
+Africa,0.5,economy_contracts_research_contracts,3,60,5.0,9.057903482293682
+Africa,0.5,neutral_on_at_least_one_axis,10,60,16.666666666666668,9.057903482293682
+Africa,0.5,missing,0,60,0.0,9.057903482293682
+Africa,1,economy_grows_research_grows,29,60,48.333333333333336,9.057903482293682
+Africa,1,economy_contracts_research_grows,9,60,15.0,9.057903482293682
+Africa,1,economy_grows_research_contracts,3,60,5.0,9.057903482293682
+Africa,1,economy_contracts_research_contracts,0,60,0.0,9.057903482293682
+Africa,1,neutral_on_at_least_one_axis,19,60,31.666666666666668,9.057903482293682
+Africa,1,missing,0,60,0.0,9.057903482293682
+All,0,economy_grows_research_grows,117,180,65.0,8.803348777462617
+All,0,economy_contracts_research_grows,35,180,19.444444444444443,8.803348777462617
+All,0,economy_grows_research_contracts,22,180,12.222222222222221,8.803348777462617
+All,0,economy_contracts_research_contracts,6,180,3.3333333333333335,8.803348777462617
+All,0,neutral_on_at_least_one_axis,0,180,0.0,8.803348777462617
+All,0,missing,0,180,0.0,8.803348777462617
+All,0.5,economy_grows_research_grows,111,180,61.666666666666664,8.803348777462617
+All,0.5,economy_contracts_research_grows,28,180,15.555555555555555,8.803348777462617
+All,0.5,economy_grows_research_contracts,17,180,9.444444444444445,8.803348777462617
+All,0.5,economy_contracts_research_contracts,4,180,2.2222222222222223,8.803348777462617
+All,0.5,neutral_on_at_least_one_axis,20,180,11.11111111111111,8.803348777462617
+All,0.5,missing,0,180,0.0,8.803348777462617
+All,1,economy_grows_research_grows,102,180,56.666666666666664,8.803348777462617
+All,1,economy_contracts_research_grows,24,180,13.333333333333334,8.803348777462617
+All,1,economy_grows_research_contracts,14,180,7.777777777777778,8.803348777462617
+All,1,economy_contracts_research_contracts,0,180,0.0,8.803348777462617
+All,1,neutral_on_at_least_one_axis,40,180,22.22222222222222,8.803348777462617
+All,1,missing,0,180,0.0,8.803348777462617
+Asia,0,economy_grows_research_grows,47,60,78.33333333333333,11.273860891940757
+Asia,0,economy_contracts_research_grows,8,60,13.333333333333334,11.273860891940757
+Asia,0,economy_grows_research_contracts,5,60,8.333333333333334,11.273860891940757
+Asia,0,economy_contracts_research_contracts,0,60,0.0,11.273860891940757
+Asia,0,neutral_on_at_least_one_axis,0,60,0.0,11.273860891940757
+Asia,0,missing,0,60,0.0,11.273860891940757
+Asia,0.5,economy_grows_research_grows,47,60,78.33333333333333,11.273860891940757
+Asia,0.5,economy_contracts_research_grows,6,60,10.0,11.273860891940757
+Asia,0.5,economy_grows_research_contracts,4,60,6.666666666666667,11.273860891940757
+Asia,0.5,economy_contracts_research_contracts,0,60,0.0,11.273860891940757
+Asia,0.5,neutral_on_at_least_one_axis,3,60,5.0,11.273860891940757
+Asia,0.5,missing,0,60,0.0,11.273860891940757
+Asia,1,economy_grows_research_grows,46,60,76.66666666666667,11.273860891940757
+Asia,1,economy_contracts_research_grows,6,60,10.0,11.273860891940757
+Asia,1,economy_grows_research_contracts,2,60,3.3333333333333335,11.273860891940757
+Asia,1,economy_contracts_research_contracts,0,60,0.0,11.273860891940757
+Asia,1,neutral_on_at_least_one_axis,6,60,10.0,11.273860891940757
+Asia,1,missing,0,60,0.0,11.273860891940757
+Latin America,0,economy_grows_research_grows,37,60,61.666666666666664,6.489767730244832
+Latin America,0,economy_contracts_research_grows,11,60,18.333333333333332,6.489767730244832
+Latin America,0,economy_grows_research_contracts,11,60,18.333333333333332,6.489767730244832
+Latin America,0,economy_contracts_research_contracts,1,60,1.6666666666666667,6.489767730244832
+Latin America,0,neutral_on_at_least_one_axis,0,60,0.0,6.489767730244832
+Latin America,0,missing,0,60,0.0,6.489767730244832
+Latin America,0.5,economy_grows_research_grows,33,60,55.0,6.489767730244832
+Latin America,0.5,economy_contracts_research_grows,9,60,15.0,6.489767730244832
+Latin America,0.5,economy_grows_research_contracts,10,60,16.666666666666668,6.489767730244832
+Latin America,0.5,economy_contracts_research_contracts,1,60,1.6666666666666667,6.489767730244832
+Latin America,0.5,neutral_on_at_least_one_axis,7,60,11.666666666666666,6.489767730244832
+Latin America,0.5,missing,0,60,0.0,6.489767730244832
+Latin America,1,economy_grows_research_grows,27,60,45.0,6.489767730244832
+Latin America,1,economy_contracts_research_grows,9,60,15.0,6.489767730244832
+Latin America,1,economy_grows_research_contracts,9,60,15.0,6.489767730244832
+Latin America,1,economy_contracts_research_contracts,0,60,0.0,6.489767730244832
+Latin America,1,neutral_on_at_least_one_axis,15,60,25.0,6.489767730244832
+Latin America,1,missing,0,60,0.0,6.489767730244832

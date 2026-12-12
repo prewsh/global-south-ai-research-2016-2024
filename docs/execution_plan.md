@@ -6,8 +6,8 @@ The expanded study uses a $0 budget. Each phase ends with a report on completed 
 | --- | --- | --- |
 | 6 · Design | Complete | Revised protocol, targeted literature matrix, verified sample and income history, baseline comparison, repository amendment. |
 | 7 · Collect | Complete | [Reconciled OpenAlex series, nine World Bank indicators, income histories, UNESCO data and external benchmarks](phase7_collection.md). |
-| 8 · Prepare | Complete, ready for review | [Validated 180-row analytical panel, separate baseline and extension, field shares, income transitions and checks](phase8_preparation.md). |
-| 9 · Analyze | Pending | Five research-question results, within-country associations, divergence and transition descriptions, regional and disciplinary comparisons. |
+| 8 · Prepare | Complete | [Validated 180-row analytical panel, separate baseline and extension, field shares, income transitions and checks](phase8_preparation.md). |
+| 9 · Analyze | Complete, ready for review | [Five research-question results and numerical verification](phase9_findings.md). |
 | 10 · Validate | Pending | Sensitivity and external validation reports, including counting, coverage, income timing, influential countries and uncertainty. |
 | 11 · Package | Pending | Public datasets, independently reviewed code, manuscript-ready charts and tables, findings and final execution report. |
 | 12 · Write | Pending | Manuscript, abstract with observed results and supplementary materials after findings review. |
@@ -33,9 +33,17 @@ The upper planning scenario for one complete query per grouped scope is **285 gr
 4. Verify the expected 18 × 10 panel, the original transition ledger, and field and science totals. Summarize coverage and stop for review. [Phase 7 handoff](phase7_collection.md#phase-8-handoff)
 
 
-## Phase 9 next actions
+## Phase 9 analysis steps
 
 1. Describe annual publication growth, research intensity and global publication share across all 18 countries.
 2. Examine when research intensity and real GDP per capita grew at different rates. Fit the specified country and year fixed-effects and first-difference models, check contemporaneous and lagged associations, and record which observations each model uses.
 3. Compare the income transition histories and stable cases descriptively. Examine regional patterns within the fixed baseline income groups and check whether the available countries support exploratory interactions.
 4. Compare field composition and AI specialization using the verified national and worldwide denominators. Organize the findings and uncertainty around the five research questions, then stop for review. [Analysis protocol](research_protocol.md#outcomes-and-analysis)
+
+
+## Phase 10 next actions
+
+1. Compare like-for-like OpenAlex growth with the frozen NSF, World Bank and CSET benchmarks. Check whether coverage or journal/source composition explains unusually large changes, including Indonesia's publication series.
+2. Check whole and fractional counts, article-only and strict AI definitions, alternative economic indicators, the FY2015 comparison, and January transition timing.
+3. Examine the effect of individual countries, pandemic-period exclusions and the divergence threshold. Use the 2025 extension only for countries with matched data and report that subset separately.
+4. Review uncertainty, model support and influence. Document which Phase 9 findings hold up, then stop for the Phase 10 review. [Phase 9 findings](phase9_findings.md)

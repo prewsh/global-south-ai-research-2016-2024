@@ -1,0 +1,5 @@
+transition_window,group,comparison_start_year,comparison_end_year,countries,iso2_codes,events,reversal_countries,median_intensity_cagr_pct,median_gdp_pc_cagr_pct
+july,stable,2015,2024,13,BO|BR|BW|CO|EG|HN|KZ|MX|MY|NG|PK|TH|ZA,0,0,7.74200266003453,1.387972978562324
+july,transitioned,2015,2024,5,BD|DZ|GT|ID|KE,8,2,11.172349842997109,2.494917133602259
+july_post_baseline,stable,2015,2024,15,BD|BO|BR|BW|CO|EG|HN|KE|KZ|MX|MY|NG|PK|TH|ZA,0,0,9.953064972137572,1.4060669400577375
+july_post_baseline,transitioned,2015,2024,3,DZ|GT|ID,6,2,11.172349842997109,1.7816453457124792

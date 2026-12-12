@@ -1,0 +1,93 @@
+{
+  "phase8_manifest": "data/phase8/quality_manifest.json",
+  "phase8_manifest_sha256": "8c0aa52a51a4e5c4b8407cf77951585baa3d633e6a6602fc32fad4a15f6a3f6d",
+  "source_period": [
+    2015,
+    2024
+  ],
+  "countries": 18,
+  "country_years": 180,
+  "models": 12,
+  "cr2_contrasts": 20,
+  "packages": {
+    "numpy": "2.2.6",
+    "scipy": "1.15.3",
+    "matplotlib": "3.10.3"
+  },
+  "cash_spent_usd": 0,
+  "api_requests": 0,
+  "tables": {
+    "data/phase9/annual_country_output.csv": {
+      "rows": 180,
+      "sha256": "69c225f8b162bd2c761a1f8b100a34bbe115c7c83311f011edd187985a78f8f0"
+    },
+    "data/phase9/country_endpoints.csv": {
+      "rows": 18,
+      "sha256": "ebc0e7ad0ca47592cdfcf0bb61c61d9b207a45908555ef35bc741c3d59409907"
+    },
+    "data/phase9/annual_world_output.csv": {
+      "rows": 10,
+      "sha256": "a3f1277cb4a70a08f0f341c59b4a64123b34aa39eee53bcbb7040b058b36df02"
+    },
+    "data/phase9/region_income_summary.csv": {
+      "rows": 12,
+      "sha256": "f28d18429c227cacd4771ef7a4ab160554f10f850ad9236a701f327c03a5b305"
+    },
+    "data/phase9/growth_divergence_annual.csv": {
+      "rows": 180,
+      "sha256": "f59ed2b1d3ed6860bc9130e4b05174ca5fae94a639980e18bddb5a6be8ed9187"
+    },
+    "data/phase9/growth_divergence_summary.csv": {
+      "rows": 72,
+      "sha256": "2577a4050a60879a3f2b5359ec43fa4644e933b73698ead72d5b4d1d4d724233"
+    },
+    "data/phase9/model_estimates.csv": {
+      "rows": 20,
+      "sha256": "b658050538ed0514a6816f25841bde5203b42eea44ed363d871df1184ca172e1"
+    },
+    "data/phase9/model_samples.csv": {
+      "rows": 2160,
+      "sha256": "27508a59dd93d272823580540e3978ccdf0bc2a70c43cdeb39466fe590ddd7eb"
+    },
+    "data/phase9/model_leave_one_country_out.csv": {
+      "rows": 354,
+      "sha256": "15ee0dc5903f2e84e3177b521237528af4e8c2ea8175b1e3a8fb29e5ddb73280"
+    },
+    "data/phase9/income_event_windows.csv": {
+      "rows": 40,
+      "sha256": "03b42c7ab4846970ccc5a06f1b45fec7d5ca61686166ef22ad52b9c156b348ce"
+    },
+    "data/phase9/income_group_comparisons.csv": {
+      "rows": 4,
+      "sha256": "1c0e50afdf40348653dd6d401ee5063bb836c8d25d5a6cf632f3d45e6e222d3e"
+    },
+    "data/phase9/income_group_annual.csv": {
+      "rows": 40,
+      "sha256": "27443c5668a23df445075ebad0ff4a941891a0ebe62a3050771e6976b768f317"
+    },
+    "data/phase9/field_pooled_shares.csv": {
+      "rows": 972,
+      "sha256": "d3352fa7f4bb23ec532858f8db8e8e08163b926c86b71190767a959521c14a31"
+    },
+    "data/phase9/field_regional_shares.csv": {
+      "rows": 216,
+      "sha256": "1fb448d3c6fdaac3315474e439e625cd2ea994d0355b98936c561f94fa45c390"
+    },
+    "data/phase9/field_economic_rank_associations.csv": {
+      "rows": 26,
+      "sha256": "a86c9e6f131ffe8ce100a35e3efeae6fbd8b1916d6a5ba0fe7ff9fae86854a5d"
+    },
+    "data/phase9/ai_pooled_shares.csv": {
+      "rows": 36,
+      "sha256": "f3080cbbc2055d93faa5fdec2c60f5017c1ba3bc3b865047575550bf049d7922"
+    },
+    "data/phase9/ai_economic_rank_associations.csv": {
+      "rows": 2,
+      "sha256": "f5d054546ee28d6972c0fe5fcef0410dcefbd2dd36e97305749c977b43149e97"
+    }
+  },
+  "figure": {
+    "path": "outputs/figures/phase9/income_transition_windows.png",
+    "sha256": "0c296ae75feb5b18199226b7edfcc92dc6ad684a37daab99e48fac226b1e90ac"
+  }
+}

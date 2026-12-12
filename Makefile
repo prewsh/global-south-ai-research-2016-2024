@@ -31,3 +31,8 @@ phase7-collect:
 
 phase8:
 	$(PYTHON) src/build_phase8_panel.py
+
+.PHONY: phase9
+
+phase9:
+	$(PYTHON) src/run_phase9_analysis.py

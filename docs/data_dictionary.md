@@ -57,3 +57,17 @@ The [primary panel](../data/phase8/panel_2015_2024.csv), [baseline](../data/phas
 | `field_publications`, `world_field_publications`, `*_field_share_pct`, `relative_field_specialization` | Counts, shares and the ratio of the national share to the world share for each primary field. The unclassified bucket has counts and shares. |
 
 The [quality manifest](../data/phase8/quality_manifest.json) records model-input coverage and output checksums. The archived 2025 inputs omit some national and economic series, field counts, fractional counts and the new July group. Missing extension values stay blank. [Source fingerprints](../data/phase8/source_checksums.json)
+
+## Phase 9 result tables
+
+The [findings report](phase9_findings.md) links the table for each research question. Compound annual growth uses nine intervals between 2015 and 2024. Growth and share changes in percentage points use the same publication and population definitions throughout.
+
+| Outputs | Interpretation |
+| --- | --- |
+| [Annual output](../data/phase9/annual_country_output.csv), [endpoints](../data/phase9/country_endpoints.csv), [world output](../data/phase9/annual_world_output.csv), [regional income summaries](../data/phase9/region_income_summary.csv) | Annual national trends, country compound growth rates and medians by region and fixed FY2016 class. |
+| [Annual divergence](../data/phase9/growth_divergence_annual.csv), [category totals](../data/phase9/growth_divergence_summary.csv) | Real GDP per capita and research-intensity growth, their difference in percentage points and direction categories at three thresholds. |
+| [Estimates](../data/phase9/model_estimates.csv), [sample membership](../data/phase9/model_samples.csv), [country exclusions](../data/phase9/model_leave_one_country_out.csv) | Coefficients or regional contrasts, CR2 standard errors, Satterthwaite degrees of freedom, t-based 95% intervals and individually excluded-country estimates. `countries` counts included clusters. `clusters_with_cr2_weight` counts clusters with non-negligible relative projection weight for that contrast. |
+| [Event windows](../data/phase9/income_event_windows.csv), [transition comparisons](../data/phase9/income_group_comparisons.csv), [annual trajectories](../data/phase9/income_group_annual.csv) | July events in a five-position window, descriptive comparisons of stable and transitioned countries, and trajectories indexed to 2015 for each comparison group. |
+| [Field shares](../data/phase9/field_pooled_shares.csv), [regional field shares](../data/phase9/field_regional_shares.csv), [field ranks](../data/phase9/field_economic_rank_associations.csv), [AI shares](../data/phase9/ai_pooled_shares.csv), [AI ranks](../data/phase9/ai_economic_rank_associations.csv) | Field and AI measures for pooled 2015–2017 and 2022–2024. Field ranks compare GDP growth with the change in pooled field shares. AI ranks compare GDP growth with endpoint changes in national and relative AI shares. |
+
+Model labels ending in `lag0`, `lag1` and `lag2` use contemporaneous GDP, the previous year, and two years earlier, respectively. Level models use natural logs. Change models use adjacent-year differences in natural logs. The retained GNI and GDP comparison models share identical observations within each model form. [Build manifest](../data/phase9/analysis_manifest.json)
