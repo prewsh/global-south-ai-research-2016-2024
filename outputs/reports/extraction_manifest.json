@@ -23,6 +23,20 @@
       "hydrated_authorships": 1,
       "filename": "works_2018.jsonl.gz",
       "uncompressed_sha256": "5e8716a582ba6ec048fd184c0ed8683b65059abfbe49a8913137192787d35b90"
+    },
+    "2019": {
+      "records": 25514,
+      "list_pages": 256,
+      "hydrated_authorships": 1,
+      "filename": "works_2019.jsonl.gz",
+      "uncompressed_sha256": "db1a67fe145bbb83b1e0ce0bb9c149eb3725ecf77930427a1b08ea035f1fc28b"
+    },
+    "2020": {
+      "records": 27877,
+      "list_pages": 279,
+      "hydrated_authorships": 2,
+      "filename": "works_2020.jsonl.gz",
+      "uncompressed_sha256": "b0556d670045898d298ed619798e115b7a9e84b58db8068dce0f20e5ff9876b2"
     }
   }
 }

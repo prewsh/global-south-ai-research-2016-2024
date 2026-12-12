@@ -41,6 +41,8 @@ This is the single dated record of research activity, decisions and evidence for
 - **11:29 WAT.** Verified the 2016 partition against the grouped count: 14,872 distinct works across 149 list pages. OpenAlex initially truncated one authorship list, and the collector retrieved the full list using the free single-work endpoint. At the progress check, $0.9796 of free daily allowance remained and cash spent was $0. [Extraction manifest](../outputs/reports/extraction_manifest.json)
 - **11:34 WAT.** Checked 2017 against the grouped count: 17,696 distinct works across 177 list pages. Complete authorship lists retrieved for 1 initially truncated records.
 - **11:39 WAT.** Checked 2018 against the grouped count: 21,979 distinct works across 220 list pages. Complete authorship lists retrieved for 1 initially truncated records.
+- **11:46 WAT.** Checked 2019 against the grouped count: 25,514 distinct works across 256 list pages. Complete authorship lists retrieved for 1 initially truncated records.
+- **11:55 WAT.** Checked 2020 against the grouped count: 27,877 distinct works across 279 list pages. Complete authorship lists retrieved for 2 initially truncated records.
 
 ### Remaining research work
 
