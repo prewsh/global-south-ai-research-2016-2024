@@ -1,0 +1,198 @@
+{
+  "world_bank_indicators": {
+    "population": {
+      "path": "data/raw/worldbank/SP.POP.TOTL.zip",
+      "url": "https://api.worldbank.org/v2/en/indicator/SP.POP.TOTL?downloadformat=csv",
+      "sha256": "3a11f7a63f61937ea2488dfe08f163bb597fb63b71bb1156a3bccb4b11dbb9d3",
+      "cached_file_mtime_utc": "2026-12-12T09:55:39.819806+00:00",
+      "version": "2026-11-11",
+      "reused_archived_release": true,
+      "indicator_name": "Population, total",
+      "source_organization": "World Population Prospects, United Nations (UN), uri: https://population.un.org/wpp/, publisher: UN Population Division;\nStatistical databases and publications from national statistical offices, National Statistical Offices (NSOs), uri: https://unstats.un.org/home/nso_sites/, publisher: National Statistical Offices;\nEurostat: Demographic Statistics, Eurostat (ESTAT), uri: https://ec.europa.eu/eurostat/data/database?node_code=earn_ses_monthly, publisher: Eurostat;\nPopulation and Vital Statistics Report (various years), United Nations (UN), uri: https://unstats.un.org, publisher: UN Statistics Division"
+    },
+    "real_gdp_per_capita_ppp": {
+      "path": "data/raw/worldbank/NY.GDP.PCAP.PP.KD.zip",
+      "url": "https://api.worldbank.org/v2/en/indicator/NY.GDP.PCAP.PP.KD?downloadformat=csv",
+      "sha256": "c344246aa81ab6c0a6ba5729587d9036f6629a3a74eb7a150edaf86750eeba78",
+      "cached_file_mtime_utc": "2026-12-12T09:55:39.828984+00:00",
+      "version": "2026-11-11",
+      "reused_archived_release": true,
+      "indicator_name": "GDP per capita, PPP (constant 2021 international $)",
+      "source_organization": "International Comparison Program (ICP), World Bank (WB), uri: https://www.worldbank.org/en/programs/icp/data, note: This information is for ICP\u2019s PPPs utilized in WDI, publisher: International Comparison Program (ICP), date accessed: May 30, 2024, date published: May 30, 2024;\nThe Eurostat PPP Programme, Eurostat (ESTAT), uri: https://ec.europa.eu/eurostat/databrowser/explore/all/all_themes, publisher: Eurostat;\nThe OECD PPP Programme, Organisation for Economic Co-operation and Development (OECD), uri: https://data-explorer.oecd.org/, publisher: OECD;\nStaff estimates, World Bank (WB);\nNational Accounts data files, Organisation for Economic Co-operation and Development (OECD);\nWorld Economic Outlook database, International Monetary Fund (IMF)"
+    },
+    "gni_per_capita_atlas": {
+      "path": "data/raw/worldbank/NY.GNP.PCAP.CD.zip",
+      "url": "https://api.worldbank.org/v2/en/indicator/NY.GNP.PCAP.CD?downloadformat=csv",
+      "sha256": "528414fd4a156b8e08c9f829396b82b9a3f1d6a0f9420c0bd4b19cc0b0f35f31",
+      "cached_file_mtime_utc": "2026-12-12T18:09:01.640464+00:00",
+      "version": "2026-11-11",
+      "reused_archived_release": false,
+      "indicator_name": "GNI per capita, Atlas method (current US$)",
+      "source_organization": "Country official statistics, National Statistical Organizations and/or Central Banks;\nNational Accounts data files, Organisation for Economic Co-operation and Development (OECD);\nStaff estimates, World Bank (WB)"
+    },
+    "real_gni_per_capita": {
+      "path": "data/raw/worldbank/NY.GNP.PCAP.KD.zip",
+      "url": "https://api.worldbank.org/v2/en/indicator/NY.GNP.PCAP.KD?downloadformat=csv",
+      "sha256": "0fa3c62c2462c2f3260f59849a12fb369bb924549ef24befb08ea16f4b21c956",
+      "cached_file_mtime_utc": "2026-12-12T18:09:03.519538+00:00",
+      "version": "2026-11-11",
+      "reused_archived_release": false,
+      "indicator_name": "GNI per capita (constant 2015 US$)",
+      "source_organization": "Country official statistics, National Statistical Organizations and/or Central Banks;\nNational Accounts data files, Organisation for Economic Co-operation and Development (OECD);\nStaff estimates, World Bank (WB)"
+    },
+    "real_gdp_per_capita_growth": {
+      "path": "data/raw/worldbank/NY.GDP.PCAP.KD.ZG.zip",
+      "url": "https://api.worldbank.org/v2/en/indicator/NY.GDP.PCAP.KD.ZG?downloadformat=csv",
+      "sha256": "92d913049b7c07f935f9ec410dd153e2b343c5f23592d6c7db171aee801dc4eb",
+      "cached_file_mtime_utc": "2026-12-12T18:09:03.576870+00:00",
+      "version": "2026-11-11",
+      "reused_archived_release": false,
+      "indicator_name": "GDP per capita growth (annual %)",
+      "source_organization": "Country official statistics, National Statistical Organizations and/or Central Banks;\nNational Accounts data files, Organisation for Economic Co-operation and Development (OECD);\nStaff estimates, World Bank (WB)"
+    },
+    "real_gdp_growth": {
+      "path": "data/raw/worldbank/NY.GDP.MKTP.KD.ZG.zip",
+      "url": "https://api.worldbank.org/v2/en/indicator/NY.GDP.MKTP.KD.ZG?downloadformat=csv",
+      "sha256": "e17b59fe60f33e1d5b905fb958af728f0373b1e6024be9bb1c018dd074278127",
+      "cached_file_mtime_utc": "2026-12-12T18:09:03.504762+00:00",
+      "version": "2026-11-11",
+      "reused_archived_release": false,
+      "indicator_name": "GDP growth (annual %)",
+      "source_organization": "Country official statistics, National Statistical Organizations and/or Central Banks;\nNational Accounts data files, Organisation for Economic Co-operation and Development (OECD);\nStaff estimates, World Bank (WB)"
+    },
+    "rd_expenditure_pct_gdp": {
+      "path": "data/raw/worldbank/GB.XPD.RSDV.GD.ZS.zip",
+      "url": "https://api.worldbank.org/v2/en/indicator/GB.XPD.RSDV.GD.ZS?downloadformat=csv",
+      "sha256": "5fdd6c17ba81a60915255e41378e3fac803941284a6e7abda8b2c82800c2f958",
+      "cached_file_mtime_utc": "2026-12-12T09:55:39.795510+00:00",
+      "version": "2026-11-11",
+      "reused_archived_release": true,
+      "indicator_name": "Research and development expenditure (% of GDP)",
+      "source_organization": "Stat Bulk Data Download Service, UN Educational, Scientific and Cultural Organization (UNESCO), uri: https://databrowser.uis.unesco.org/resources/bulk, publisher: UNESCO Institute for Statistics (UIS), date accessed: 2025-03-26, date published: 2025-02"
+    },
+    "researchers_per_million": {
+      "path": "data/raw/worldbank/SP.POP.SCIE.RD.P6.zip",
+      "url": "https://api.worldbank.org/v2/en/indicator/SP.POP.SCIE.RD.P6?downloadformat=csv",
+      "sha256": "dafaade18638ab5a83cc118ea3eb3e02343a46a3ea3492feb9a60bffe5540f43",
+      "cached_file_mtime_utc": "2026-12-12T09:55:39.886473+00:00",
+      "version": "2026-11-11",
+      "reused_archived_release": true,
+      "indicator_name": "Researchers in R&D (per million people)",
+      "source_organization": "Stat Bulk Data Download Service, UN Educational, Scientific and Cultural Organization (UNESCO), uri: https://databrowser.uis.unesco.org/resources/bulk, publisher: UNESCO Institute for Statistics (UIS), date accessed: 2025-03-26, date published: 2025-02"
+    },
+    "internet_use_pct": {
+      "path": "data/raw/worldbank/IT.NET.USER.ZS.zip",
+      "url": "https://api.worldbank.org/v2/en/indicator/IT.NET.USER.ZS?downloadformat=csv",
+      "sha256": "0930196bcccc3d2228ba082ec26d0fb48b3cfc6f949d5d9d1217073252fbbae6",
+      "cached_file_mtime_utc": "2026-12-12T09:55:39.763178+00:00",
+      "version": "2026-11-11",
+      "reused_archived_release": true,
+      "indicator_name": "Individuals using the Internet (% of population)",
+      "source_organization": "World Telecommunication/ICT Indicators Database, International Telecommunication Union (ITU), uri: https://datahub.itu.int/"
+    }
+  },
+  "publication_benchmarks": {
+    "nsf_sdisc_006.xlsx": {
+      "path": "data/raw/phase7/nsf_sdisc_006.xlsx",
+      "url": "https://ncses.nsf.gov/pubs/nsb20257/assets/supplemental-tables/tables/nsb20257-tabsdisc-006.xlsx",
+      "sha256": "fe67d49b4c176e67dc1543d0e41f773319e36f4ec5af47a523ebc73411e88408",
+      "cached_file_mtime_utc": "2026-12-12T18:10:17.158893+00:00"
+    },
+    "nsf_sdisc_021.xlsx": {
+      "path": "data/raw/phase7/nsf_sdisc_021.xlsx",
+      "url": "https://ncses.nsf.gov/pubs/nsb20257/assets/supplemental-tables/tables/nsb20257-tabsdisc-021.xlsx",
+      "sha256": "f87137fee7afb9bffecd547cb5a075d3dbf8c1687b2fcfbd2ed7e48a5252d46f",
+      "cached_file_mtime_utc": "2026-12-12T18:10:16.907563+00:00"
+    },
+    "nsbsep20261-supplemental.xlsx.zip": {
+      "path": "data/raw/phase7/nsbsep20261-supplemental.xlsx.zip",
+      "url": "https://ncses.nsf.gov/pubs/nsbsep20261/assets/supplemental-tables/nsbsep20261-supplemental-tables-figures-tables-excels.zip",
+      "sha256": "55cc87404bd7e0cb6170afd150c164530fa6fc46a9238a092f985cd7c28846b3",
+      "cached_file_mtime_utc": "2026-12-12T18:09:05.781860+00:00",
+      "member": "nsbsep20261-tabs017.xlsx"
+    },
+    "nsf_figure_29.xlsx": {
+      "path": "data/raw/phase7/nsf_figure_29.xlsx",
+      "url": "https://ncses.nsf.gov/pubs/nsbsep20261/assets/discovery-r-d-activity-and-research-publications-2/figures/nsbsep20261-fig029.xlsx",
+      "sha256": "ec7b30dd5676f9d8c2fb858f75ce989ea5d5ae8eef750b0dc9935e0cf2dc7f3f",
+      "cached_file_mtime_utc": "2026-12-12T18:10:16.622365+00:00"
+    },
+    "IP.JRN.ARTC.SC": {
+      "path": "data/raw/worldbank/IP.JRN.ARTC.SC.zip",
+      "url": "https://api.worldbank.org/v2/en/indicator/IP.JRN.ARTC.SC?downloadformat=csv",
+      "sha256": "7c8fad0d9bccb5b8bab28a30dc6b02486da3675c161f14eaaaa23f9a07e0ee4e",
+      "cached_file_mtime_utc": "2026-12-12T18:09:02.685843+00:00",
+      "version": "2026-11-11",
+      "reused_archived_release": false,
+      "indicator_name": "Scientific and technical journal articles",
+      "source_organization": "Science and Engineering Indicators, National Science Foundation (NSF), uri: https://ncses.nsf.gov/indicators"
+    }
+  },
+  "uis_research_inputs": {
+    "path": "data/raw/phase7/uis_sdg95_202611.zip",
+    "url": "https://download.uis.unesco.org/bdds/202611/SCN-SDG.zip",
+    "sha256": "83d24f79d578407d38fe4ec3b4809987098d7994fcd16854044196c2516ad399",
+    "cached_file_mtime_utc": "2026-12-12T18:18:33.216076+00:00",
+    "version": "2026-11",
+    "members": [
+      "SCN-SDG_DATA_NATIONAL.csv",
+      "SCN-SDG_METADATA.csv"
+    ]
+  },
+  "cset_ai_benchmark": {
+    "path": "data/validation/cset_country_ai_activity.zip",
+    "url": "https://zenodo.org/records/22772306/files/cat.zip",
+    "sha256": "499647c0e1d55cdf5fca0c16ebc0d329bcbe99e1d4ca2578055d7c5c035256d5",
+    "cached_file_mtime_utc": "2026-12-12T09:55:49.204695+00:00",
+    "version": "1.12.0",
+    "member": "cat/publications_yearly_articles.csv"
+  },
+  "uis_additional_values_in_primary_period": {
+    "rd_expenditure_pct_gdp": 3,
+    "researchers_per_million": 3
+  },
+  "income_source": {
+    "path": "data/phase6/phase6_inputs.json",
+    "sha256": "f0f86494af4a62bf2fcc9ab5812d4444544bb1a1d19b2ac6cd55e4aaa14ffd92"
+  },
+  "wdi_core_years_with_values": {
+    "population": 180,
+    "real_gdp_per_capita_ppp": 180,
+    "gni_per_capita_atlas": 180,
+    "real_gni_per_capita": 153,
+    "real_gdp_per_capita_growth": 180,
+    "real_gdp_growth": 180,
+    "rd_expenditure_pct_gdp": 100,
+    "researchers_per_million": 88,
+    "internet_use_pct": 176
+  },
+  "benchmark_rows_with_values": {
+    "NSF_SDISC-6": 228,
+    "NSF_SDISC-21": 228,
+    "NSF_2026_S17": 156,
+    "NSF_2026_Figure29": 11,
+    "WDI_IP.JRN.ARTC.SC": 228
+  },
+  "outputs": {
+    "world_bank_indicators.csv": {
+      "rows": 234,
+      "sha256": "538ac0d20b69941e2c6b167a1d5a87d2d9a39f5c1b3e3b23f8be85f0b910f471"
+    },
+    "income_source_history.csv": {
+      "rows": 234,
+      "sha256": "20ea508f89ed35e5d7f41d675cf0b678f8a44d0d1bdfb546967142a96fdb2722"
+    },
+    "external_publication_benchmarks.csv": {
+      "rows": 870,
+      "sha256": "9ad66326fdf6dfba12f0440edd49e653d13a6e0df93349c9de410aa19a728e24"
+    },
+    "uis_research_inputs.csv": {
+      "rows": 250,
+      "sha256": "4963f5e61c300259f732eba13e017e53ef8efd98d4ed98e3ca4447dde29224cf"
+    },
+    "cset_ai_benchmark.csv": {
+      "rows": 162,
+      "sha256": "c7c6e93b5a9bccd469036e0ec186c79dfed5c4e5e83cd5ece3521d4e8f6f1359"
+    }
+  }
+}

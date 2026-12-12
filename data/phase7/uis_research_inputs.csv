@@ -1,0 +1,251 @@
+iso3,year,indicator_id,metric,uis_value,uis_qualifier,uis_notes,world_bank_value
+BOL,2017,EXPGDP.TOT,rd_expenditure_pct_gdp,0.06229,,Change:Break in series: Break in series with previous year for which data are available,0.07627
+BOL,2019,EXPGDP.TOT,rd_expenditure_pct_gdp,0.05538,,,0.06643
+BOL,2021,EXPGDP.TOT,rd_expenditure_pct_gdp,0.05324,,,0.06308
+BRA,2012,EXPGDP.TOT,rd_expenditure_pct_gdp,1.12684,,,1.12684
+BRA,2013,EXPGDP.TOT,rd_expenditure_pct_gdp,1.19567,,,1.19567
+BRA,2014,EXPGDP.TOT,rd_expenditure_pct_gdp,1.26971,,,1.26971
+BRA,2015,EXPGDP.TOT,rd_expenditure_pct_gdp,1.28464,,,1.28464
+BRA,2016,EXPGDP.TOT,rd_expenditure_pct_gdp,1.19584,,,1.19584
+BRA,2017,EXPGDP.TOT,rd_expenditure_pct_gdp,1.11750,,,1.1175
+BRA,2018,EXPGDP.TOT,rd_expenditure_pct_gdp,1.15016,,,1.15016
+BRA,2019,EXPGDP.TOT,rd_expenditure_pct_gdp,1.15115,,,1.15115
+BRA,2020,EXPGDP.TOT,rd_expenditure_pct_gdp,1.21907,,,1.21907
+BRA,2021,EXPGDP.TOT,rd_expenditure_pct_gdp,1.13371,,,1.13371
+BRA,2022,EXPGDP.TOT,rd_expenditure_pct_gdp,1.18873,,,1.18873
+BRA,2023,EXPGDP.TOT,rd_expenditure_pct_gdp,1.19379,,,1.1938
+BWA,2012,EXPGDP.TOT,rd_expenditure_pct_gdp,0.26759,,Change:Break in series: Break in series with previous year for which data are available,0.26759
+BWA,2013,EXPGDP.TOT,rd_expenditure_pct_gdp,0.56100,,,0.561
+COL,2012,EXPGDP.TOT,rd_expenditure_pct_gdp,0.22116,,Source:Data source: Source: OECD,0.22116
+COL,2013,EXPGDP.TOT,rd_expenditure_pct_gdp,0.25761,,Source:Data source: Source: OECD,0.25761
+COL,2014,EXPGDP.TOT,rd_expenditure_pct_gdp,0.30317,,Source:Data source: Source: OECD,0.30317
+COL,2015,EXPGDP.TOT,rd_expenditure_pct_gdp,0.36542,,Source:Data source: Source: OECD,0.36542
+COL,2016,EXPGDP.TOT,rd_expenditure_pct_gdp,0.27051,,Source:Data source: Source: OECD,0.27051
+COL,2017,EXPGDP.TOT,rd_expenditure_pct_gdp,0.26109,,Source:Data source: Source: OECD,0.26109
+COL,2018,EXPGDP.TOT,rd_expenditure_pct_gdp,0.31233,,Source:Data source: Source: OECD,0.31233
+COL,2019,EXPGDP.TOT,rd_expenditure_pct_gdp,0.32201,,Source:Data source: Source: OECD | Source:Estimation: National estimation or based on National estimation,0.32201
+COL,2020,EXPGDP.TOT,rd_expenditure_pct_gdp,0.28940,,Source:Data source: Source: OECD | Source:Estimation: National estimation or based on National estimation,0.2894
+DZA,2017,EXPGDP.TOT,rd_expenditure_pct_gdp,0.47865,,Change:Break in series: Break in series with previous year for which data are available,0.47865
+DZA,2023,EXPGDP.TOT,rd_expenditure_pct_gdp,0.37742,,Change:Break in series: Break in series with previous year for which data are available | Under Coverage:Sectors: Excluding Private non-profit,0.37787
+DZA,2024,EXPGDP.TOT,rd_expenditure_pct_gdp,0.43455,,Under Coverage:Sectors: Excluding Private non-profit,0.44395
+EGY,2012,EXPGDP.TOT,rd_expenditure_pct_gdp,0.50899,,Under Coverage:Sectors: Excluding Business enterprise | Under Coverage:Sectors: Excluding Private non-profit,0.50899
+EGY,2013,EXPGDP.TOT,rd_expenditure_pct_gdp,0.63895,,Under Coverage:Sectors: Excluding Business enterprise | Under Coverage:Sectors: Excluding Private non-profit,0.63895
+EGY,2014,EXPGDP.TOT,rd_expenditure_pct_gdp,0.63649,,,0.63649
+EGY,2015,EXPGDP.TOT,rd_expenditure_pct_gdp,0.71858,,,0.71858
+EGY,2016,EXPGDP.TOT,rd_expenditure_pct_gdp,0.70848,,,0.70848
+EGY,2017,EXPGDP.TOT,rd_expenditure_pct_gdp,0.64486,,,0.64486
+EGY,2018,EXPGDP.TOT,rd_expenditure_pct_gdp,0.68839,,,0.68839
+EGY,2019,EXPGDP.TOT,rd_expenditure_pct_gdp,0.79617,,,0.79617
+EGY,2020,EXPGDP.TOT,rd_expenditure_pct_gdp,0.91564,,,0.91564
+EGY,2021,EXPGDP.TOT,rd_expenditure_pct_gdp,0.91175,,,0.91175
+EGY,2022,EXPGDP.TOT,rd_expenditure_pct_gdp,1.01968,,,1.01968
+EGY,2023,EXPGDP.TOT,rd_expenditure_pct_gdp,1.03356,,,1.03356
+EGY,2024,EXPGDP.TOT,rd_expenditure_pct_gdp,1.01757,,,1.01757
+GTM,2012,EXPGDP.TOT,rd_expenditure_pct_gdp,0.04543,,Under Coverage:Partial data: Partial data,0.04543
+GTM,2013,EXPGDP.TOT,rd_expenditure_pct_gdp,0.03916,,Under Coverage:Partial data: Partial data,0.03916
+GTM,2014,EXPGDP.TOT,rd_expenditure_pct_gdp,0.02949,,Under Coverage:Partial data: Partial data,0.02949
+GTM,2015,EXPGDP.TOT,rd_expenditure_pct_gdp,0.03064,,Under Coverage:Partial data: Partial data,0.03064
+GTM,2016,EXPGDP.TOT,rd_expenditure_pct_gdp,0.02311,,Under Coverage:Partial data: Partial data,0.02311
+GTM,2017,EXPGDP.TOT,rd_expenditure_pct_gdp,0.02955,,Under Coverage:Partial data: Partial data,0.02955
+GTM,2018,EXPGDP.TOT,rd_expenditure_pct_gdp,0.02938,,Under Coverage:Partial data: Partial data,0.02938
+GTM,2019,EXPGDP.TOT,rd_expenditure_pct_gdp,0.02642,,Under Coverage:Partial data: Partial data,0.02642
+GTM,2020,EXPGDP.TOT,rd_expenditure_pct_gdp,0.04888,,Under Coverage:Partial data: Partial data,0.04887
+GTM,2021,EXPGDP.TOT,rd_expenditure_pct_gdp,0.05835,,Under Coverage:Partial data: Partial data,0.05835
+GTM,2022,EXPGDP.TOT,rd_expenditure_pct_gdp,0.00549,,Change:Break in series: Break in series with previous year for which data are available | Under Coverage:Partial data: Partial data | Under Coverage:Sectors: Government only,0.00549
+GTM,2023,EXPGDP.TOT,rd_expenditure_pct_gdp,0.00610,,Under Coverage:Partial data: Partial data | Under Coverage:Sectors: Government only,0.00609
+HND,2015,EXPGDP.TOT,rd_expenditure_pct_gdp,0.01497,,Change:Break in series: Break in series with previous year for which data are available | Under Coverage:Partial data: Partial data,0.01497
+HND,2017,EXPGDP.TOT,rd_expenditure_pct_gdp,0.03994,,,0.03994
+HND,2018,EXPGDP.TOT,rd_expenditure_pct_gdp,0.06394,,,0.06394
+HND,2019,EXPGDP.TOT,rd_expenditure_pct_gdp,0.05997,,,0.05997
+IDN,2013,EXPGDP.TOT,rd_expenditure_pct_gdp,0.08470,NAT_EST,,0.0847
+IDN,2016,EXPGDP.TOT,rd_expenditure_pct_gdp,0.24535,,Change:Break in series: Break in series with previous year for which data are available,0.24535
+IDN,2017,EXPGDP.TOT,rd_expenditure_pct_gdp,0.23805,,,0.23805
+IDN,2018,EXPGDP.TOT,rd_expenditure_pct_gdp,0.22632,,,0.22632
+IDN,2019,EXPGDP.TOT,rd_expenditure_pct_gdp,0.27129,,,0.27129
+IDN,2020,EXPGDP.TOT,rd_expenditure_pct_gdp,0.28068,,,0.28068
+IDN,2024,EXPGDP.TOT,rd_expenditure_pct_gdp,0.22709,,Change:Break in series: Break in series with previous year for which data are available,
+KAZ,2012,EXPGDP.TOT,rd_expenditure_pct_gdp,0.16525,,,0.16525
+KAZ,2013,EXPGDP.TOT,rd_expenditure_pct_gdp,0.17132,,Change:Break in series: Break in series with previous year for which data are available,0.17132
+KAZ,2014,EXPGDP.TOT,rd_expenditure_pct_gdp,0.16722,,,0.16722
+KAZ,2015,EXPGDP.TOT,rd_expenditure_pct_gdp,0.16951,,,0.16951
+KAZ,2016,EXPGDP.TOT,rd_expenditure_pct_gdp,0.14179,,,0.14179
+KAZ,2017,EXPGDP.TOT,rd_expenditure_pct_gdp,0.12667,,,0.12667
+KAZ,2018,EXPGDP.TOT,rd_expenditure_pct_gdp,0.11683,,,0.11683
+KAZ,2019,EXPGDP.TOT,rd_expenditure_pct_gdp,0.11841,,,0.11841
+KAZ,2020,EXPGDP.TOT,rd_expenditure_pct_gdp,0.12602,,,0.12602
+KAZ,2021,EXPGDP.TOT,rd_expenditure_pct_gdp,0.13023,,,0.13023
+KAZ,2022,EXPGDP.TOT,rd_expenditure_pct_gdp,0.11715,,,0.11715
+KAZ,2023,EXPGDP.TOT,rd_expenditure_pct_gdp,0.14449,,,0.14449
+KAZ,2024,EXPGDP.TOT,rd_expenditure_pct_gdp,0.16070,,,0.16242
+KEN,2022,EXPGDP.TOT,rd_expenditure_pct_gdp,0.40651,,Change:Break in series: Break in series with previous year for which data are available | Under Coverage:Partial data: Partial data | Under Coverage:Sectors: Excluding Business enterprise | Under Coverage:Sectors: Excluding Private non-profit,0.40651
+KEN,2023,EXPGDP.TOT,rd_expenditure_pct_gdp,0.80829,,Change:Break in series: Break in series with previous year for which data are available | Under Coverage:Sectors: Excluding Private non-profit,0.80427
+KEN,2024,EXPGDP.TOT,rd_expenditure_pct_gdp,0.83830,,Under Coverage:Sectors: Excluding Private non-profit,0.81069
+MEX,2012,EXPGDP.TOT,rd_expenditure_pct_gdp,0.40284,,,0.40284
+MEX,2013,EXPGDP.TOT,rd_expenditure_pct_gdp,0.40806,,,0.40806
+MEX,2014,EXPGDP.TOT,rd_expenditure_pct_gdp,0.41962,,,0.41962
+MEX,2015,EXPGDP.TOT,rd_expenditure_pct_gdp,0.41477,,,0.41477
+MEX,2016,EXPGDP.TOT,rd_expenditure_pct_gdp,0.37601,,,0.37601
+MEX,2017,EXPGDP.TOT,rd_expenditure_pct_gdp,0.31955,,Source:Estimation: National estimation or based on National estimation,0.31955
+MEX,2018,EXPGDP.TOT,rd_expenditure_pct_gdp,0.29816,,Change:Break in series: Break in series with previous year for which data are available | Source:Data source: Source: RICYT | Source:Estimation: National estimation or based on National estimation,0.29816
+MEX,2019,EXPGDP.TOT,rd_expenditure_pct_gdp,0.27629,,Source:Data source: Source: RICYT | Source:Estimation: National estimation or based on National estimation,0.27629
+MEX,2020,EXPGDP.TOT,rd_expenditure_pct_gdp,0.29185,,Source:Data source: Source: RICYT | Source:Estimation: National estimation or based on National estimation,0.29185
+MEX,2021,EXPGDP.TOT,rd_expenditure_pct_gdp,0.27305,,Source:Data source: Source: RICYT | Source:Estimation: National estimation or based on National estimation,0.27305
+MEX,2022,EXPGDP.TOT,rd_expenditure_pct_gdp,0.25719,,Source:Data source: Source: RICYT | Source:Estimation: National estimation or based on National estimation,0.25727
+MEX,2023,EXPGDP.TOT,rd_expenditure_pct_gdp,0.26737,,Source:Data source: Source: RICYT | Source:Estimation: National estimation or based on National estimation,0.26746
+MEX,2024,EXPGDP.TOT,rd_expenditure_pct_gdp,0.25680,,Provisional data:Provisional data: Provisional data | Source:Data source: Source: RICYT | Source:Estimation: National estimation or based on National estimation,0.25372
+MYS,2012,EXPGDP.TOT,rd_expenditure_pct_gdp,1.09269,,,1.09269
+MYS,2014,EXPGDP.TOT,rd_expenditure_pct_gdp,1.26275,,,1.26275
+MYS,2015,EXPGDP.TOT,rd_expenditure_pct_gdp,1.27945,,,1.27945
+MYS,2016,EXPGDP.TOT,rd_expenditure_pct_gdp,1.41517,,,1.41517
+MYS,2018,EXPGDP.TOT,rd_expenditure_pct_gdp,1.04026,,,1.04026
+MYS,2020,EXPGDP.TOT,rd_expenditure_pct_gdp,0.95055,,,0.95055
+MYS,2022,EXPGDP.TOT,rd_expenditure_pct_gdp,1.01154,,,1.0121
+NGA,2019,EXPGDP.TOT,rd_expenditure_pct_gdp,0.20198,,Change:Break in series: Break in series with previous year for which data are available | Under Coverage:Partial data: Partial data | Under Coverage:Sectors: Excluding Business enterprise | Under Coverage:Sectors: Excluding Private non-profit,0.28444
+PAK,2013,EXPGDP.TOT,rd_expenditure_pct_gdp,0.26179,,Under Coverage:Sectors: Excluding Business enterprise | Under Coverage:Sectors: Excluding Private non-profit,0.26179
+PAK,2015,EXPGDP.TOT,rd_expenditure_pct_gdp,0.22193,,Under Coverage:Sectors: Excluding Business enterprise | Under Coverage:Sectors: Excluding Private non-profit,0.22193
+PAK,2017,EXPGDP.TOT,rd_expenditure_pct_gdp,0.21214,,Under Coverage:Sectors: Excluding Business enterprise | Under Coverage:Sectors: Excluding Private non-profit,0.21214
+PAK,2019,EXPGDP.TOT,rd_expenditure_pct_gdp,0.17475,,Under Coverage:Sectors: Excluding Business enterprise | Under Coverage:Sectors: Excluding Private non-profit,0.17475
+PAK,2021,EXPGDP.TOT,rd_expenditure_pct_gdp,0.16431,,Under Coverage:Sectors: Excluding Business enterprise | Under Coverage:Sectors: Excluding Private non-profit,0.16431
+PAK,2023,EXPGDP.TOT,rd_expenditure_pct_gdp,0.16457,,Under Coverage:Sectors: Excluding Business enterprise | Under Coverage:Sectors: Excluding Private non-profit,0.16399
+THA,2013,EXPGDP.TOT,rd_expenditure_pct_gdp,0.44164,,,0.44163
+THA,2014,EXPGDP.TOT,rd_expenditure_pct_gdp,0.47988,,,0.47988
+THA,2015,EXPGDP.TOT,rd_expenditure_pct_gdp,0.61609,,,0.61609
+THA,2016,EXPGDP.TOT,rd_expenditure_pct_gdp,0.77829,,,0.77829
+THA,2017,EXPGDP.TOT,rd_expenditure_pct_gdp,1.00166,,,1.00165
+THA,2018,EXPGDP.TOT,rd_expenditure_pct_gdp,1.11374,,,1.11375
+THA,2019,EXPGDP.TOT,rd_expenditure_pct_gdp,1.14317,,,1.14317
+THA,2020,EXPGDP.TOT,rd_expenditure_pct_gdp,1.32867,,,1.32818
+THA,2021,EXPGDP.TOT,rd_expenditure_pct_gdp,1.20856,,,1.20822
+THA,2022,EXPGDP.TOT,rd_expenditure_pct_gdp,1.15891,,,1.15902
+THA,2023,EXPGDP.TOT,rd_expenditure_pct_gdp,0.93428,,,0.93628
+THA,2024,EXPGDP.TOT,rd_expenditure_pct_gdp,1.06540,,,
+ZAF,2012,EXPGDP.TOT,rd_expenditure_pct_gdp,0.66934,,,0.66934
+ZAF,2013,EXPGDP.TOT,rd_expenditure_pct_gdp,0.66330,,,0.6633
+ZAF,2014,EXPGDP.TOT,rd_expenditure_pct_gdp,0.70987,,,0.70987
+ZAF,2015,EXPGDP.TOT,rd_expenditure_pct_gdp,0.73147,,,0.73147
+ZAF,2016,EXPGDP.TOT,rd_expenditure_pct_gdp,0.74992,,,0.74992
+ZAF,2017,EXPGDP.TOT,rd_expenditure_pct_gdp,0.76257,,,0.76257
+ZAF,2018,EXPGDP.TOT,rd_expenditure_pct_gdp,0.68586,,,0.68586
+ZAF,2019,EXPGDP.TOT,rd_expenditure_pct_gdp,0.61304,,,0.61304
+ZAF,2020,EXPGDP.TOT,rd_expenditure_pct_gdp,0.60296,,,0.60296
+ZAF,2021,EXPGDP.TOT,rd_expenditure_pct_gdp,0.61522,,,0.6139
+ZAF,2022,EXPGDP.TOT,rd_expenditure_pct_gdp,0.61377,,,0.61479
+ZAF,2023,EXPGDP.TOT,rd_expenditure_pct_gdp,0.61686,,,
+BOL,2017,RESDEN.INHAB.TFTE,researchers_per_million,49.89826,,Change:Break in series: Break in series with previous year for which data are available,49.89826
+BOL,2019,RESDEN.INHAB.TFTE,researchers_per_million,58.82790,,,58.8279
+BOL,2021,RESDEN.INHAB.TFTE,researchers_per_million,63.05690,,,63.0569
+BRA,2012,RESDEN.INHAB.TFTE,researchers_per_million,801.40894,,Change:Breakdowns: The sum of the breakdown does not add to the total,801.40894
+BRA,2013,RESDEN.INHAB.TFTE,researchers_per_million,852.71699,,Change:Breakdowns: The sum of the breakdown does not add to the total,852.71699
+BRA,2014,RESDEN.INHAB.TFTE,researchers_per_million,903.20079,,Change:Breakdowns: The sum of the breakdown does not add to the total,903.20079
+BWA,2012,RESDEN.INHAB.TFTE,researchers_per_million,168.08972,,Change:Break in series: Break in series with previous year for which data are available,168.08972
+BWA,2013,RESDEN.INHAB.TFTE,researchers_per_million,179.77334,,,179.77334
+COL,2013,RESDEN.INHAB.TFTE,researchers_per_million,58.05470,,,58.0547
+COL,2014,RESDEN.INHAB.TFTE,researchers_per_million,59.05478,,,59.05478
+COL,2015,RESDEN.INHAB.TFTE,researchers_per_million,70.66931,,,70.66931
+COL,2016,RESDEN.INHAB.TFTE,researchers_per_million,91.26030,,,91.2603
+COL,2017,RESDEN.INHAB.TFTE,researchers_per_million,90.24729,,,90.24729
+DZA,2017,RESDEN.INHAB.TFTE,researchers_per_million,821.66519,,Change:Break in series: Break in series with previous year for which data are available,821.66519
+DZA,2023,RESDEN.INHAB.TFTE,researchers_per_million,1782.46286,,Change:Break in series: Break in series with previous year for which data are available | Under Coverage:Sectors: Excluding Private non-profit,1782.46286
+DZA,2024,RESDEN.INHAB.TFTE,researchers_per_million,1763.99214,,Under Coverage:Sectors: Excluding Private non-profit,1763.99214
+EGY,2012,RESDEN.INHAB.TFTE,researchers_per_million,485.09394,,Under Coverage:Sectors: Excluding Business enterprise | Under Coverage:Sectors: Excluding Private non-profit,485.09394
+EGY,2013,RESDEN.INHAB.TFTE,researchers_per_million,505.91384,,Under Coverage:Sectors: Excluding Business enterprise | Under Coverage:Sectors: Excluding Private non-profit,505.91384
+EGY,2014,RESDEN.INHAB.TFTE,researchers_per_million,632.88092,,Under Coverage:Sectors: Excluding Private non-profit,632.88092
+EGY,2015,RESDEN.INHAB.TFTE,researchers_per_million,631.04334,,,631.04334
+EGY,2016,RESDEN.INHAB.TFTE,researchers_per_million,646.99675,,,646.99675
+EGY,2017,RESDEN.INHAB.TFTE,researchers_per_million,636.00218,,,636.00218
+EGY,2018,RESDEN.INHAB.TFTE,researchers_per_million,645.44342,,,645.44342
+EGY,2019,RESDEN.INHAB.TFTE,researchers_per_million,776.56190,,,776.5619
+EGY,2020,RESDEN.INHAB.TFTE,researchers_per_million,790.65531,,,790.65531
+EGY,2021,RESDEN.INHAB.TFTE,researchers_per_million,808.43512,,,808.43512
+EGY,2022,RESDEN.INHAB.TFTE,researchers_per_million,829.27510,,,829.2751
+EGY,2023,RESDEN.INHAB.TFTE,researchers_per_million,845.31810,,,845.3181
+EGY,2024,RESDEN.INHAB.TFTE,researchers_per_million,1120.22393,,,1120.22393
+GTM,2012,RESDEN.INHAB.TFTE,researchers_per_million,27.51046,,Under Coverage:Partial data: Partial data,27.51046
+GTM,2013,RESDEN.INHAB.TFTE,researchers_per_million,17.78271,,Change:Break in series: Break in series with previous year for which data are available | Under Coverage:Partial data: Partial data,17.78271
+GTM,2014,RESDEN.INHAB.TFTE,researchers_per_million,20.79155,,Under Coverage:Partial data: Partial data,20.79155
+GTM,2015,RESDEN.INHAB.TFTE,researchers_per_million,22.74408,,Under Coverage:Partial data: Partial data,22.74408
+GTM,2016,RESDEN.INHAB.TFTE,researchers_per_million,22.71149,,Under Coverage:Partial data: Partial data,22.71149
+GTM,2017,RESDEN.INHAB.TFTE,researchers_per_million,14.49246,,Under Coverage:Partial data: Partial data,14.49246
+GTM,2018,RESDEN.INHAB.TFTE,researchers_per_million,13.28356,,Under Coverage:Partial data: Partial data,13.28356
+GTM,2019,RESDEN.INHAB.TFTE,researchers_per_million,14.95967,,Under Coverage:Partial data: Partial data,14.95967
+GTM,2020,RESDEN.INHAB.TFTE,researchers_per_million,17.29680,,Under Coverage:Partial data: Partial data,17.2968
+GTM,2021,RESDEN.INHAB.TFTE,researchers_per_million,14.52588,,Under Coverage:Partial data: Partial data,14.52588
+GTM,2022,RESDEN.INHAB.TFTE,researchers_per_million,4.40398,,Change:Break in series: Break in series with previous year for which data are available | Under Coverage:Partial data: Partial data | Under Coverage:Sectors: Government only,4.40398
+GTM,2023,RESDEN.INHAB.TFTE,researchers_per_million,1.44569,,Under Coverage:Partial data: Partial data | Under Coverage:Sectors: Government only,1.44569
+HND,2015,RESDEN.INHAB.TFTE,researchers_per_million,22.29506,,Under Coverage:Partial data: Partial data | Under Coverage:Sectors: Higher Education only,22.29506
+HND,2017,RESDEN.INHAB.TFTE,researchers_per_million,34.42048,,,34.42048
+HND,2018,RESDEN.INHAB.TFTE,researchers_per_million,201.94053,,Change:Break in series: Break in series with previous year for which data are available,201.94053
+HND,2019,RESDEN.INHAB.TFTE,researchers_per_million,187.83669,,,187.83669
+IDN,2016,RESDEN.INHAB.TFTE,researchers_per_million,177.73496,,Change:Break in series: Break in series with previous year for which data are available,177.73496
+IDN,2017,RESDEN.INHAB.TFTE,researchers_per_million,214.08281,,,214.08281
+IDN,2018,RESDEN.INHAB.TFTE,researchers_per_million,215.18755,,,215.18755
+IDN,2019,RESDEN.INHAB.TFTE,researchers_per_million,387.17063,,Change:Break in series: Break in series with previous year for which data are available,387.17063
+IDN,2020,RESDEN.INHAB.TFTE,researchers_per_million,395.34168,,,395.34168
+IDN,2024,RESDEN.INHAB.TFTE,researchers_per_million,1114.64118,,Change:Break in series: Break in series with previous year for which data are available,
+KAZ,2012,RESDEN.INHAB.TFTE,researchers_per_million,596.79809,,Change:Break in series: Break in series with previous year for which data are available,596.79809
+KAZ,2013,RESDEN.INHAB.TFTE,researchers_per_million,720.18538,,Change:Break in series: Break in series with previous year for which data are available,720.18538
+KAZ,2014,RESDEN.INHAB.TFTE,researchers_per_million,781.43387,,,781.43387
+KAZ,2015,RESDEN.INHAB.TFTE,researchers_per_million,760.84725,,,760.84725
+KAZ,2016,RESDEN.INHAB.TFTE,researchers_per_million,678.87213,,,678.87213
+KAZ,2017,RESDEN.INHAB.TFTE,researchers_per_million,650.77119,,,650.77119
+KAZ,2018,RESDEN.INHAB.TFTE,researchers_per_million,650.01155,,,650.01155
+KAZ,2019,RESDEN.INHAB.TFTE,researchers_per_million,619.64887,,,619.64887
+KAZ,2020,RESDEN.INHAB.TFTE,researchers_per_million,668.82871,,,668.82871
+KAZ,2021,RESDEN.INHAB.TFTE,researchers_per_million,609.97284,,,609.97284
+KAZ,2022,RESDEN.INHAB.TFTE,researchers_per_million,661.69455,,,661.69455
+KAZ,2023,RESDEN.INHAB.TFTE,researchers_per_million,693.05803,,,693.05803
+KAZ,2024,RESDEN.INHAB.TFTE,researchers_per_million,758.00637,,,758.00637
+KEN,2022,RESDEN.INHAB.TFTE,researchers_per_million,168.60477,,Change:Break in series: Break in series with previous year for which data are available | Under Coverage:Partial data: Partial data | Under Coverage:Sectors: Excluding Business enterprise | Under Coverage:Sectors: Excluding Private non-profit,168.60477
+KEN,2023,RESDEN.INHAB.TFTE,researchers_per_million,200.85225,,Under Coverage:Partial data: Partial data | Under Coverage:Sectors: Excluding Business enterprise | Under Coverage:Sectors: Excluding Private non-profit,200.85225
+KEN,2024,RESDEN.INHAB.TFTE,researchers_per_million,384.02423,,Change:Break in series: Break in series with previous year for which data are available | Under Coverage:Sectors: Excluding Business enterprise | Under Coverage:Sectors: Excluding Private non-profit,384.02423
+MEX,2012,RESDEN.INHAB.TFTE,researchers_per_million,250.69335,,,250.69335
+MEX,2013,RESDEN.INHAB.TFTE,researchers_per_million,254.46546,,,254.46546
+MEX,2014,RESDEN.INHAB.TFTE,researchers_per_million,262.92059,,,262.92059
+MEX,2015,RESDEN.INHAB.TFTE,researchers_per_million,284.58114,,,284.58114
+MEX,2016,RESDEN.INHAB.TFTE,researchers_per_million,319.55110,,,319.5511
+MEX,2017,RESDEN.INHAB.TFTE,researchers_per_million,318.55493,,Source:Estimation: National estimation or based on National estimation,330.64996
+MEX,2018,RESDEN.INHAB.TFTE,researchers_per_million,342.55971,,Source:Data source: Source: RICYT | Source:Estimation: National estimation or based on National estimation,342.55971
+MEX,2019,RESDEN.INHAB.TFTE,researchers_per_million,355.30353,,Source:Data source: Source: RICYT | Source:Estimation: National estimation or based on National estimation,355.30353
+MEX,2020,RESDEN.INHAB.TFTE,researchers_per_million,369.04189,,Source:Data source: Source: RICYT | Source:Estimation: National estimation or based on National estimation,369.04189
+MEX,2021,RESDEN.INHAB.TFTE,researchers_per_million,384.76538,,Source:Data source: Source: RICYT | Source:Estimation: National estimation or based on National estimation,384.76538
+MEX,2022,RESDEN.INHAB.TFTE,researchers_per_million,401.92849,,Source:Data source: Source: RICYT | Source:Estimation: National estimation or based on National estimation,401.92849
+MEX,2023,RESDEN.INHAB.TFTE,researchers_per_million,419.44361,,Source:Data source: Source: RICYT | Source:Estimation: National estimation or based on National estimation,419.44361
+MEX,2024,RESDEN.INHAB.TFTE,researchers_per_million,438.24497,,Provisional data:Provisional data: Provisional data | Source:Data source: Source: RICYT | Source:Estimation: National estimation or based on National estimation,438.24497
+MYS,2012,RESDEN.INHAB.TFTE,researchers_per_million,1769.90749,,,1769.90749
+MYS,2014,RESDEN.INHAB.TFTE,researchers_per_million,2015.97275,,,2015.97275
+MYS,2015,RESDEN.INHAB.TFTE,researchers_per_million,2256.60241,,,2256.60241
+MYS,2016,RESDEN.INHAB.TFTE,researchers_per_million,2334.07987,,,2334.07987
+MYS,2018,RESDEN.INHAB.TFTE,researchers_per_million,2110.44315,,,2110.44315
+MYS,2020,RESDEN.INHAB.TFTE,researchers_per_million,711.51035,,Change:Break in series: Break in series with previous year for which data are available,711.51035
+MYS,2022,RESDEN.INHAB.TFTE,researchers_per_million,1218.32989,,Change:Break in series: Break in series with previous year for which data are available,1218.32989
+NGA,2019,RESDEN.INHAB.TFTE,researchers_per_million,22.12011,,Change:Break in series: Break in series with previous year for which data are available | Under Coverage:Partial data: Partial data | Under Coverage:Sectors: Excluding Business enterprise | Under Coverage:Sectors: Excluding Private non-profit,22.12011
+PAK,2013,RESDEN.INHAB.TFTE,researchers_per_million,144.40494,,Under Coverage:Sectors: Excluding Business enterprise | Under Coverage:Sectors: Excluding Private non-profit,144.40494
+PAK,2015,RESDEN.INHAB.TFTE,researchers_per_million,257.67288,,Under Coverage:Sectors: Excluding Business enterprise | Under Coverage:Sectors: Excluding Private non-profit,257.67288
+PAK,2017,RESDEN.INHAB.TFTE,researchers_per_million,314.96263,,Under Coverage:Sectors: Excluding Business enterprise | Under Coverage:Sectors: Excluding Private non-profit,314.96263
+PAK,2019,RESDEN.INHAB.TFTE,researchers_per_million,362.37670,,Under Coverage:Sectors: Excluding Business enterprise | Under Coverage:Sectors: Excluding Private non-profit,362.3767
+PAK,2021,RESDEN.INHAB.TFTE,researchers_per_million,401.38994,,Under Coverage:Sectors: Excluding Business enterprise | Under Coverage:Sectors: Excluding Private non-profit,401.38994
+PAK,2023,RESDEN.INHAB.TFTE,researchers_per_million,473.71632,,Under Coverage:Sectors: Excluding Business enterprise | Under Coverage:Sectors: Excluding Private non-profit,473.71632
+THA,2013,RESDEN.INHAB.TFTE,researchers_per_million,773.81018,,,773.81018
+THA,2014,RESDEN.INHAB.TFTE,researchers_per_million,941.80061,,,941.80061
+THA,2015,RESDEN.INHAB.TFTE,researchers_per_million,844.08077,,,844.08077
+THA,2016,RESDEN.INHAB.TFTE,researchers_per_million,1179.07394,,,1179.07394
+THA,2017,RESDEN.INHAB.TFTE,researchers_per_million,1315.74983,,,1315.74983
+THA,2018,RESDEN.INHAB.TFTE,researchers_per_million,1712.15367,,,1712.15367
+THA,2019,RESDEN.INHAB.TFTE,researchers_per_million,1744.16222,,,1744.16222
+THA,2020,RESDEN.INHAB.TFTE,researchers_per_million,2018.34788,,,2018.34788
+THA,2021,RESDEN.INHAB.TFTE,researchers_per_million,1695.79586,,,1695.79586
+THA,2022,RESDEN.INHAB.TFTE,researchers_per_million,1863.07585,,,1863.07585
+THA,2023,RESDEN.INHAB.TFTE,researchers_per_million,1591.96746,,,1591.96746
+THA,2024,RESDEN.INHAB.TFTE,researchers_per_million,1719.64517,,,
+ZAF,2012,RESDEN.INHAB.TFTE,researchers_per_million,400.95517,,,400.95517
+ZAF,2013,RESDEN.INHAB.TFTE,researchers_per_million,430.44849,,,430.44849
+ZAF,2014,RESDEN.INHAB.TFTE,researchers_per_million,427.63838,,,427.63838
+ZAF,2015,RESDEN.INHAB.TFTE,researchers_per_million,466.56084,,,466.56084
+ZAF,2016,RESDEN.INHAB.TFTE,researchers_per_million,481.99586,,,481.99586
+ZAF,2017,RESDEN.INHAB.TFTE,researchers_per_million,516.53674,,,516.53674
+ZAF,2018,RESDEN.INHAB.TFTE,researchers_per_million,500.79079,,,500.79079
+ZAF,2019,RESDEN.INHAB.TFTE,researchers_per_million,479.86558,,,479.86558
+ZAF,2020,RESDEN.INHAB.TFTE,researchers_per_million,459.98774,,,459.98774
+ZAF,2021,RESDEN.INHAB.TFTE,researchers_per_million,454.79773,,,454.79773
+ZAF,2022,RESDEN.INHAB.TFTE,researchers_per_million,444.16298,,,444.16298
+ZAF,2023,RESDEN.INHAB.TFTE,researchers_per_million,438.89710,,,

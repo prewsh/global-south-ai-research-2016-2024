@@ -1,0 +1,5 @@
+work_id,scope,year,api_type,primary_field_id,recorded_affiliation_countries,excluded_from_science,excluded_from_ai,excluded_from_strict_ai,excluded_from_articles,excluded_from_ai_articles,fractional_science_credit_removed,publisher_evidence_url
+https://openalex.org/W2989999076,world,2017,article,17,2,1,0,0,1,0,1.0,https://portal.research.lu.se/en/publications/end-to-end-eye-movement-event-detection-using-deep-neural-network/
+https://openalex.org/W2989999076,ZA,2017,article,17,2,1,0,0,1,0,0.5,https://portal.research.lu.se/en/publications/end-to-end-eye-movement-event-detection-using-deep-neural-network/
+https://openalex.org/W3001029862,world,2017,article,17,4,1,0,0,1,0,1.0,https://portal.research.lu.se/en/publications/what-to-expect-from-your-remote-eye-tracker-when-participants-are/
+https://openalex.org/W3001029862,ZA,2017,article,17,4,1,0,0,1,0,0.25,https://portal.research.lu.se/en/publications/what-to-expect-from-your-remote-eye-tracker-when-participants-are/

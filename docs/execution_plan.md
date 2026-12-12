@@ -4,15 +4,15 @@ The expanded study uses a $0 budget. Each phase ends with a report on completed 
 
 | Phase | Status | Work and output |
 | --- | --- | --- |
-| 6 · Design | Complete, ready for review | Revised protocol, targeted literature matrix, verified sample and income history, baseline comparison, repository amendment. |
-| 7 · Collect | Pending | Reconciled OpenAlex aggregate series, nine World Bank indicator extracts and available external benchmarks, with manifests. |
+| 6 · Design | Complete | Revised protocol, targeted literature matrix, verified sample and income history, baseline comparison, repository amendment. |
+| 7 · Collect | Complete, ready for review | [Reconciled OpenAlex series, nine World Bank indicators, income histories, UNESCO data and external benchmarks](phase7_collection.md). |
 | 8 · Prepare | Pending | Validated 180-row research and economic panel, separate baseline and extension, lag variables, income transitions and join checks. |
 | 9 · Analyze | Pending | Five research-question results, within-country associations, divergence and transition descriptions, regional and disciplinary comparisons. |
 | 10 · Validate | Pending | Sensitivity and external validation reports, including counting, coverage, income timing, influential countries and uncertainty. |
 | 11 · Package | Pending | Public datasets, independently reviewed code, manuscript-ready charts and tables, findings and final execution report. |
 | 12 · Write | Pending | Manuscript, abstract with observed results and supplementary materials after findings review. |
 
-## Phase 7 first actions
+## Phase 7 collection plan used
 
 1. Audit the archived national, worldwide, fractional and article-only totals for the 11 previously covered sample countries. Preserve the 2015 national science counts and the 2016–2024 world benchmarks where filters and snapshots match. Reuse the 2012–2014 baseline and verified historical workbook. Check whether the two publisher-verified exclusions still appear in matching live aggregates before making any adjustments.
 2. Use the World Bank source ZIPs already in the cache to extract the expanded 2012–2024 population, GDP per capita and available research inputs. Fill the GNI and GDP growth series and retain missing R&D or researcher data. Use official indicator releases and archive their provenance.
@@ -20,6 +20,14 @@ The expanded study uses a $0 budget. Each phase ends with a report on completed 
 4. Collect missing groups. Use one year-group query per country or world scope for science and AI where possible. Plan a separate field-group query per country-year and world-year because OpenAlex topic-hierarchy groupings run on their own. Use up to 100 buckets, cache successful responses and retain the existing free allowance reserve. Pause for the daily reset if required. [Grouping documentation](https://help.openalex.org/api/grouping/) · [Live allowance documentation](https://help.openalex.org/api/authentication/)
 5. Retrieve NSF's published Scopus-based country series and record its covered subjects, years and counting rules. The World Bank scientific journal series draws on NSF/Scopus, so those two extracts represent one benchmark family. Compare adjusted OpenAlex trends with comparable benchmark coverage in Phase 10. [NSF publication series](https://ncses.nsf.gov/pubs/nsbsep20261/figure/29) · [World Bank indicator metadata](https://databank.worldbank.org/metadataglossary/environment-social-and-governance-%28esg%29-data/series/IP.JRN.ARTC.SC)
 
-### Preliminary request envelope
+### Preliminary request envelope retained for provenance
 
 The upper planning scenario for one complete query per grouped scope is **285 grouped requests** for core collections before reuse. This allows 38 year-grouped science and AI requests (18 countries plus world, two metrics) and 247 primary-field requests (19 scopes × 13 years, including the baseline). At the Phase 6 list rate, this uses **$0.0285 of free allowance** before retries, with roughly 4–8 minutes of active request time at the observed Phase 6 pace. It is a planning estimate. Capture the final count, runtime and live allowance in the Phase 7 preflight after validating fields and known exclusions. Article-only science and AI would add up to 38 grouped calls. A separate full fractional collection would add roughly 470 grouped calls before reuse, subject to grouping and denominator feasibility. Cash spending remains $0. No work-level extraction is planned for the main analysis. [Measured Phase 6 request and allowance data](../data/phase6/phase6_inputs.json)
+
+
+## Phase 8 next actions
+
+1. Check the country code and year keys across the frozen sources and build the 180-row primary dataset, with the 54-row baseline separate.
+2. Join historical income classifications and label changes against the correct fiscal year. Preserve both the July primary alignment and the January sensitivity.
+3. Compute research intensity, publication shares and growth, and create the one- and two-year economic lags. Use baseline values for 2015 growth. Preserve missingness and compatible numerator and denominator universes.
+4. Verify the expected 18 × 10 panel, the original transition ledger, and field and science totals. Summarize coverage and stop for review. [Phase 7 handoff](phase7_collection.md#phase-8-handoff)

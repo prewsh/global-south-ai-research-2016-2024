@@ -38,10 +38,10 @@ def read_csv(path):
         return list(csv.DictReader(stream))
 
 
-def write_csv(path, rows):
+def write_csv(path, rows, fieldnames=None):
     temporary = path.with_suffix(".tmp")
     with temporary.open("w", newline="", encoding="utf-8") as stream:
-        writer = csv.DictWriter(stream, fieldnames=list(rows[0]), lineterminator="\n")
+        writer = csv.DictWriter(stream, fieldnames=fieldnames or list(rows[0]), lineterminator="\n")
         writer.writeheader()
         writer.writerows(rows)
     temporary.replace(path)

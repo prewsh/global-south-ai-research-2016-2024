@@ -14,3 +14,15 @@ phase6:
 
 phase6-collect-baseline:
 	$(PYTHON) src/build_phase6_baseline.py --collect
+
+.PHONY: phase7 phase7-collect
+
+phase7:
+	$(PYTHON) src/collect_phase7_fields.py
+	$(PYTHON) src/build_phase7_bibliometrics.py
+	$(PYTHON) src/collect_phase7_sources.py
+
+phase7-collect:
+	$(PYTHON) src/collect_phase7_fields.py --collect
+	$(PYTHON) src/build_phase7_bibliometrics.py --collect
+	$(PYTHON) src/collect_phase7_sources.py --collect

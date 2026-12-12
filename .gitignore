@@ -11,6 +11,7 @@ data/raw/openalex/*
 !data/raw/openalex/.gitkeep
 data/raw/worldbank/*
 !data/raw/worldbank/.gitkeep
+data/raw/phase7/
 data/processed/*
 !data/processed/.gitkeep
 !data/processed/archived_fractional_country_year_2016_2024.csv
