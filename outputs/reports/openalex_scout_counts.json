@@ -1,0 +1,347 @@
+{
+  "mode": "anonymous_scoping_only",
+  "queries": [
+    {
+      "retrieved_at_utc": "2026-12-12T09:59:27.930799+00:00",
+      "parameters": {
+        "filter": "publication_year:2016-2024,type:article|conference-paper,is_retracted:false,authorships.countries:NG",
+        "group_by": "publication_year",
+        "per_page": 100
+      },
+      "total_records": 308510
+    },
+    {
+      "retrieved_at_utc": "2026-12-12T09:59:28.988507+00:00",
+      "parameters": {
+        "filter": "publication_year:2016-2024,type:article|conference-paper,is_retracted:false,authorships.countries:NG,topics.subfield.id:1702",
+        "group_by": "publication_year",
+        "per_page": 100
+      },
+      "total_records": 5346
+    },
+    {
+      "retrieved_at_utc": "2026-12-12T09:59:29.769845+00:00",
+      "parameters": {
+        "filter": "publication_year:2013-2015,type:article|conference-paper,is_retracted:false,authorships.countries:NG",
+        "group_by": "publication_year",
+        "per_page": 100
+      },
+      "total_records": 43651
+    },
+    {
+      "retrieved_at_utc": "2026-12-12T09:59:30.633330+00:00",
+      "parameters": {
+        "filter": "publication_year:2016-2024,type:article|conference-paper,is_retracted:false,authorships.countries:EG",
+        "group_by": "publication_year",
+        "per_page": 100
+      },
+      "total_records": 476065
+    },
+    {
+      "retrieved_at_utc": "2026-12-12T09:59:32.294535+00:00",
+      "parameters": {
+        "filter": "publication_year:2016-2024,type:article|conference-paper,is_retracted:false,authorships.countries:EG,topics.subfield.id:1702",
+        "group_by": "publication_year",
+        "per_page": 100
+      },
+      "total_records": 12311
+    },
+    {
+      "retrieved_at_utc": "2026-12-12T09:59:33.260707+00:00",
+      "parameters": {
+        "filter": "publication_year:2013-2015,type:article|conference-paper,is_retracted:false,authorships.countries:EG",
+        "group_by": "publication_year",
+        "per_page": 100
+      },
+      "total_records": 65053
+    },
+    {
+      "retrieved_at_utc": "2026-12-12T09:59:34.119848+00:00",
+      "parameters": {
+        "filter": "publication_year:2016-2024,type:article|conference-paper,is_retracted:false,authorships.countries:KE",
+        "group_by": "publication_year",
+        "per_page": 100
+      },
+      "total_records": 77343
+    },
+    {
+      "retrieved_at_utc": "2026-12-12T09:59:34.914183+00:00",
+      "parameters": {
+        "filter": "publication_year:2016-2024,type:article|conference-paper,is_retracted:false,authorships.countries:KE,topics.subfield.id:1702",
+        "group_by": "publication_year",
+        "per_page": 100
+      },
+      "total_records": 842
+    },
+    {
+      "retrieved_at_utc": "2026-12-12T09:59:35.872962+00:00",
+      "parameters": {
+        "filter": "publication_year:2013-2015,type:article|conference-paper,is_retracted:false,authorships.countries:KE",
+        "group_by": "publication_year",
+        "per_page": 100
+      },
+      "total_records": 11813
+    },
+    {
+      "retrieved_at_utc": "2026-12-12T09:59:36.764455+00:00",
+      "parameters": {
+        "filter": "publication_year:2016-2024,type:article|conference-paper,is_retracted:false,authorships.countries:ZA",
+        "group_by": "publication_year",
+        "per_page": 100
+      },
+      "total_records": 270961
+    },
+    {
+      "retrieved_at_utc": "2026-12-12T09:59:37.729050+00:00",
+      "parameters": {
+        "filter": "publication_year:2016-2024,type:article|conference-paper,is_retracted:false,authorships.countries:ZA,topics.subfield.id:1702",
+        "group_by": "publication_year",
+        "per_page": 100
+      },
+      "total_records": 4925
+    },
+    {
+      "retrieved_at_utc": "2026-12-12T09:59:39.196728+00:00",
+      "parameters": {
+        "filter": "publication_year:2013-2015,type:article|conference-paper,is_retracted:false,authorships.countries:ZA",
+        "group_by": "publication_year",
+        "per_page": 100
+      },
+      "total_records": 67285
+    },
+    {
+      "retrieved_at_utc": "2026-12-12T09:59:40.033524+00:00",
+      "parameters": {
+        "filter": "publication_year:2016-2024,type:article|conference-paper,is_retracted:false,authorships.countries:PK",
+        "group_by": "publication_year",
+        "per_page": 100
+      },
+      "total_records": 363818
+    },
+    {
+      "retrieved_at_utc": "2026-12-12T09:59:41.388860+00:00",
+      "parameters": {
+        "filter": "publication_year:2016-2024,type:article|conference-paper,is_retracted:false,authorships.countries:PK,topics.subfield.id:1702",
+        "group_by": "publication_year",
+        "per_page": 100
+      },
+      "total_records": 12436
+    },
+    {
+      "retrieved_at_utc": "2026-12-12T09:59:42.472333+00:00",
+      "parameters": {
+        "filter": "publication_year:2013-2015,type:article|conference-paper,is_retracted:false,authorships.countries:PK",
+        "group_by": "publication_year",
+        "per_page": 100
+      },
+      "total_records": 38398
+    },
+    {
+      "retrieved_at_utc": "2026-12-12T09:59:43.376168+00:00",
+      "parameters": {
+        "filter": "publication_year:2016-2024,type:article|conference-paper,is_retracted:false,authorships.countries:ID",
+        "group_by": "publication_year",
+        "per_page": 100
+      },
+      "total_records": 2922889
+    },
+    {
+      "retrieved_at_utc": "2026-12-12T09:59:44.344975+00:00",
+      "parameters": {
+        "filter": "publication_year:2016-2024,type:article|conference-paper,is_retracted:false,authorships.countries:ID,topics.subfield.id:1702",
+        "group_by": "publication_year",
+        "per_page": 100
+      },
+      "total_records": 70458
+    },
+    {
+      "retrieved_at_utc": "2026-12-12T09:59:45.350722+00:00",
+      "parameters": {
+        "filter": "publication_year:2013-2015,type:article|conference-paper,is_retracted:false,authorships.countries:ID",
+        "group_by": "publication_year",
+        "per_page": 100
+      },
+      "total_records": 132878
+    },
+    {
+      "retrieved_at_utc": "2026-12-12T09:59:46.349040+00:00",
+      "parameters": {
+        "filter": "publication_year:2016-2024,type:article|conference-paper,is_retracted:false,authorships.countries:VN",
+        "group_by": "publication_year",
+        "per_page": 100
+      },
+      "total_records": 184607
+    },
+    {
+      "retrieved_at_utc": "2026-12-12T09:59:47.197660+00:00",
+      "parameters": {
+        "filter": "publication_year:2016-2024,type:article|conference-paper,is_retracted:false,authorships.countries:VN,topics.subfield.id:1702",
+        "group_by": "publication_year",
+        "per_page": 100
+      },
+      "total_records": 8703
+    },
+    {
+      "retrieved_at_utc": "2026-12-12T09:59:48.090114+00:00",
+      "parameters": {
+        "filter": "publication_year:2013-2015,type:article|conference-paper,is_retracted:false,authorships.countries:VN",
+        "group_by": "publication_year",
+        "per_page": 100
+      },
+      "total_records": 16071
+    },
+    {
+      "retrieved_at_utc": "2026-12-12T09:59:49.374643+00:00",
+      "parameters": {
+        "filter": "publication_year:2016-2024,type:article|conference-paper,is_retracted:false,authorships.countries:BD",
+        "group_by": "publication_year",
+        "per_page": 100
+      },
+      "total_records": 147519
+    },
+    {
+      "retrieved_at_utc": "2026-12-12T09:59:50.498998+00:00",
+      "parameters": {
+        "filter": "publication_year:2016-2024,type:article|conference-paper,is_retracted:false,authorships.countries:BD,topics.subfield.id:1702",
+        "group_by": "publication_year",
+        "per_page": 100
+      },
+      "total_records": 7930
+    },
+    {
+      "retrieved_at_utc": "2026-12-12T09:59:51.477290+00:00",
+      "parameters": {
+        "filter": "publication_year:2013-2015,type:article|conference-paper,is_retracted:false,authorships.countries:BD",
+        "group_by": "publication_year",
+        "per_page": 100
+      },
+      "total_records": 22954
+    },
+    {
+      "retrieved_at_utc": "2026-12-12T09:59:52.450576+00:00",
+      "parameters": {
+        "filter": "publication_year:2016-2024,type:article|conference-paper,is_retracted:false,authorships.countries:MY",
+        "group_by": "publication_year",
+        "per_page": 100
+      },
+      "total_records": 424841
+    },
+    {
+      "retrieved_at_utc": "2026-12-12T09:59:53.239174+00:00",
+      "parameters": {
+        "filter": "publication_year:2016-2024,type:article|conference-paper,is_retracted:false,authorships.countries:MY,topics.subfield.id:1702",
+        "group_by": "publication_year",
+        "per_page": 100
+      },
+      "total_records": 17147
+    },
+    {
+      "retrieved_at_utc": "2026-12-12T09:59:54.101154+00:00",
+      "parameters": {
+        "filter": "publication_year:2013-2015,type:article|conference-paper,is_retracted:false,authorships.countries:MY",
+        "group_by": "publication_year",
+        "per_page": 100
+      },
+      "total_records": 87251
+    },
+    {
+      "retrieved_at_utc": "2026-12-12T09:59:55.077483+00:00",
+      "parameters": {
+        "filter": "publication_year:2016-2024,type:article|conference-paper,is_retracted:false,authorships.countries:BR",
+        "group_by": "publication_year",
+        "per_page": 100
+      },
+      "total_records": 1822430
+    },
+    {
+      "retrieved_at_utc": "2026-12-12T09:59:56.307306+00:00",
+      "parameters": {
+        "filter": "publication_year:2016-2024,type:article|conference-paper,is_retracted:false,authorships.countries:BR,topics.subfield.id:1702",
+        "group_by": "publication_year",
+        "per_page": 100
+      },
+      "total_records": 30296
+    },
+    {
+      "retrieved_at_utc": "2026-12-12T09:59:57.336673+00:00",
+      "parameters": {
+        "filter": "publication_year:2013-2015,type:article|conference-paper,is_retracted:false,authorships.countries:BR",
+        "group_by": "publication_year",
+        "per_page": 100
+      },
+      "total_records": 395924
+    },
+    {
+      "retrieved_at_utc": "2026-12-12T09:59:58.386258+00:00",
+      "parameters": {
+        "filter": "publication_year:2016-2024,type:article|conference-paper,is_retracted:false,authorships.countries:CO",
+        "group_by": "publication_year",
+        "per_page": 100
+      },
+      "total_records": 239835
+    },
+    {
+      "retrieved_at_utc": "2026-12-12T09:59:59.462720+00:00",
+      "parameters": {
+        "filter": "publication_year:2016-2024,type:article|conference-paper,is_retracted:false,authorships.countries:CO,topics.subfield.id:1702",
+        "group_by": "publication_year",
+        "per_page": 100
+      },
+      "total_records": 4593
+    },
+    {
+      "retrieved_at_utc": "2026-12-12T10:00:01.006586+00:00",
+      "parameters": {
+        "filter": "publication_year:2013-2015,type:article|conference-paper,is_retracted:false,authorships.countries:CO",
+        "group_by": "publication_year",
+        "per_page": 100
+      },
+      "total_records": 56144
+    },
+    {
+      "retrieved_at_utc": "2026-12-12T10:00:02.605767+00:00",
+      "parameters": {
+        "filter": "publication_year:2016-2024,type:article|conference-paper,is_retracted:false,authorships.countries:MX",
+        "group_by": "publication_year",
+        "per_page": 100
+      },
+      "total_records": 398374
+    },
+    {
+      "retrieved_at_utc": "2026-12-12T10:00:03.732775+00:00",
+      "parameters": {
+        "filter": "publication_year:2016-2024,type:article|conference-paper,is_retracted:false,authorships.countries:MX,topics.subfield.id:1702",
+        "group_by": "publication_year",
+        "per_page": 100
+      },
+      "total_records": 9747
+    },
+    {
+      "retrieved_at_utc": "2026-12-12T10:00:04.751329+00:00",
+      "parameters": {
+        "filter": "publication_year:2013-2015,type:article|conference-paper,is_retracted:false,authorships.countries:MX",
+        "group_by": "publication_year",
+        "per_page": 100
+      },
+      "total_records": 89198
+    },
+    {
+      "retrieved_at_utc": "2026-12-12T10:00:05.947289+00:00",
+      "parameters": {
+        "filter": "publication_year:2016-2024,type:article|conference-paper,is_retracted:false",
+        "group_by": "publication_year",
+        "per_page": 100
+      },
+      "total_records": 56803700
+    },
+    {
+      "retrieved_at_utc": "2026-12-12T10:00:07.071355+00:00",
+      "parameters": {
+        "filter": "publication_year:2016-2024,type:article|conference-paper,is_retracted:false,topics.subfield.id:1702",
+        "group_by": "publication_year",
+        "per_page": 100
+      },
+      "total_records": 1721210
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+# Research note
+
+This is the single dated record of research activity, decisions and evidence for the team writing the paper. Use the [protocol](research_protocol.md) for the study design and this note for what was actually done.
+
+## 12 December 2026
+
+### Scope and project setup
+
+- Set up a private GitHub repository and an independent local checkout. The repository contains a Python environment setup, source scripts, tests and a standard place for data and results.
+- Fixed the 12-country sample and the 2016–2024 study window. Recorded the four research questions and the planned analysis and validation rules in the protocol.
+- Cash spending to date is **$0**. The local `.env` file is ignored by Git. OpenAlex requests that depend on a key stop before the daily free allowance is exhausted. The planned reserve is $0.01 of usage.
+
+### OpenAlex scoping and preliminary counts
+
+- Confirmed that the live API recognizes Artificial Intelligence (1702) and Computer Vision and Pattern Recognition (1707). The live filter accepts `article` and `conference-paper`. The 100-record anonymous pilot used the 2024 partition and returned the requested work fields and a continuation cursor. The API rejected `authors_count` in the initial compatibility check, so the validated field set omits it. [OpenAlex work types](https://help.openalex.org/data/work-types/) · [Cursor paging](https://help.openalex.org/api/paging/)
+- The expanded 12-country union contained **264,298 unique eligible works** at the time of the grouped query. This is a query count. The page estimate is 2,647 list pages plus up to nine terminal requests, with about $0.2656 of nominal OpenAlex usage before retries. At the pilot speed and planned pacing, collection would take roughly 2½ hours of active time and about 222 MB for the compressed response cache. The account allowance and authenticated network speed still need verification. [Scoping report](../outputs/reports/openalex_scout.json) · [OpenAlex usage prices](https://help.openalex.org/access/example-costs/)
+- Saved provisional annual total-science and primary-AI publication counts for all **108 country-years**, nine worldwide benchmark years and 12 baseline research-output averages for 2013–2015. The query manifest records exact filters, counts and retrieval times. These are aggregate inputs for growth and specialization. Use the authenticated run and reconciliation before drawing conclusions. [Country-year counts](../data/processed/scout_publication_counts.csv) · [Worldwide counts](../data/processed/scout_publication_counts_world.csv) · [Baseline averages](../data/processed/scout_baseline_research_output.csv) · [Query manifest](../outputs/reports/openalex_scout_counts.json)
+- A keyless call to the live `/rate-limit` endpoint returned HTTP 401. The authenticated allowance check, second-page continuation and full work-level download remain pending. The collector has local tests for refusing prepaid accounts, preserving the allowance reserve, checking grouped totals and resuming from a saved cursor. [OpenAlex authentication and limits](https://help.openalex.org/api/authentication/)
+
+### World Bank and validation sources
+
+- Extracted all 12 FY2016 income groups from the World Bank's historical workbook. Seven were lower-middle-income and five were upper-middle-income. Added 2013–2015 mean population and constant PPP GDP per capita to the country configuration. Peer assignments remain open until the baseline publication counts are confirmed and comparability distances are calculated. [Country configuration](../config/countries.csv) · [World Bank historical classification](https://datahelpdesk.worldbank.org/knowledgebase/articles/906519-world-bank-country-and-lending-groups)
+- Saved 144 World Bank country-year rows (12 countries over 2013–2024). All rows have population, PPP GDP and PPP GDP per capita. R&D expenditure is available in 81 rows, researcher density in 68, and internet use in 141. Source gaps are blank. The JSON endpoint returned HTTP 502 from this workspace, so collection used the World Bank's official per-indicator ZIP downloads. The six ZIPs identify their update as 11 November 2026. [Indicator panel](../data/processed/worldbank_indicators.csv) · [World Development Indicators](https://datatopics.worldbank.org/world-development-indicators/)
+- Saved the UNCTAD group export and prepared a fixed development-status crosswalk. The source was retrieved on 12 December 2026. All 12 study countries map to developing economies. Sixteen of the 264 source entries in these two UNCTAD groups could not be joined automatically to an ISO2 code, so the crosswalk retains their original codes and names for review. [Crosswalk](../data/validation/unctad_development_status.csv) · [UNCTAD classifications](https://unctadstat.unctad.org/EN/Classifications.html)
+- Downloaded and verified CSET/ETO Country AI Activity Metrics 1.12.0 and Cross-Border Tech Research Metrics 1.15.0. Use them to compare national AI publication trends and reported country pairs after confirming comparable coverage and definitions. The local archive checksums and exact versions are recorded. [Source manifest](../data/validation/source_manifest.json) · [Country AI Activity Metrics release](https://zenodo.org/records/22772306) · [Cross-Border Tech Research Metrics release](https://zenodo.org/records/24762756)
+- Checked the free quarterly OpenAlex snapshot as a fallback. The local disk had roughly 25 GB free, while OpenAlex describes the compressed works JSON Lines snapshot as roughly 615 GB. A full local mirror is infeasible on this machine with the measured free space. Consider streaming or partitioning if the API allowance becomes a real blocker. [OpenAlex snapshot and sizes](https://help.openalex.org/access/snapshot/)
+
+### Work that follows the free key setup
+
+1. Run the authenticated `make preflight`, confirm the free allowance and estimate, and save the report.
+2. Run `make counts` to confirm the aggregate inputs and `make publications` to start the resumable corpus download. Reconcile each year with the expected count before treating the corpus as complete.
+3. Finish baseline peer comparisons, validate affiliations and publication eligibility, build the analytical datasets, run all four analyses and robustness checks, then generate tables, figures and a findings report that cites the outputs.

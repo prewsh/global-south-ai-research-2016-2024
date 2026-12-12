@@ -1,0 +1,212 @@
+"""Local OpenAlex caching and an authenticated free-budget guard."""
+
+import fcntl
+import gzip
+import hashlib
+import json
+import os
+import time
+from contextlib import contextmanager
+from datetime import datetime, timezone
+from decimal import Decimal
+from pathlib import Path
+from urllib.error import HTTPError, URLError
+from urllib.parse import urlencode
+from urllib.request import Request, urlopen
+
+import yaml
+from dotenv import load_dotenv
+
+ROOT = Path(__file__).resolve().parents[1]
+BASE_URL = "https://api.openalex.org"
+CACHE = ROOT / "data/raw/openalex"
+REPORTS = ROOT / "outputs/reports"
+CONFIG = yaml.safe_load((ROOT / "config/research_config.yaml").read_text())
+RESERVE = Decimal(CONFIG["openalex"]["daily_reserve_usd"])
+PAGE_SIZE = CONFIG["openalex"]["page_size"]
+WORK_FIELDS = (
+    "id", "doi", "display_name", "publication_year", "publication_date", "type",
+    "authorships", "topics", "primary_topic", "is_authors_truncated",
+    "countries_distinct_count",
+)
+
+
+class OpenAlexError(RuntimeError):
+    """An error message safe to display without exposing credentials."""
+
+
+@contextmanager
+def exclusive_run():
+    CACHE.mkdir(parents=True, exist_ok=True)
+    with (CACHE / "collector.lock").open("w") as lock:
+        try:
+            fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
+        except BlockingIOError as error:
+            raise OpenAlexError("Another local OpenAlex run is already active.") from error
+        yield
+
+
+def utc_now():
+    return datetime.now(timezone.utc).isoformat()
+
+
+def write_json(path, value):
+    path.parent.mkdir(parents=True, exist_ok=True)
+    temporary = path.with_suffix(".tmp")
+    temporary.write_text(json.dumps(value, indent=2) + "\n")
+    temporary.replace(path)
+
+
+class OpenAlex:
+    def __init__(self, anonymous=False):
+        load_dotenv(ROOT / ".env")
+        self.key = "" if anonymous else os.getenv("OPENALEX_API_KEY", "").strip()
+        if not (anonymous or self.key):
+            raise OpenAlexError("Add OPENALEX_API_KEY to the local .env file.")
+        self.minimum_interval = 1 / CONFIG["openalex"]["requests_per_second"]
+        self.last_request = 0.0
+
+    def request(self, path, params=None, *, before_attempt=None):
+        query = f"?{urlencode(params)}" if params else ""
+        headers = {"Accept": "application/json", "User-Agent": "global-south-ai-research/0.1"}
+        if self.key:
+            headers["Authorization"] = f"Bearer {self.key}"
+        request = Request(f"{BASE_URL}{path}{query}", headers=headers)
+        for attempt in range(4):
+            if before_attempt:
+                before_attempt()
+            time.sleep(max(0, self.minimum_interval - (time.monotonic() - self.last_request)))
+            self.last_request = time.monotonic()
+            try:
+                with urlopen(request, timeout=35) as response:
+                    return json.load(response)
+            except HTTPError as error:
+                if error.code == 429:
+                    try:
+                        reason = json.load(error).get("reason")
+                    except (ValueError, AttributeError):
+                        reason = None
+                    if reason == "daily_budget":
+                        raise OpenAlexError("OpenAlex daily allowance reached. Retry after the reset.") from None
+                if error.code not in {429, 500, 502, 503, 504}:
+                    raise OpenAlexError(f"OpenAlex returned HTTP {error.code} on {path}.") from None
+                retry_after = error.headers.get("Retry-After", "")
+                delay = max(2 ** attempt, int(retry_after) if retry_after.isdigit() else 0)
+                if delay > 60:
+                    raise OpenAlexError(f"OpenAlex asked for a {delay}s pause. Rerun after that pause.") from None
+            except (URLError, TimeoutError, ValueError):
+                delay = 2 ** attempt
+            if attempt < 3:
+                time.sleep(delay)
+        raise OpenAlexError(f"OpenAlex did not return a usable response on {path}.")
+
+    def allowance(self):
+        if not self.key:
+            raise OpenAlexError("OpenAlex requires a key to check the account allowance.")
+        # The response can echo the API key. Only these documented fields leave this method.
+        try:
+            rate = self.request("/rate-limit")["rate_limit"]
+            allowance = {
+                name: rate[name] for name in (
+                    "daily_budget_usd", "daily_used_usd", "daily_remaining_usd",
+                    "prepaid_balance_usd", "resets_at", "per_second_limits", "endpoint_costs_usd",
+                )
+            }
+            budget = Decimal(str(allowance["daily_budget_usd"]))
+            prepaid = Decimal(str(allowance["prepaid_balance_usd"]))
+            rates = allowance["endpoint_costs_usd"]
+            list_cost = Decimal(str(rates["list"]))
+            singleton_cost = Decimal(str(rates["singleton"]))
+            remaining = Decimal(str(allowance["daily_remaining_usd"]))
+            valid = (
+                Decimal("0") < budget <= Decimal("1")
+                and prepaid == 0
+                and Decimal("0") < list_cost <= budget
+                and Decimal("0") <= singleton_cost <= budget
+                and Decimal("0") <= remaining <= budget
+            )
+        except (KeyError, TypeError, ArithmeticError):
+            valid = False
+        if not valid:
+            raise OpenAlexError("The API did not confirm a free allowance with zero prepaid balance.")
+        return allowance, list_cost
+
+    def require_free_capacity(self, singleton):
+        allowance, list_cost = self.allowance()
+        expected_cost = (
+            Decimal(str(allowance["endpoint_costs_usd"]["singleton"])) if singleton else list_cost
+        )
+        if not expected_cost.is_finite() or expected_cost < 0:
+            raise OpenAlexError("OpenAlex returned an invalid cost estimate.")
+        if Decimal(str(allowance["daily_remaining_usd"])) - expected_cost < RESERVE:
+            raise OpenAlexError(
+                f"Stopping at the free allowance reserve. Reset: {allowance['resets_at']}."
+            )
+
+    def works(self, params, *, work_id=None):
+        path = f"/works/{work_id}" if work_id else "/works"
+        # Keep anonymous scouting separate from the authenticated study run.
+        scope = "authenticated" if self.key else "anonymous-scout"
+        identity = json.dumps([scope, path, params], sort_keys=True)
+        filename = hashlib.sha256(identity.encode()).hexdigest()
+        cache_path = CACHE / scope / f"{filename}.json.gz"
+        if cache_path.exists():
+            with gzip.open(cache_path, "rt", encoding="utf-8") as stream:
+                return json.load(stream)
+        guard = (lambda: self.require_free_capacity(bool(work_id))) if self.key else None
+        started = time.monotonic()
+        response = self.request(path, params, before_attempt=guard)
+        entry = {
+            "request_elapsed_seconds": round(time.monotonic() - started, 3),
+            "retrieved_at_utc": utc_now(),
+            "path": path,
+            "params": params,
+            "authenticated": bool(self.key),
+            "response": response,
+        }
+        cache_path.parent.mkdir(parents=True, exist_ok=True)
+        temporary = cache_path.with_suffix(".tmp")
+        with gzip.open(temporary, "wt", encoding="utf-8") as stream:
+            json.dump(entry, stream, separators=(",", ":"), ensure_ascii=False)
+        temporary.replace(cache_path)
+        return entry
+
+
+def work_filter(year_start, year_end, countries=(), ai=None, types=None):
+    year = str(year_start) if year_start == year_end else f"{year_start}-{year_end}"
+    types = CONFIG["publication_types"] if types is None else types
+    parts = [f"publication_year:{year}", f"type:{'|'.join(types)}", "is_retracted:false"]
+    if countries:
+        parts.append(f"authorships.countries:{'|'.join(countries)}")
+    subfields = CONFIG["ai_subfields"]
+    artificial_intelligence = subfields["artificial_intelligence"]
+    vision = subfields["computer_vision_and_pattern_recognition"]
+    ai_filters = {
+        "primary": f"topics.subfield.id:{artificial_intelligence}",
+        "strict": f"primary_topic.subfield.id:{artificial_intelligence}",
+        "expanded": f"topics.subfield.id:{artificial_intelligence}|{vision}",
+    }
+    if ai:
+        parts.append(ai_filters[ai])
+    return ",".join(parts)
+
+
+def year_counts(client, filter_value, years):
+    entry = client.works({"filter": filter_value, "group_by": "publication_year", "per_page": 100})
+    result = entry["response"]
+    counts = {int(group["key"]): group["count"] for group in result["group_by"]}
+    if counts.keys() - set(years) or sum(counts.values()) != result["meta"]["count"]:
+        raise OpenAlexError("The annual OpenAlex buckets did not match the total result count.")
+    return {year: counts.get(year, 0) for year in years}, entry
+
+
+def work_page_params(year, countries, cursor):
+    params = {
+        "filter": work_filter(year, year, countries, "expanded"),
+        "per_page": PAGE_SIZE,
+        "select": ",".join(WORK_FIELDS),
+        "sort": "publication_date:asc",
+    }
+    if cursor is not None:
+        params["cursor"] = cursor
+    return params
