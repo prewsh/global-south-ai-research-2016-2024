@@ -1,0 +1,119 @@
+{
+  "generated_at_utc": "2026-12-12T10:21:55.741837+00:00",
+  "mode": "authenticated",
+  "allowance_before_queries": {
+    "daily_budget_usd": 1,
+    "daily_used_usd": 0,
+    "daily_remaining_usd": 1,
+    "prepaid_balance_usd": 0,
+    "resets_at": "2026-12-13T00:00:00.000Z",
+    "per_second_limits": {
+      "all_requests": 30,
+      "searches_with_more_than_5_boolean_operators": 2,
+      "filters_with_more_than_10_topic_or_concept_ids": 1,
+      "semantic_search": 1,
+      "docs": "https://help.openalex.org/api/authentication/#rate-limits"
+    },
+    "endpoint_costs_usd": {
+      "singleton": 0,
+      "list": 0.0001,
+      "search": 0.001,
+      "search_rerank": 0.002,
+      "rerank_extra": 0.001,
+      "content": 0.01,
+      "semantic": 0.001,
+      "text": 0.01
+    }
+  },
+  "grouped_count_retrieved_at_utc": "2026-12-12T10:21:45.905413+00:00",
+  "scope": {
+    "iso2": [
+      "NG",
+      "EG",
+      "KE",
+      "ZA",
+      "PK",
+      "ID",
+      "VN",
+      "BD",
+      "MY",
+      "BR",
+      "CO",
+      "MX"
+    ],
+    "start": 2016,
+    "end": 2024,
+    "ai": "expanded"
+  },
+  "request_signature": {
+    "filter": "publication_year:2016,type:article|conference-paper,is_retracted:false,authorships.countries:NG|EG|KE|ZA|PK|ID|VN|BD|MY|BR|CO|MX,topics.subfield.id:1702|1707",
+    "per_page": 100,
+    "select": "id,doi,display_name,publication_year,publication_date,type,authorships,topics,primary_topic,is_authors_truncated,countries_distinct_count",
+    "sort": "publication_date:asc",
+    "cursor": "*"
+  },
+  "eligible_unique_works": 264298,
+  "eligible_works_by_year": {
+    "2016": 14872,
+    "2017": 17696,
+    "2018": 21979,
+    "2019": 25514,
+    "2020": 27877,
+    "2021": 31632,
+    "2022": 33303,
+    "2023": 40842,
+    "2024": 50583
+  },
+  "pilots": [
+    {
+      "year": 2016,
+      "retrieved_at_utc": "2026-12-12T10:21:51.505731+00:00",
+      "records": 100,
+      "compressed_entry_bytes": 60364,
+      "runtime_seconds": 5.598,
+      "reported_database_ms": 108
+    },
+    {
+      "year": 2024,
+      "retrieved_at_utc": "2026-12-12T10:21:55.678718+00:00",
+      "records": 100,
+      "compressed_entry_bytes": 83646,
+      "runtime_seconds": 4.126,
+      "reported_database_ms": 124
+    }
+  ],
+  "planned_list_pages": 2647,
+  "conservative_list_page_estimate": 2656,
+  "planned_authentication_checks_up_to": 2656,
+  "estimated_list_usage_usd": "0.2656",
+  "estimated_cash_spend_usd": "0.00",
+  "estimated_active_collection_minutes": 215.2,
+  "new_account_pacing": "First $1 is capped at $0.10 per five minutes by OpenAlex.",
+  "estimated_compressed_cache_bytes": 190597235,
+  "available_local_disk_bytes": 25099255808,
+  "estimate_excludes": "Reset waits, retries, singleton requests, and derived datasets.",
+  "allowance_after_queries": {
+    "daily_budget_usd": 1,
+    "daily_used_usd": 0.0003,
+    "daily_remaining_usd": 0.9997,
+    "prepaid_balance_usd": 0,
+    "resets_at": "2026-12-13T00:00:00.000Z",
+    "per_second_limits": {
+      "all_requests": 30,
+      "searches_with_more_than_5_boolean_operators": 2,
+      "filters_with_more_than_10_topic_or_concept_ids": 1,
+      "semantic_search": 1,
+      "docs": "https://help.openalex.org/api/authentication/#rate-limits"
+    },
+    "endpoint_costs_usd": {
+      "singleton": 0,
+      "list": 0.0001,
+      "search": 0.001,
+      "search_rerank": 0.002,
+      "rerank_extra": 0.001,
+      "content": 0.01,
+      "semantic": 0.001,
+      "text": 0.01
+    }
+  }
+}

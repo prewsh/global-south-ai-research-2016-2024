@@ -26,3 +26,5 @@ outputs/reports/*
 !outputs/reports/.gitkeep
 !outputs/reports/openalex_scout.json
 !outputs/reports/openalex_scout_counts.json
+!outputs/reports/openalex_preflight.json
+!outputs/reports/extraction_manifest.json

@@ -25,8 +25,13 @@ This is the single dated record of research activity, decisions and evidence for
 - Downloaded and verified CSET/ETO Country AI Activity Metrics 1.12.0 and Cross-Border Tech Research Metrics 1.15.0. Use them to compare national AI publication trends and reported country pairs after confirming comparable coverage and definitions. The local archive checksums and exact versions are recorded. [Source manifest](../data/validation/source_manifest.json) · [Country AI Activity Metrics release](https://zenodo.org/records/22772306) · [Cross-Border Tech Research Metrics release](https://zenodo.org/records/24762756)
 - Checked the free quarterly OpenAlex snapshot as a fallback. The local disk had roughly 25 GB free, while OpenAlex describes the compressed works JSON Lines snapshot as roughly 615 GB. A full local mirror is infeasible on this machine with the measured free space. Consider streaming or partitioning if the API allowance becomes a real blocker. [OpenAlex snapshot and sizes](https://help.openalex.org/access/snapshot/)
 
-### Work that follows the free key setup
+### Authenticated preflight and collection start
 
-1. Run the authenticated `make preflight`, confirm the free allowance and estimate, and save the report.
-2. Run `make counts` to confirm the aggregate inputs and `make publications` to start the resumable corpus download. Reconcile each year with the expected count before treating the corpus as complete.
-3. Finish baseline peer comparisons, validate affiliations and publication eligibility, build the analytical datasets, run all four analyses and robustness checks, then generate tables, figures and a findings report that cites the outputs.
+- At 11:21 WAT, the supplied local OpenAlex key authenticated successfully. The live account limit was $1.00 per day, with $1.00 available at the start and a $0.00 prepaid balance. The 2016 and 2024 pilots returned 100 works each. The 12-country count remained 264,298 works. The projected 2,656 list requests would use up to $0.2656 of the free allowance, with an estimated 215 minutes of active collection and about 191 MB of compressed response cache. The pilots used $0.0003 of the daily allowance. Cash spent is $0. [Authenticated preflight](../outputs/reports/openalex_preflight.json)
+- Started work-level collection at 11:22 WAT. The collector fetches one year at a time, saves each page and cursor locally, and checks each year's distinct work count against the preflight. The first checkpoint confirmed that the collector could continue past the first page. This section will record verified partitions and any differences found.
+
+### Remaining research work
+
+1. Finish and reconcile all nine years of the OpenAlex download. Run `make counts` to confirm the aggregate inputs.
+2. Finish baseline peer comparisons, validate affiliations and publication eligibility, and build the analytical datasets.
+3. Run all four analyses and robustness checks. Generate tables, figures and a findings report that cites the outputs.
