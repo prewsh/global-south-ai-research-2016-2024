@@ -1,16 +1,20 @@
-# Research phases and review checkpoints
+# Research workflow and handover checkpoints
 
-The expanded study uses a $0 budget. Each phase ends with a report on completed work, evidence, open issues and the plan for the next phase. The next collection or substantive analysis starts at its approved checkpoint.
+The expanded project uses a $0 budget. Workflow numbering starts from conception. The historical execution numbers remain in filenames, manifests, commits and dated notes so the evidence can be traced to the work as it happened. The original AI study has its own Phases 1–5. [Original history](../research_history/README.md)
 
-| Phase | Status | Work and output |
-| --- | --- | --- |
-| 6 · Design | Complete | Revised protocol, targeted literature matrix, verified sample and income history, baseline comparison, repository amendment. |
-| 7 · Collect | Complete | [Reconciled OpenAlex series, nine World Bank indicators, income histories, UNESCO data and external benchmarks](phase7_collection.md). |
-| 8 · Prepare | Complete | [Validated 180-row analytical panel, separate baseline and extension, field shares, income transitions and checks](phase8_preparation.md). |
-| 9 · Analyze | Complete and reviewed | [Five research-question results and numerical verification](phase9_findings.md). |
-| 10 · Validate | Complete, ready for review | [Validated findings](validated_findings.md), [external benchmarks](phase10_external_validation.md), [coverage audit](phase10_publication_coverage.md) and [robustness checks](phase10_robustness.md). |
-| 11 · Package | Awaiting approval | Public datasets, independently reviewed code, manuscript-ready charts and tables, findings and final execution report. |
-| 12 · Write | Pending | Manuscript, abstract with observed results and supplementary materials after findings review. |
+| Workflow phase | Activity | Historical execution phase | Status and record |
+| --- | --- | --- | --- |
+| 1 | Research conception and literature | 6 | Complete. [Research problem and literature](phase1_conception.md) |
+| 2 | Research design and sample | 6 | Complete. [Protocol](research_protocol.md) and [baseline](baseline_report.md) |
+| 3 | Sourcing and collection | 7 | Complete. [Source collection](phase7_collection.md) |
+| 4 | Data preparation and validation | 8 | Complete. [Clean analytical data](phase8_preparation.md) |
+| 5 | Statistical and bibliometric analysis | 9 | Complete. [Five research questions](phase9_findings.md) |
+| 6 | Robustness and external validation | 10 | Complete. [Checks](phase10_robustness.md) and [validated findings](validated_findings.md) |
+| 7 | Final outputs and reproducibility | 11 | Complete. [Research handover](research_handover.md) |
+| 8 | Manuscript writing | 12 | Writing partner. [Manuscript handover](../manuscript/README.md) |
+| 9 | Final review and publication | New checkpoint | Research lead and writing partner, after the draft. [Review and publication](../manuscript/README.md#review-and-publication) |
+
+The steps below retain their historical execution labels.
 
 ## Phase 7 collection plan used
 
@@ -50,6 +54,8 @@ The upper planning scenario for one complete query per grouped scope is **285 gr
 
 
 ## Phase 11 proposed work
+
+These were the approved packaging steps. [Completed deliverables](research_handover.md)
 
 1. Prepare a versioned package of cleaned public data, reproducible scripts, an updated data dictionary and source manifests.
 2. Prepare manuscript-ready figures and tables using the Phase 10 assessments and link each number to its source output.

@@ -39,3 +39,5 @@ outputs/reports/*
 !outputs/reports/openalex_scout_counts.json
 !outputs/reports/openalex_supplementary_counts.json
 !outputs/reports/phase4_fractional_query_manifest.json
+!outputs/figures/phase11/
+!outputs/tables/phase11/

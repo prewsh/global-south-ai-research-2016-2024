@@ -71,3 +71,22 @@ The [findings report](phase9_findings.md) links the table for each research ques
 | [Field shares](../data/phase9/field_pooled_shares.csv), [regional field shares](../data/phase9/field_regional_shares.csv), [field ranks](../data/phase9/field_economic_rank_associations.csv), [AI shares](../data/phase9/ai_pooled_shares.csv), [AI ranks](../data/phase9/ai_economic_rank_associations.csv) | Field and AI measures for pooled 2015–2017 and 2022–2024. Field ranks compare GDP growth with the change in pooled field shares. AI ranks compare GDP growth with endpoint changes in national and relative AI shares. |
 
 Model labels ending in `lag0`, `lag1` and `lag2` use contemporaneous GDP, the previous year, and two years earlier, respectively. Level models use natural logs. Change models use adjacent-year differences in natural logs. The retained GNI and GDP comparison models share identical observations within each model form. [Build manifest](../data/phase9/analysis_manifest.json)
+
+## Phase 10 validation data
+
+| File | Key | Interpretation |
+| --- | --- | --- |
+| [Country benchmark](../data/phase10/external_country_validation.csv) | `iso3`, `benchmark` | Matched start and end years, count and percentage gaps, growth-rate agreement, research-intensity CAGRs and database-specific global share changes. `preferred_whole_benchmark` identifies the comparison used in the main external table. |
+| [Annual benchmark](../data/phase10/external_annual_validation.csv) | `iso3`, `benchmark`, `year` | Recorded counts, annual rates, indices relative to each start year, and divergence category based on the same economic series and population. |
+| [Benchmark summary](../data/phase10/external_benchmark_summary.csv) | `benchmark_sample`, `region` | All-country or regional summary of matched endpoint and annual agreement and intensity. |
+| [Divergence checks](../data/phase10/divergence_sensitivity.csv) | `sample`, `publication_outcome`, `economic_indicator`, `threshold_pp` | Available and missing rows, category counts and the primary comparison on matched rows. Rates are percent or percentage points as marked. |
+| [Economic models](../data/phase10/statistical_sensitivity.csv) | `model` | Covariates, fixed effects, sample size and support, regression slopes, CR2 and alternate CR1 intervals. `independent_formula_estimate` applies to six main models. |
+| [Model membership](../data/phase10/statistical_model_membership.csv), [influence](../data/phase10/statistical_influence.csv) | `model`, `iso2`, `year` | Inclusion and missing-data reasons. Influence covers the two contemporaneous full-sample main models. |
+| [Income timing](../data/phase10/income_transition_sensitivity.csv) | `alignment`, `boundary_2015_excluded` | Counts of events, directions, reversal countries and group CAGR medians. The boundary filter is the coded analysis year. |
+| [AI definitions](../data/phase10/ai_definition_sensitivity.csv), [field checks](../data/phase10/field_share_sensitivity.csv) | `iso2`, `definition`; `sample`, `field_id` | Endpoint AI measures by definition and pooled discipline-share sensitivities. |
+| [Country coverage](../data/phase10/country_coverage_validation.csv), [annual audit](../data/phase10/coverage/coverage_annual.csv) | `iso2`; `iso2`, `year` | National changes in works by venue and affiliation coverage. `share_of_live_gain_pct` is the contribution of that category to net change and can be negative. Categories overlap. |
+| [Venue panel](../data/phase10/coverage/venue_country_year.csv), [date sample](../data/phase10/coverage/index_date_sample_summary.csv) | `iso2`, `year`, `source_id`; `iso2`, `publication_year` | Counts for the restricted set of primary sources and date buckets for 100 sampled publications per country-year cohort. Late dates fall after the end of the following year. |
+
+Blank CSV cells indicate missing or inapplicable observations. Valid zero values remain numeric. Percentages and percentage points use the 0–100 scale. Fields ending in `_cagr_pct` report compound annual rates over the endpoint interval. Count and intensity measures always retain the publication definition used at extraction.
+
+The [handover table set](../outputs/tables/phase11/paper_tables.md) gives manuscript-ready views of these and earlier results. Each Markdown table names the source table, and its companion CSV retains full source precision.

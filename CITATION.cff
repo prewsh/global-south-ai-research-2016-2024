@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "Cite this research code and data package using the information below. See the source register for dataset attribution."
+title: "A Comparative Longitudinal Analysis of Economic Development, Income Transitions and Scientific Research Output Across Middle-Income Countries in Africa, Asia and Latin America (2015–2024)"
+type: software
+authors:
+  - given-names: Precious
+    family-names: Ngwube
+    website: "https://github.com/prewsh"
+version: "1.0.0"
+date-released: "2026-12-13"
+repository-code: "https://github.com/prewsh/global-south-scientific-research-2015-2024"
+url: "https://github.com/prewsh/global-south-scientific-research-2015-2024/releases/tag/v1.0.0"
+license: MIT
+keywords:
+  - bibliometrics
+  - scientific research output
+  - economic development
+  - income transitions
+  - middle-income countries
+  - Global South

@@ -1,0 +1,19 @@
+study_years: [2016, 2024]
+sensitivity_year: 2025
+baseline_years: [2013, 2015]
+income_classification: FY16
+publication_types: [article, conference-paper]
+ai_subfields:
+  artificial_intelligence: 1702
+  computer_vision_and_pattern_recognition: 1707
+openalex:
+  page_size: 100
+  daily_reserve_usd: "0.01"
+  requests_per_second: 3
+world_bank_indicators:
+  population: SP.POP.TOTL
+  gdp_per_capita_ppp: NY.GDP.PCAP.PP.KD
+  gdp_ppp: NY.GDP.MKTP.PP.KD
+  rd_expenditure_pct_gdp: GB.XPD.RSDV.GD.ZS
+  researchers_per_million: SP.POP.SCIE.RD.P6
+  internet_use_pct: IT.NET.USER.ZS

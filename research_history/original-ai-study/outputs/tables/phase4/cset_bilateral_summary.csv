@@ -1,0 +1,13 @@
+country,common_reported_pair_years,openalex_zero_on_reported_cset_pairs,pair_year_rank_correlation,recent_partners_on_common_support,recent_top_partner_openalex,recent_top_partner_cset,recent_top_partner_agrees
+BD,59,1,0.9309417338385985,17,US,US,True
+BR,141,0,0.9050528028032145,23,US,US,True
+CO,40,0,0.7692417349146328,7,ES,ES,True
+EG,115,0,0.8020243854478676,25,SA,SA,True
+ID,59,0,0.9088661672565927,13,MY,MY,True
+KE,2,0,,1,US,US,True
+MX,66,0,0.8799148905043627,14,ES,US,False
+MY,180,0,0.9096813074612758,35,CN,CN,True
+NG,35,0,0.8299214888086012,10,US,US,True
+PK,155,0,0.9091117186730278,39,SA,SA,True
+VN,98,0,0.8945249832242641,14,US,US,True
+ZA,48,0,0.8948870616070522,13,US,US,True

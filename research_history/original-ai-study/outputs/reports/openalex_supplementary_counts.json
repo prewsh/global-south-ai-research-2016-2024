@@ -1,0 +1,1493 @@
+{
+  "primary_period": [
+    2016,
+    2024
+  ],
+  "sensitivity_year": 2025,
+  "primary_totals_and_primary_ai": "Verified cached OpenAlex responses; see openalex_scout_counts.json.",
+  "baseline_2013_2015": "Verified and unpacked from the cached OpenAlex responses.",
+  "additional_grouped_queries": [
+    {
+      "parameters": {
+        "filter": "publication_year:2025,type:article|conference-paper,is_retracted:false,authorships.countries:NG",
+        "group_by": "publication_year",
+        "per_page": 100
+      },
+      "retrieved_at_utc": "2026-12-12T12:42:57.206297+00:00",
+      "authenticated": true,
+      "total_records": 69986,
+      "count_by_year": {
+        "2025": 69986
+      }
+    },
+    {
+      "parameters": {
+        "filter": "publication_year:2025,type:article|conference-paper,is_retracted:false,authorships.countries:NG,topics.subfield.id:1702",
+        "group_by": "publication_year",
+        "per_page": 100
+      },
+      "retrieved_at_utc": "2026-12-12T12:42:58.022790+00:00",
+      "authenticated": true,
+      "total_records": 2217,
+      "count_by_year": {
+        "2025": 2217
+      }
+    },
+    {
+      "parameters": {
+        "filter": "publication_year:2016-2025,type:article|conference-paper,is_retracted:false,authorships.countries:NG,primary_topic.subfield.id:1702",
+        "group_by": "publication_year",
+        "per_page": 100
+      },
+      "retrieved_at_utc": "2026-12-12T12:42:58.945116+00:00",
+      "authenticated": true,
+      "total_records": 2631,
+      "count_by_year": {
+        "2016": 78,
+        "2017": 87,
+        "2018": 87,
+        "2019": 149,
+        "2020": 185,
+        "2021": 222,
+        "2022": 252,
+        "2023": 306,
+        "2024": 537,
+        "2025": 728
+      }
+    },
+    {
+      "parameters": {
+        "filter": "publication_year:2016-2025,type:article|conference-paper,is_retracted:false,authorships.countries:NG,topics.subfield.id:1702|1707",
+        "group_by": "publication_year",
+        "per_page": 100
+      },
+      "retrieved_at_utc": "2026-12-12T12:42:59.785063+00:00",
+      "authenticated": true,
+      "total_records": 9997,
+      "count_by_year": {
+        "2016": 295,
+        "2017": 343,
+        "2018": 382,
+        "2019": 592,
+        "2020": 688,
+        "2021": 881,
+        "2022": 982,
+        "2023": 1136,
+        "2024": 1923,
+        "2025": 2775
+      }
+    },
+    {
+      "parameters": {
+        "filter": "publication_year:2016-2025,type:article,is_retracted:false,authorships.countries:NG",
+        "group_by": "publication_year",
+        "per_page": 100
+      },
+      "retrieved_at_utc": "2026-12-12T12:43:01.007963+00:00",
+      "authenticated": true,
+      "total_records": 365557,
+      "count_by_year": {
+        "2016": 16748,
+        "2017": 19475,
+        "2018": 23055,
+        "2019": 27460,
+        "2020": 36049,
+        "2021": 38011,
+        "2022": 38460,
+        "2023": 43090,
+        "2024": 54767,
+        "2025": 68442
+      }
+    },
+    {
+      "parameters": {
+        "filter": "publication_year:2016-2025,type:article,is_retracted:false,authorships.countries:NG,topics.subfield.id:1702",
+        "group_by": "publication_year",
+        "per_page": 100
+      },
+      "retrieved_at_utc": "2026-12-12T12:43:02.122252+00:00",
+      "authenticated": true,
+      "total_records": 6372,
+      "count_by_year": {
+        "2016": 173,
+        "2017": 182,
+        "2018": 234,
+        "2019": 318,
+        "2020": 419,
+        "2021": 484,
+        "2022": 551,
+        "2023": 724,
+        "2024": 1247,
+        "2025": 2040
+      }
+    },
+    {
+      "parameters": {
+        "filter": "publication_year:2025,type:article|conference-paper,is_retracted:false,authorships.countries:EG",
+        "group_by": "publication_year",
+        "per_page": 100
+      },
+      "retrieved_at_utc": "2026-12-12T12:43:02.923383+00:00",
+      "authenticated": true,
+      "total_records": 71058,
+      "count_by_year": {
+        "2025": 71058
+      }
+    },
+    {
+      "parameters": {
+        "filter": "publication_year:2025,type:article|conference-paper,is_retracted:false,authorships.countries:EG,topics.subfield.id:1702",
+        "group_by": "publication_year",
+        "per_page": 100
+      },
+      "retrieved_at_utc": "2026-12-12T12:43:04.680001+00:00",
+      "authenticated": true,
+      "total_records": 2719,
+      "count_by_year": {
+        "2025": 2719
+      }
+    },
+    {
+      "parameters": {
+        "filter": "publication_year:2016-2025,type:article|conference-paper,is_retracted:false,authorships.countries:EG,primary_topic.subfield.id:1702",
+        "group_by": "publication_year",
+        "per_page": 100
+      },
+      "retrieved_at_utc": "2026-12-12T12:43:05.533146+00:00",
+      "authenticated": true,
+      "total_records": 5684,
+      "count_by_year": {
+        "2016": 231,
+        "2017": 274,
+        "2018": 327,
+        "2019": 393,
+        "2020": 443,
+        "2021": 613,
+        "2022": 725,
+        "2023": 791,
+        "2024": 890,
+        "2025": 997
+      }
+    },
+    {
+      "parameters": {
+        "filter": "publication_year:2016-2025,type:article|conference-paper,is_retracted:false,authorships.countries:EG,topics.subfield.id:1702|1707",
+        "group_by": "publication_year",
+        "per_page": 100
+      },
+      "retrieved_at_utc": "2026-12-12T12:43:06.727388+00:00",
+      "authenticated": true,
+      "total_records": 22966,
+      "count_by_year": {
+        "2016": 1037,
+        "2017": 1141,
+        "2018": 1353,
+        "2019": 1644,
+        "2020": 1973,
+        "2021": 2494,
+        "2022": 2762,
+        "2023": 3170,
+        "2024": 3451,
+        "2025": 3941
+      }
+    },
+    {
+      "parameters": {
+        "filter": "publication_year:2016-2025,type:article,is_retracted:false,authorships.countries:EG",
+        "group_by": "publication_year",
+        "per_page": 100
+      },
+      "retrieved_at_utc": "2026-12-12T12:43:07.863606+00:00",
+      "authenticated": true,
+      "total_records": 522909,
+      "count_by_year": {
+        "2016": 26945,
+        "2017": 30918,
+        "2018": 36127,
+        "2019": 42760,
+        "2020": 52093,
+        "2021": 62342,
+        "2022": 66621,
+        "2023": 67323,
+        "2024": 69767,
+        "2025": 68013
+      }
+    },
+    {
+      "parameters": {
+        "filter": "publication_year:2016-2025,type:article,is_retracted:false,authorships.countries:EG,topics.subfield.id:1702",
+        "group_by": "publication_year",
+        "per_page": 100
+      },
+      "retrieved_at_utc": "2026-12-12T12:43:09.193145+00:00",
+      "authenticated": true,
+      "total_records": 11249,
+      "count_by_year": {
+        "2016": 397,
+        "2017": 408,
+        "2018": 501,
+        "2019": 662,
+        "2020": 957,
+        "2021": 1246,
+        "2022": 1529,
+        "2023": 1691,
+        "2024": 1833,
+        "2025": 2025
+      }
+    },
+    {
+      "parameters": {
+        "filter": "publication_year:2025,type:article|conference-paper,is_retracted:false,authorships.countries:KE",
+        "group_by": "publication_year",
+        "per_page": 100
+      },
+      "retrieved_at_utc": "2026-12-12T12:43:10.207852+00:00",
+      "authenticated": true,
+      "total_records": 13589,
+      "count_by_year": {
+        "2025": 13589
+      }
+    },
+    {
+      "parameters": {
+        "filter": "publication_year:2025,type:article|conference-paper,is_retracted:false,authorships.countries:KE,topics.subfield.id:1702",
+        "group_by": "publication_year",
+        "per_page": 100
+      },
+      "retrieved_at_utc": "2026-12-12T12:43:11.291247+00:00",
+      "authenticated": true,
+      "total_records": 289,
+      "count_by_year": {
+        "2025": 289
+      }
+    },
+    {
+      "parameters": {
+        "filter": "publication_year:2016-2025,type:article|conference-paper,is_retracted:false,authorships.countries:KE,primary_topic.subfield.id:1702",
+        "group_by": "publication_year",
+        "per_page": 100
+      },
+      "retrieved_at_utc": "2026-12-12T12:43:12.767357+00:00",
+      "authenticated": true,
+      "total_records": 450,
+      "count_by_year": {
+        "2016": 14,
+        "2017": 12,
+        "2018": 23,
+        "2019": 41,
+        "2020": 26,
+        "2021": 52,
+        "2022": 56,
+        "2023": 56,
+        "2024": 72,
+        "2025": 98
+      }
+    },
+    {
+      "parameters": {
+        "filter": "publication_year:2016-2025,type:article|conference-paper,is_retracted:false,authorships.countries:KE,topics.subfield.id:1702|1707",
+        "group_by": "publication_year",
+        "per_page": 100
+      },
+      "retrieved_at_utc": "2026-12-12T12:43:13.607993+00:00",
+      "authenticated": true,
+      "total_records": 1613,
+      "count_by_year": {
+        "2016": 46,
+        "2017": 78,
+        "2018": 70,
+        "2019": 104,
+        "2020": 107,
+        "2021": 133,
+        "2022": 189,
+        "2023": 204,
+        "2024": 284,
+        "2025": 398
+      }
+    },
+    {
+      "parameters": {
+        "filter": "publication_year:2016-2025,type:article,is_retracted:false,authorships.countries:KE",
+        "group_by": "publication_year",
+        "per_page": 100
+      },
+      "retrieved_at_utc": "2026-12-12T12:43:15.120696+00:00",
+      "authenticated": true,
+      "total_records": 88988,
+      "count_by_year": {
+        "2016": 5030,
+        "2017": 5730,
+        "2018": 6296,
+        "2019": 7437,
+        "2020": 8707,
+        "2021": 9627,
+        "2022": 9859,
+        "2023": 10852,
+        "2024": 12109,
+        "2025": 13341
+      }
+    },
+    {
+      "parameters": {
+        "filter": "publication_year:2016-2025,type:article,is_retracted:false,authorships.countries:KE,topics.subfield.id:1702",
+        "group_by": "publication_year",
+        "per_page": 100
+      },
+      "retrieved_at_utc": "2026-12-12T12:43:15.898356+00:00",
+      "authenticated": true,
+      "total_records": 874,
+      "count_by_year": {
+        "2016": 24,
+        "2017": 32,
+        "2018": 21,
+        "2019": 49,
+        "2020": 54,
+        "2021": 77,
+        "2022": 100,
+        "2023": 119,
+        "2024": 158,
+        "2025": 240
+      }
+    },
+    {
+      "parameters": {
+        "filter": "publication_year:2025,type:article|conference-paper,is_retracted:false,authorships.countries:ZA",
+        "group_by": "publication_year",
+        "per_page": 100
+      },
+      "retrieved_at_utc": "2026-12-12T12:43:16.822683+00:00",
+      "authenticated": true,
+      "total_records": 40668,
+      "count_by_year": {
+        "2025": 40668
+      }
+    },
+    {
+      "parameters": {
+        "filter": "publication_year:2025,type:article|conference-paper,is_retracted:false,authorships.countries:ZA,topics.subfield.id:1702",
+        "group_by": "publication_year",
+        "per_page": 100
+      },
+      "retrieved_at_utc": "2026-12-12T12:43:17.606974+00:00",
+      "authenticated": true,
+      "total_records": 1244,
+      "count_by_year": {
+        "2025": 1244
+      }
+    },
+    {
+      "parameters": {
+        "filter": "publication_year:2016-2025,type:article|conference-paper,is_retracted:false,authorships.countries:ZA,primary_topic.subfield.id:1702",
+        "group_by": "publication_year",
+        "per_page": 100
+      },
+      "retrieved_at_utc": "2026-12-12T12:43:18.426568+00:00",
+      "authenticated": true,
+      "total_records": 2734,
+      "count_by_year": {
+        "2016": 142,
+        "2017": 135,
+        "2018": 182,
+        "2019": 197,
+        "2020": 264,
+        "2021": 235,
+        "2022": 329,
+        "2023": 332,
+        "2024": 404,
+        "2025": 514
+      }
+    },
+    {
+      "parameters": {
+        "filter": "publication_year:2016-2025,type:article|conference-paper,is_retracted:false,authorships.countries:ZA,topics.subfield.id:1702|1707",
+        "group_by": "publication_year",
+        "per_page": 100
+      },
+      "retrieved_at_utc": "2026-12-12T12:43:20.039420+00:00",
+      "authenticated": true,
+      "total_records": 8809,
+      "count_by_year": {
+        "2016": 483,
+        "2017": 512,
+        "2018": 574,
+        "2019": 624,
+        "2020": 797,
+        "2021": 803,
+        "2022": 979,
+        "2023": 1051,
+        "2024": 1351,
+        "2025": 1635
+      }
+    },
+    {
+      "parameters": {
+        "filter": "publication_year:2016-2025,type:article,is_retracted:false,authorships.countries:ZA",
+        "group_by": "publication_year",
+        "per_page": 100
+      },
+      "retrieved_at_utc": "2026-12-12T12:43:20.815449+00:00",
+      "authenticated": true,
+      "total_records": 285916,
+      "count_by_year": {
+        "2016": 23066,
+        "2017": 23029,
+        "2018": 23429,
+        "2019": 25271,
+        "2020": 28900,
+        "2021": 30562,
+        "2022": 30697,
+        "2023": 30132,
+        "2024": 33706,
+        "2025": 37124
+      }
+    },
+    {
+      "parameters": {
+        "filter": "publication_year:2016-2025,type:article,is_retracted:false,authorships.countries:ZA,topics.subfield.id:1702",
+        "group_by": "publication_year",
+        "per_page": 100
+      },
+      "retrieved_at_utc": "2026-12-12T12:43:22.077139+00:00",
+      "authenticated": true,
+      "total_records": 3449,
+      "count_by_year": {
+        "2016": 138,
+        "2017": 133,
+        "2018": 168,
+        "2019": 198,
+        "2020": 297,
+        "2021": 321,
+        "2022": 411,
+        "2023": 406,
+        "2024": 610,
+        "2025": 767
+      }
+    },
+    {
+      "parameters": {
+        "filter": "publication_year:2025,type:article|conference-paper,is_retracted:false,authorships.countries:PK",
+        "group_by": "publication_year",
+        "per_page": 100
+      },
+      "retrieved_at_utc": "2026-12-12T12:43:23.130742+00:00",
+      "authenticated": true,
+      "total_records": 83419,
+      "count_by_year": {
+        "2025": 83419
+      }
+    },
+    {
+      "parameters": {
+        "filter": "publication_year:2025,type:article|conference-paper,is_retracted:false,authorships.countries:PK,topics.subfield.id:1702",
+        "group_by": "publication_year",
+        "per_page": 100
+      },
+      "retrieved_at_utc": "2026-12-12T12:43:24.100749+00:00",
+      "authenticated": true,
+      "total_records": 3832,
+      "count_by_year": {
+        "2025": 3832
+      }
+    },
+    {
+      "parameters": {
+        "filter": "publication_year:2016-2025,type:article|conference-paper,is_retracted:false,authorships.countries:PK,primary_topic.subfield.id:1702",
+        "group_by": "publication_year",
+        "per_page": 100
+      },
+      "retrieved_at_utc": "2026-12-12T12:43:25.701464+00:00",
+      "authenticated": true,
+      "total_records": 6654,
+      "count_by_year": {
+        "2016": 230,
+        "2017": 288,
+        "2018": 338,
+        "2019": 441,
+        "2020": 557,
+        "2021": 648,
+        "2022": 774,
+        "2023": 902,
+        "2024": 1039,
+        "2025": 1437
+      }
+    },
+    {
+      "parameters": {
+        "filter": "publication_year:2016-2025,type:article|conference-paper,is_retracted:false,authorships.countries:PK,topics.subfield.id:1702|1707",
+        "group_by": "publication_year",
+        "per_page": 100
+      },
+      "retrieved_at_utc": "2026-12-12T12:43:26.597422+00:00",
+      "authenticated": true,
+      "total_records": 25163,
+      "count_by_year": {
+        "2016": 896,
+        "2017": 1165,
+        "2018": 1415,
+        "2019": 1804,
+        "2020": 2085,
+        "2021": 2528,
+        "2022": 2905,
+        "2023": 3164,
+        "2024": 3862,
+        "2025": 5339
+      }
+    },
+    {
+      "parameters": {
+        "filter": "publication_year:2016-2025,type:article,is_retracted:false,authorships.countries:PK",
+        "group_by": "publication_year",
+        "per_page": 100
+      },
+      "retrieved_at_utc": "2026-12-12T12:43:27.931890+00:00",
+      "authenticated": true,
+      "total_records": 424675,
+      "count_by_year": {
+        "2016": 15468,
+        "2017": 19509,
+        "2018": 23460,
+        "2019": 28433,
+        "2020": 38192,
+        "2021": 47344,
+        "2022": 52843,
+        "2023": 55321,
+        "2024": 63291,
+        "2025": 80814
+      }
+    },
+    {
+      "parameters": {
+        "filter": "publication_year:2016-2025,type:article,is_retracted:false,authorships.countries:PK,topics.subfield.id:1702",
+        "group_by": "publication_year",
+        "per_page": 100
+      },
+      "retrieved_at_utc": "2026-12-12T12:43:28.741220+00:00",
+      "authenticated": true,
+      "total_records": 12500,
+      "count_by_year": {
+        "2016": 312,
+        "2017": 463,
+        "2018": 512,
+        "2019": 691,
+        "2020": 972,
+        "2021": 1200,
+        "2022": 1539,
+        "2023": 1602,
+        "2024": 2046,
+        "2025": 3163
+      }
+    },
+    {
+      "parameters": {
+        "filter": "publication_year:2025,type:article|conference-paper,is_retracted:false,authorships.countries:ID",
+        "group_by": "publication_year",
+        "per_page": 100
+      },
+      "retrieved_at_utc": "2026-12-12T12:43:29.501096+00:00",
+      "authenticated": true,
+      "total_records": 744149,
+      "count_by_year": {
+        "2025": 744149
+      }
+    },
+    {
+      "parameters": {
+        "filter": "publication_year:2025,type:article|conference-paper,is_retracted:false,authorships.countries:ID,topics.subfield.id:1702",
+        "group_by": "publication_year",
+        "per_page": 100
+      },
+      "retrieved_at_utc": "2026-12-12T12:43:31.003379+00:00",
+      "authenticated": true,
+      "total_records": 18794,
+      "count_by_year": {
+        "2025": 18794
+      }
+    },
+    {
+      "parameters": {
+        "filter": "publication_year:2016-2025,type:article|conference-paper,is_retracted:false,authorships.countries:ID,primary_topic.subfield.id:1702",
+        "group_by": "publication_year",
+        "per_page": 100
+      },
+      "retrieved_at_utc": "2026-12-12T12:43:32.212665+00:00",
+      "authenticated": true,
+      "total_records": 31566,
+      "count_by_year": {
+        "2016": 913,
+        "2017": 1374,
+        "2018": 1840,
+        "2019": 2196,
+        "2020": 2522,
+        "2021": 2801,
+        "2022": 3027,
+        "2023": 4247,
+        "2024": 5539,
+        "2025": 7107
+      }
+    },
+    {
+      "parameters": {
+        "filter": "publication_year:2016-2025,type:article|conference-paper,is_retracted:false,authorships.countries:ID,topics.subfield.id:1702|1707",
+        "group_by": "publication_year",
+        "per_page": 100
+      },
+      "retrieved_at_utc": "2026-12-12T12:43:34.069777+00:00",
+      "authenticated": true,
+      "total_records": 121696,
+      "count_by_year": {
+        "2016": 3552,
+        "2017": 5245,
+        "2018": 7231,
+        "2019": 8770,
+        "2020": 10004,
+        "2021": 11341,
+        "2022": 12172,
+        "2023": 16531,
+        "2024": 20619,
+        "2025": 26231
+      }
+    },
+    {
+      "parameters": {
+        "filter": "publication_year:2016-2025,type:article,is_retracted:false,authorships.countries:ID",
+        "group_by": "publication_year",
+        "per_page": 100
+      },
+      "retrieved_at_utc": "2026-12-12T12:43:37.034314+00:00",
+      "authenticated": true,
+      "total_records": 3381797,
+      "count_by_year": {
+        "2016": 78800,
+        "2017": 116435,
+        "2018": 155126,
+        "2019": 207920,
+        "2020": 260001,
+        "2021": 322144,
+        "2022": 398537,
+        "2023": 522673,
+        "2024": 606418,
+        "2025": 713743
+      }
+    },
+    {
+      "parameters": {
+        "filter": "publication_year:2016-2025,type:article,is_retracted:false,authorships.countries:ID,topics.subfield.id:1702",
+        "group_by": "publication_year",
+        "per_page": 100
+      },
+      "retrieved_at_utc": "2026-12-12T12:43:38.874092+00:00",
+      "authenticated": true,
+      "total_records": 72667,
+      "count_by_year": {
+        "2016": 2053,
+        "2017": 3036,
+        "2018": 4005,
+        "2019": 4710,
+        "2020": 5874,
+        "2021": 6702,
+        "2022": 7505,
+        "2023": 10168,
+        "2024": 12746,
+        "2025": 15868
+      }
+    },
+    {
+      "parameters": {
+        "filter": "publication_year:2025,type:article|conference-paper,is_retracted:false,authorships.countries:VN",
+        "group_by": "publication_year",
+        "per_page": 100
+      },
+      "retrieved_at_utc": "2026-12-12T12:43:40.029220+00:00",
+      "authenticated": true,
+      "total_records": 42400,
+      "count_by_year": {
+        "2025": 42400
+      }
+    },
+    {
+      "parameters": {
+        "filter": "publication_year:2025,type:article|conference-paper,is_retracted:false,authorships.countries:VN,topics.subfield.id:1702",
+        "group_by": "publication_year",
+        "per_page": 100
+      },
+      "retrieved_at_utc": "2026-12-12T12:43:41.074395+00:00",
+      "authenticated": true,
+      "total_records": 2537,
+      "count_by_year": {
+        "2025": 2537
+      }
+    },
+    {
+      "parameters": {
+        "filter": "publication_year:2016-2025,type:article|conference-paper,is_retracted:false,authorships.countries:VN,primary_topic.subfield.id:1702",
+        "group_by": "publication_year",
+        "per_page": 100
+      },
+      "retrieved_at_utc": "2026-12-12T12:43:42.490032+00:00",
+      "authenticated": true,
+      "total_records": 4945,
+      "count_by_year": {
+        "2016": 232,
+        "2017": 218,
+        "2018": 281,
+        "2019": 312,
+        "2020": 458,
+        "2021": 470,
+        "2022": 585,
+        "2023": 582,
+        "2024": 708,
+        "2025": 1099
+      }
+    },
+    {
+      "parameters": {
+        "filter": "publication_year:2016-2025,type:article|conference-paper,is_retracted:false,authorships.countries:VN,topics.subfield.id:1702|1707",
+        "group_by": "publication_year",
+        "per_page": 100
+      },
+      "retrieved_at_utc": "2026-12-12T12:43:43.764102+00:00",
+      "authenticated": true,
+      "total_records": 17703,
+      "count_by_year": {
+        "2016": 756,
+        "2017": 741,
+        "2018": 864,
+        "2019": 1187,
+        "2020": 1544,
+        "2021": 1686,
+        "2022": 2021,
+        "2023": 2286,
+        "2024": 2623,
+        "2025": 3995
+      }
+    },
+    {
+      "parameters": {
+        "filter": "publication_year:2016-2025,type:article,is_retracted:false,authorships.countries:VN",
+        "group_by": "publication_year",
+        "per_page": 100
+      },
+      "retrieved_at_utc": "2026-12-12T12:43:44.615313+00:00",
+      "authenticated": true,
+      "total_records": 199389,
+      "count_by_year": {
+        "2016": 6385,
+        "2017": 7529,
+        "2018": 9360,
+        "2019": 13607,
+        "2020": 20233,
+        "2021": 21728,
+        "2022": 24418,
+        "2023": 27485,
+        "2024": 31657,
+        "2025": 36987
+      }
+    },
+    {
+      "parameters": {
+        "filter": "publication_year:2016-2025,type:article,is_retracted:false,authorships.countries:VN,topics.subfield.id:1702",
+        "group_by": "publication_year",
+        "per_page": 100
+      },
+      "retrieved_at_utc": "2026-12-12T12:43:45.740489+00:00",
+      "authenticated": true,
+      "total_records": 6067,
+      "count_by_year": {
+        "2016": 219,
+        "2017": 224,
+        "2018": 292,
+        "2019": 435,
+        "2020": 692,
+        "2021": 609,
+        "2022": 710,
+        "2023": 773,
+        "2024": 857,
+        "2025": 1256
+      }
+    },
+    {
+      "parameters": {
+        "filter": "publication_year:2025,type:article|conference-paper,is_retracted:false,authorships.countries:BD",
+        "group_by": "publication_year",
+        "per_page": 100
+      },
+      "retrieved_at_utc": "2026-12-12T12:43:46.687283+00:00",
+      "authenticated": true,
+      "total_records": 32251,
+      "count_by_year": {
+        "2025": 32251
+      }
+    },
+    {
+      "parameters": {
+        "filter": "publication_year:2025,type:article|conference-paper,is_retracted:false,authorships.countries:BD,topics.subfield.id:1702",
+        "group_by": "publication_year",
+        "per_page": 100
+      },
+      "retrieved_at_utc": "2026-12-12T12:43:47.702992+00:00",
+      "authenticated": true,
+      "total_records": 3208,
+      "count_by_year": {
+        "2025": 3208
+      }
+    },
+    {
+      "parameters": {
+        "filter": "publication_year:2016-2025,type:article|conference-paper,is_retracted:false,authorships.countries:BD,primary_topic.subfield.id:1702",
+        "group_by": "publication_year",
+        "per_page": 100
+      },
+      "retrieved_at_utc": "2026-12-12T12:43:49.014121+00:00",
+      "authenticated": true,
+      "total_records": 4882,
+      "count_by_year": {
+        "2016": 120,
+        "2017": 123,
+        "2018": 187,
+        "2019": 286,
+        "2020": 293,
+        "2021": 495,
+        "2022": 501,
+        "2023": 664,
+        "2024": 846,
+        "2025": 1367
+      }
+    },
+    {
+      "parameters": {
+        "filter": "publication_year:2016-2025,type:article|conference-paper,is_retracted:false,authorships.countries:BD,topics.subfield.id:1702|1707",
+        "group_by": "publication_year",
+        "per_page": 100
+      },
+      "retrieved_at_utc": "2026-12-12T12:43:50.658720+00:00",
+      "authenticated": true,
+      "total_records": 17483,
+      "count_by_year": {
+        "2016": 457,
+        "2017": 559,
+        "2018": 681,
+        "2019": 1094,
+        "2020": 1123,
+        "2021": 1705,
+        "2022": 1685,
+        "2023": 2260,
+        "2024": 3223,
+        "2025": 4696
+      }
+    },
+    {
+      "parameters": {
+        "filter": "publication_year:2016-2025,type:article,is_retracted:false,authorships.countries:BD",
+        "group_by": "publication_year",
+        "per_page": 100
+      },
+      "retrieved_at_utc": "2026-12-12T12:43:51.472961+00:00",
+      "authenticated": true,
+      "total_records": 149067,
+      "count_by_year": {
+        "2016": 7557,
+        "2017": 8159,
+        "2018": 9313,
+        "2019": 10463,
+        "2020": 14468,
+        "2021": 16533,
+        "2022": 17540,
+        "2023": 18268,
+        "2024": 21381,
+        "2025": 25385
+      }
+    },
+    {
+      "parameters": {
+        "filter": "publication_year:2016-2025,type:article,is_retracted:false,authorships.countries:BD,topics.subfield.id:1702",
+        "group_by": "publication_year",
+        "per_page": 100
+      },
+      "retrieved_at_utc": "2026-12-12T12:43:52.806864+00:00",
+      "authenticated": true,
+      "total_records": 4135,
+      "count_by_year": {
+        "2016": 84,
+        "2017": 116,
+        "2018": 131,
+        "2019": 201,
+        "2020": 248,
+        "2021": 412,
+        "2022": 482,
+        "2023": 571,
+        "2024": 836,
+        "2025": 1054
+      }
+    },
+    {
+      "parameters": {
+        "filter": "publication_year:2025,type:article|conference-paper,is_retracted:false,authorships.countries:MY",
+        "group_by": "publication_year",
+        "per_page": 100
+      },
+      "retrieved_at_utc": "2026-12-12T12:43:53.938216+00:00",
+      "authenticated": true,
+      "total_records": 76129,
+      "count_by_year": {
+        "2025": 76129
+      }
+    },
+    {
+      "parameters": {
+        "filter": "publication_year:2025,type:article|conference-paper,is_retracted:false,authorships.countries:MY,topics.subfield.id:1702",
+        "group_by": "publication_year",
+        "per_page": 100
+      },
+      "retrieved_at_utc": "2026-12-12T12:43:55.315995+00:00",
+      "authenticated": true,
+      "total_records": 4359,
+      "count_by_year": {
+        "2025": 4359
+      }
+    },
+    {
+      "parameters": {
+        "filter": "publication_year:2016-2025,type:article|conference-paper,is_retracted:false,authorships.countries:MY,primary_topic.subfield.id:1702",
+        "group_by": "publication_year",
+        "per_page": 100
+      },
+      "retrieved_at_utc": "2026-12-12T12:43:56.210206+00:00",
+      "authenticated": true,
+      "total_records": 8592,
+      "count_by_year": {
+        "2016": 561,
+        "2017": 573,
+        "2018": 655,
+        "2019": 603,
+        "2020": 624,
+        "2021": 810,
+        "2022": 879,
+        "2023": 1006,
+        "2024": 1242,
+        "2025": 1639
+      }
+    },
+    {
+      "parameters": {
+        "filter": "publication_year:2016-2025,type:article|conference-paper,is_retracted:false,authorships.countries:MY,topics.subfield.id:1702|1707",
+        "group_by": "publication_year",
+        "per_page": 100
+      },
+      "retrieved_at_utc": "2026-12-12T12:43:57.013404+00:00",
+      "authenticated": true,
+      "total_records": 34829,
+      "count_by_year": {
+        "2016": 2032,
+        "2017": 2264,
+        "2018": 2558,
+        "2019": 2520,
+        "2020": 2519,
+        "2021": 3317,
+        "2022": 3520,
+        "2023": 4032,
+        "2024": 5265,
+        "2025": 6802
+      }
+    },
+    {
+      "parameters": {
+        "filter": "publication_year:2016-2025,type:article,is_retracted:false,authorships.countries:MY",
+        "group_by": "publication_year",
+        "per_page": 100
+      },
+      "retrieved_at_utc": "2026-12-12T12:43:58.558093+00:00",
+      "authenticated": true,
+      "total_records": 418881,
+      "count_by_year": {
+        "2016": 24770,
+        "2017": 27464,
+        "2018": 31681,
+        "2019": 32752,
+        "2020": 38357,
+        "2021": 44078,
+        "2022": 45804,
+        "2023": 49411,
+        "2024": 58241,
+        "2025": 66323
+      }
+    },
+    {
+      "parameters": {
+        "filter": "publication_year:2016-2025,type:article,is_retracted:false,authorships.countries:MY,topics.subfield.id:1702",
+        "group_by": "publication_year",
+        "per_page": 100
+      },
+      "retrieved_at_utc": "2026-12-12T12:44:00.498826+00:00",
+      "authenticated": true,
+      "total_records": 13775,
+      "count_by_year": {
+        "2016": 718,
+        "2017": 786,
+        "2018": 974,
+        "2019": 945,
+        "2020": 1001,
+        "2021": 1306,
+        "2022": 1495,
+        "2023": 1622,
+        "2024": 2092,
+        "2025": 2836
+      }
+    },
+    {
+      "parameters": {
+        "filter": "publication_year:2025,type:article|conference-paper,is_retracted:false,authorships.countries:BR",
+        "group_by": "publication_year",
+        "per_page": 100
+      },
+      "retrieved_at_utc": "2026-12-12T12:44:02.061675+00:00",
+      "authenticated": true,
+      "total_records": 238460,
+      "count_by_year": {
+        "2025": 238460
+      }
+    },
+    {
+      "parameters": {
+        "filter": "publication_year:2025,type:article|conference-paper,is_retracted:false,authorships.countries:BR,topics.subfield.id:1702",
+        "group_by": "publication_year",
+        "per_page": 100
+      },
+      "retrieved_at_utc": "2026-12-12T12:44:03.455126+00:00",
+      "authenticated": true,
+      "total_records": 5974,
+      "count_by_year": {
+        "2025": 5974
+      }
+    },
+    {
+      "parameters": {
+        "filter": "publication_year:2016-2025,type:article|conference-paper,is_retracted:false,authorships.countries:BR,primary_topic.subfield.id:1702",
+        "group_by": "publication_year",
+        "per_page": 100
+      },
+      "retrieved_at_utc": "2026-12-12T12:44:04.904736+00:00",
+      "authenticated": true,
+      "total_records": 15366,
+      "count_by_year": {
+        "2016": 1011,
+        "2017": 1183,
+        "2018": 1470,
+        "2019": 1434,
+        "2020": 1484,
+        "2021": 1453,
+        "2022": 1404,
+        "2023": 1566,
+        "2024": 1859,
+        "2025": 2502
+      }
+    },
+    {
+      "parameters": {
+        "filter": "publication_year:2016-2025,type:article|conference-paper,is_retracted:false,authorships.countries:BR,topics.subfield.id:1702|1707",
+        "group_by": "publication_year",
+        "per_page": 100
+      },
+      "retrieved_at_utc": "2026-12-12T12:44:06.326445+00:00",
+      "authenticated": true,
+      "total_records": 52701,
+      "count_by_year": {
+        "2016": 3567,
+        "2017": 3890,
+        "2018": 4720,
+        "2019": 5190,
+        "2020": 5190,
+        "2021": 5185,
+        "2022": 4782,
+        "2023": 5514,
+        "2024": 6450,
+        "2025": 8213
+      }
+    },
+    {
+      "parameters": {
+        "filter": "publication_year:2016-2025,type:article,is_retracted:false,authorships.countries:BR",
+        "group_by": "publication_year",
+        "per_page": 100
+      },
+      "retrieved_at_utc": "2026-12-12T12:44:07.516822+00:00",
+      "authenticated": true,
+      "total_records": 1886395,
+      "count_by_year": {
+        "2016": 149563,
+        "2017": 162396,
+        "2018": 175342,
+        "2019": 182621,
+        "2020": 212114,
+        "2021": 205291,
+        "2022": 180066,
+        "2023": 192227,
+        "2024": 212636,
+        "2025": 214139
+      }
+    },
+    {
+      "parameters": {
+        "filter": "publication_year:2016-2025,type:article,is_retracted:false,authorships.countries:BR,topics.subfield.id:1702",
+        "group_by": "publication_year",
+        "per_page": 100
+      },
+      "retrieved_at_utc": "2026-12-12T12:44:09.413358+00:00",
+      "authenticated": true,
+      "total_records": 18415,
+      "count_by_year": {
+        "2016": 1120,
+        "2017": 1302,
+        "2018": 1481,
+        "2019": 1573,
+        "2020": 1766,
+        "2021": 1835,
+        "2022": 1786,
+        "2023": 1952,
+        "2024": 2554,
+        "2025": 3046
+      }
+    },
+    {
+      "parameters": {
+        "filter": "publication_year:2025,type:article|conference-paper,is_retracted:false,authorships.countries:CO",
+        "group_by": "publication_year",
+        "per_page": 100
+      },
+      "retrieved_at_utc": "2026-12-12T12:44:12.988102+00:00",
+      "authenticated": true,
+      "total_records": 31160,
+      "count_by_year": {
+        "2025": 31160
+      }
+    },
+    {
+      "parameters": {
+        "filter": "publication_year:2025,type:article|conference-paper,is_retracted:false,authorships.countries:CO,topics.subfield.id:1702",
+        "group_by": "publication_year",
+        "per_page": 100
+      },
+      "retrieved_at_utc": "2026-12-12T12:44:14.311803+00:00",
+      "authenticated": true,
+      "total_records": 897,
+      "count_by_year": {
+        "2025": 897
+      }
+    },
+    {
+      "parameters": {
+        "filter": "publication_year:2016-2025,type:article|conference-paper,is_retracted:false,authorships.countries:CO,primary_topic.subfield.id:1702",
+        "group_by": "publication_year",
+        "per_page": 100
+      },
+      "retrieved_at_utc": "2026-12-12T12:44:15.905704+00:00",
+      "authenticated": true,
+      "total_records": 2081,
+      "count_by_year": {
+        "2016": 142,
+        "2017": 147,
+        "2018": 214,
+        "2019": 196,
+        "2020": 184,
+        "2021": 218,
+        "2022": 188,
+        "2023": 218,
+        "2024": 238,
+        "2025": 336
+      }
+    },
+    {
+      "parameters": {
+        "filter": "publication_year:2016-2025,type:article|conference-paper,is_retracted:false,authorships.countries:CO,topics.subfield.id:1702|1707",
+        "group_by": "publication_year",
+        "per_page": 100
+      },
+      "retrieved_at_utc": "2026-12-12T12:44:17.454159+00:00",
+      "authenticated": true,
+      "total_records": 8840,
+      "count_by_year": {
+        "2016": 629,
+        "2017": 730,
+        "2018": 844,
+        "2019": 851,
+        "2020": 896,
+        "2021": 871,
+        "2022": 779,
+        "2023": 911,
+        "2024": 1009,
+        "2025": 1320
+      }
+    },
+    {
+      "parameters": {
+        "filter": "publication_year:2016-2025,type:article,is_retracted:false,authorships.countries:CO",
+        "group_by": "publication_year",
+        "per_page": 100
+      },
+      "retrieved_at_utc": "2026-12-12T12:44:19.456720+00:00",
+      "authenticated": true,
+      "total_records": 252320,
+      "count_by_year": {
+        "2016": 21177,
+        "2017": 23593,
+        "2018": 23491,
+        "2019": 22826,
+        "2020": 25713,
+        "2021": 27502,
+        "2022": 25402,
+        "2023": 26081,
+        "2024": 27162,
+        "2025": 29373
+      }
+    },
+    {
+      "parameters": {
+        "filter": "publication_year:2016-2025,type:article,is_retracted:false,authorships.countries:CO,topics.subfield.id:1702",
+        "group_by": "publication_year",
+        "per_page": 100
+      },
+      "retrieved_at_utc": "2026-12-12T12:44:21.740974+00:00",
+      "authenticated": true,
+      "total_records": 3551,
+      "count_by_year": {
+        "2016": 247,
+        "2017": 262,
+        "2018": 280,
+        "2019": 255,
+        "2020": 320,
+        "2021": 361,
+        "2022": 342,
+        "2023": 412,
+        "2024": 430,
+        "2025": 642
+      }
+    },
+    {
+      "parameters": {
+        "filter": "publication_year:2025,type:article|conference-paper,is_retracted:false,authorships.countries:MX",
+        "group_by": "publication_year",
+        "per_page": 100
+      },
+      "retrieved_at_utc": "2026-12-12T12:48:15.053343+00:00",
+      "authenticated": true,
+      "total_records": 58753,
+      "count_by_year": {
+        "2025": 58753
+      }
+    },
+    {
+      "parameters": {
+        "filter": "publication_year:2025,type:article|conference-paper,is_retracted:false,authorships.countries:MX,topics.subfield.id:1702",
+        "group_by": "publication_year",
+        "per_page": 100
+      },
+      "retrieved_at_utc": "2026-12-12T12:48:15.953947+00:00",
+      "authenticated": true,
+      "total_records": 1851,
+      "count_by_year": {
+        "2025": 1851
+      }
+    },
+    {
+      "parameters": {
+        "filter": "publication_year:2016-2025,type:article|conference-paper,is_retracted:false,authorships.countries:MX,primary_topic.subfield.id:1702",
+        "group_by": "publication_year",
+        "per_page": 100
+      },
+      "retrieved_at_utc": "2026-12-12T12:48:16.939005+00:00",
+      "authenticated": true,
+      "total_records": 5185,
+      "count_by_year": {
+        "2016": 428,
+        "2017": 396,
+        "2018": 521,
+        "2019": 494,
+        "2020": 457,
+        "2021": 466,
+        "2022": 490,
+        "2023": 528,
+        "2024": 664,
+        "2025": 741
+      }
+    },
+    {
+      "parameters": {
+        "filter": "publication_year:2016-2025,type:article|conference-paper,is_retracted:false,authorships.countries:MX,topics.subfield.id:1702|1707",
+        "group_by": "publication_year",
+        "per_page": 100
+      },
+      "retrieved_at_utc": "2026-12-12T12:48:18.053487+00:00",
+      "authenticated": true,
+      "total_records": 17845,
+      "count_by_year": {
+        "2016": 1372,
+        "2017": 1337,
+        "2018": 1716,
+        "2019": 1721,
+        "2020": 1641,
+        "2021": 1654,
+        "2022": 1680,
+        "2023": 1857,
+        "2024": 2222,
+        "2025": 2645
+      }
+    },
+    {
+      "parameters": {
+        "filter": "publication_year:2016-2025,type:article,is_retracted:false,authorships.countries:MX",
+        "group_by": "publication_year",
+        "per_page": 100
+      },
+      "retrieved_at_utc": "2026-12-12T12:48:19.205576+00:00",
+      "authenticated": true,
+      "total_records": 430679,
+      "count_by_year": {
+        "2016": 32502,
+        "2017": 35515,
+        "2018": 39314,
+        "2019": 39203,
+        "2020": 42264,
+        "2021": 43994,
+        "2022": 44576,
+        "2023": 46633,
+        "2024": 51193,
+        "2025": 55485
+      }
+    },
+    {
+      "parameters": {
+        "filter": "publication_year:2016-2025,type:article,is_retracted:false,authorships.countries:MX,topics.subfield.id:1702",
+        "group_by": "publication_year",
+        "per_page": 100
+      },
+      "retrieved_at_utc": "2026-12-12T12:48:20.129623+00:00",
+      "authenticated": true,
+      "total_records": 7836,
+      "count_by_year": {
+        "2016": 573,
+        "2017": 517,
+        "2018": 696,
+        "2019": 743,
+        "2020": 749,
+        "2021": 756,
+        "2022": 749,
+        "2023": 784,
+        "2024": 1002,
+        "2025": 1267
+      }
+    },
+    {
+      "parameters": {
+        "filter": "publication_year:2025,type:article|conference-paper,is_retracted:false",
+        "group_by": "publication_year",
+        "per_page": 100
+      },
+      "retrieved_at_utc": "2026-12-12T12:48:21.026007+00:00",
+      "authenticated": true,
+      "total_records": 8093133,
+      "count_by_year": {
+        "2025": 8093133
+      }
+    },
+    {
+      "parameters": {
+        "filter": "publication_year:2025,type:article|conference-paper,is_retracted:false,topics.subfield.id:1702",
+        "group_by": "publication_year",
+        "per_page": 100
+      },
+      "retrieved_at_utc": "2026-12-12T12:48:22.543681+00:00",
+      "authenticated": true,
+      "total_records": 405171,
+      "count_by_year": {
+        "2025": 405171
+      }
+    },
+    {
+      "parameters": {
+        "filter": "publication_year:2016-2025,type:article|conference-paper,is_retracted:false,primary_topic.subfield.id:1702",
+        "group_by": "publication_year",
+        "per_page": 100
+      },
+      "retrieved_at_utc": "2026-12-12T12:48:23.706719+00:00",
+      "authenticated": true,
+      "total_records": 927643,
+      "count_by_year": {
+        "2016": 55270,
+        "2017": 55677,
+        "2018": 64518,
+        "2019": 73556,
+        "2020": 79182,
+        "2021": 87589,
+        "2022": 91541,
+        "2023": 110751,
+        "2024": 136216,
+        "2025": 173343
+      }
+    },
+    {
+      "parameters": {
+        "filter": "publication_year:2016-2025,type:article|conference-paper,is_retracted:false,topics.subfield.id:1702|1707",
+        "group_by": "publication_year",
+        "per_page": 100
+      },
+      "retrieved_at_utc": "2026-12-12T12:48:24.774309+00:00",
+      "authenticated": true,
+      "total_records": 3343835,
+      "count_by_year": {
+        "2016": 220323,
+        "2017": 221049,
+        "2018": 243924,
+        "2019": 276300,
+        "2020": 284277,
+        "2021": 309521,
+        "2022": 324144,
+        "2023": 388211,
+        "2024": 476427,
+        "2025": 599659
+      }
+    },
+    {
+      "parameters": {
+        "filter": "publication_year:2016-2025,type:article,is_retracted:false",
+        "group_by": "publication_year",
+        "per_page": 100
+      },
+      "retrieved_at_utc": "2026-12-12T12:48:25.948153+00:00",
+      "authenticated": true,
+      "total_records": 56709750,
+      "count_by_year": {
+        "2016": 5439845,
+        "2017": 5211803,
+        "2018": 5237959,
+        "2019": 5494495,
+        "2020": 5784326,
+        "2021": 5580994,
+        "2022": 5238157,
+        "2023": 5565569,
+        "2024": 6090063,
+        "2025": 7066539
+      }
+    },
+    {
+      "parameters": {
+        "filter": "publication_year:2016-2025,type:article,is_retracted:false,topics.subfield.id:1702",
+        "group_by": "publication_year",
+        "per_page": 100
+      },
+      "retrieved_at_utc": "2026-12-12T12:48:26.789634+00:00",
+      "authenticated": true,
+      "total_records": 1206750,
+      "count_by_year": {
+        "2016": 73153,
+        "2017": 74471,
+        "2018": 82855,
+        "2019": 95648,
+        "2020": 105699,
+        "2021": 111554,
+        "2022": 115260,
+        "2023": 136828,
+        "2024": 175175,
+        "2025": 236107
+      }
+    }
+  ]
+}

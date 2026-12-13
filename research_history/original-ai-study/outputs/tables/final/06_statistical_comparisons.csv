@@ -1,0 +1,32 @@
+method,outcome_or_contrast,country_count,estimate,unit,reference_interval_low,reference_interval_high,unadjusted_reference_p
+country mean difference,Africa minus Asia | ai_cagr_pct,9,0.7841341097811139,percentage points,,,
+country mean difference,Africa minus Latin America | ai_cagr_pct,7,14.269882798222254,percentage points,,,
+country mean difference,Africa minus All comparison regions | ai_cagr_pct,12,5.841289867946541,percentage points,,,0.3657142857142857
+country mean difference,Africa minus Asia | change_ai_national_share_pct,9,0.3323076617461559,percentage points,,,
+country mean difference,Africa minus Latin America | change_ai_national_share_pct,7,0.7315783330000611,percentage points,,,
+country mean difference,Africa minus All comparison regions | change_ai_national_share_pct,12,0.4820341634663704,percentage points,,,0.7142857142857143
+country mean difference,Africa minus Asia | change_relative_specialization,9,0.5476744325472067,index points,,,
+country mean difference,Africa minus Latin America | change_relative_specialization,7,0.3020438695421953,index points,,,
+country mean difference,Africa minus All comparison regions | change_relative_specialization,12,0.4555629714203274,index points,,,0.08571428571428572
+country mean difference,Africa minus Asia | change_domestic_pct,9,1.5298984935729258,percentage points,,,
+country mean difference,Africa minus Latin America | change_domestic_pct,7,-4.299250005302722,percentage points,,,
+country mean difference,Africa minus All comparison regions | change_domestic_pct,12,-0.6560321935054425,percentage points,,,0.8628571428571429
+country mean difference,Africa minus Asia | change_south_south_pct,9,-2.3172179634353527,percentage points,,,
+country mean difference,Africa minus Latin America | change_south_south_pct,7,2.1084363212819355,percentage points,,,
+country mean difference,Africa minus All comparison regions | change_south_south_pct,12,-0.65759760666637,percentage points,,,1.0
+country mean difference,Africa minus Asia | change_north_south_pct,9,-0.057803262655217846,percentage points,,,
+country mean difference,Africa minus Latin America | change_north_south_pct,7,2.2836482937818396,percentage points,,,
+country mean difference,Africa minus All comparison regions | change_north_south_pct,12,0.8202410710086787,percentage points,,,0.9314285714285714
+country mean difference,Africa minus Asia | change_unknown_pct,9,0.8451227325176425,percentage points,,,
+country mean difference,Africa minus Latin America | change_unknown_pct,7,-0.09283460976105484,percentage points,,,
+country mean difference,Africa minus All comparison regions | change_unknown_pct,12,0.4933887291631309,percentage points,,,0.49714285714285716
+country mean difference,Africa minus Asia | change_inclusive_leadership_pct,9,-11.504156679094201,percentage points,,,
+country mean difference,Africa minus Latin America | change_inclusive_leadership_pct,7,-10.112917668859424,percentage points,,,
+country mean difference,Africa minus All comparison regions | change_inclusive_leadership_pct,12,-10.982442050256159,percentage points,,,0.005714285714285714
+country-level Spearman,change_ai_national_share_pct vs change_inclusive_leadership_pct,12,-0.22377622377622375,rank correlation,-0.8043478260869565,0.4729434587663961,0.48538
+country-level Spearman,ai_cagr_pct vs change_ai_national_share_pct,12,0.5174825174825175,rank correlation,-0.10548484848484845,0.935483870967742,0.08949
+country-level Spearman,ai_cagr_pct vs change_inclusive_leadership_pct,12,0.14685314685314688,rank correlation,-0.5177304964539007,0.7407885745524115,0.64816
+annual country and year fixed effects; country-cluster jackknife,Africa minus comparison annual slope | ai_national_share_pct,12,0.07815264513122866,percentage points per year,-0.09948096397740155,0.2557862542398589,
+annual country and year fixed effects; country-cluster jackknife,Africa minus comparison annual slope | inclusive_leadership_pct,12,-1.5787485150098366,percentage points per year,-2.6839980495359788,-0.4734989804836942,
+beta convergence,change in log specialization against early log level,12,-0.3816678041528574,slope,-0.5881249287004965,-0.0670615512708218,
+sigma convergence,change in cross-country spread of log specialization,12,-0.13603762129413033,log standard deviation points,-0.3078092305971173,0.08723780303114814,

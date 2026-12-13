@@ -43,3 +43,46 @@ phase10:
 	$(PYTHON) src/collect_phase10_coverage.py
 	$(PYTHON) src/collect_phase10_index_dates.py
 	$(PYTHON) src/run_phase10_validation.py
+
+.PHONY: verify-data sample collect-replay prepare analyze validate figures tables handover reproduce
+.PHONY: collect-live collect-baseline-live collect-coverage-live
+
+verify-data:
+	$(PYTHON) src/verify_phase11_release.py --data-only
+
+sample: phase6
+
+collect-replay: phase7
+
+prepare: phase8
+
+analyze: phase9
+
+validate: phase10
+
+figures:
+	$(PYTHON) src/plot_phase11_figures.py
+
+tables:
+	$(PYTHON) src/build_phase11_tables.py
+
+handover: figures tables
+	$(PYTHON) src/verify_phase11_release.py
+
+reproduce:
+	$(MAKE) verify-data
+	$(MAKE) sample
+	$(MAKE) collect-replay
+	$(MAKE) prepare
+	$(MAKE) analyze
+	$(MAKE) validate
+	$(MAKE) handover
+	$(MAKE) test
+
+collect-live: phase7-collect
+
+collect-baseline-live: phase6-collect-baseline
+
+collect-coverage-live:
+	$(PYTHON) src/collect_phase10_coverage.py --collect
+	$(PYTHON) src/collect_phase10_index_dates.py --collect

@@ -37,4 +37,4 @@ UNESCO fields are kept alongside the World Bank series. The optional 2025 file c
 
 ## Reproduction and Phase 9 handoff
 
-Run `make phase8` to rebuild all outputs from tracked sources. The source checksums make the date and version of each input explicit. Phase 9 will use the primary panel and field table to answer the five research questions, with the baseline, transition ledger and missingness table guiding the comparisons. [Phase 9 plan](execution_plan.md#phase-9-next-actions) · [Research protocol](research_protocol.md)
+Run `make phase8` to rebuild all outputs from tracked sources. The source checksums make the date and version of each input explicit. Phase 9 will use the primary panel and field table to answer the five research questions, with the baseline, transition ledger and missingness table guiding the comparisons. [Phase 9 plan](execution_plan.md#phase-9-analysis-steps) · [Research protocol](research_protocol.md)

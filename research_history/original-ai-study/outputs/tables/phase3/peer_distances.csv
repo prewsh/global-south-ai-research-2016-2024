@@ -1,0 +1,33 @@
+african_country,african_country_name,african_income_group,candidate,candidate_name,candidate_region,candidate_income_group,same_income_group,rms_z_gap,max_abs_z_gap,close_on_baseline_screen,z_gap_baseline_gdp_per_capita_ppp,z_gap_baseline_population,z_gap_baseline_scientific_output
+EG,Egypt,lower_middle_income,MX,Mexico,Latin America,upper_middle_income,False,0.5130901290267437,0.7720939428002558,True,-0.7720939428002558,-0.29021691730274046,-0.3308013390488183
+EG,Egypt,lower_middle_income,CO,Colombia,Latin America,upper_middle_income,False,0.6429226570062896,1.043270735927663,True,-0.3575068824368687,1.043270735927663,0.15434905002397795
+EG,Egypt,lower_middle_income,ID,Indonesia,Asia,lower_middle_income,True,0.9315417546927927,1.378712912402904,True,0.37711053877552403,-1.378712912402904,-0.7484974742284154
+EG,Egypt,lower_middle_income,VN,Vietnam,Asia,lower_middle_income,True,0.9325448221540338,1.4652702322489188,True,0.6741047106845381,0.08651890832072556,1.4652702322489188
+EG,Egypt,lower_middle_income,MY,Malaysia,Asia,upper_middle_income,False,1.1705033574537902,1.6313110169872647,False,-1.1637852507464062,1.6313110169872647,-0.3076728545596553
+EG,Egypt,lower_middle_income,BD,Bangladesh,Asia,lower_middle_income,True,1.1741851231878322,1.5748074156911123,False,1.5748074156911123,-0.6814137782936971,1.091690879682826
+EG,Egypt,lower_middle_income,PK,Pakistan,Asia,lower_middle_income,True,1.2463831693431247,1.7662817606012915,False,1.7662817606012915,-1.1114921382175713,0.5524916137944267
+EG,Egypt,lower_middle_income,BR,Brazil,Latin America,upper_middle_income,False,1.2864391667748913,1.8926719558514837,False,-0.5933392324455955,-1.0151446262536294,-1.8926719558514837
+KE,Kenya,lower_middle_income,VN,Vietnam,Asia,lower_middle_income,True,0.8591237655936103,1.0790039433437342,True,-1.0790039433437342,-0.9726101844252513,-0.3225846450533323
+KE,Kenya,lower_middle_income,BD,Bangladesh,Asia,lower_middle_income,True,1.0871867562814057,1.740542871039674,False,-0.17830123833716005,-1.740542871039674,-0.696163997619425
+KE,Kenya,lower_middle_income,PK,Pakistan,Asia,lower_middle_income,True,1.4419769360003873,2.1706212309635484,False,0.013173106573019178,-2.1706212309635484,-1.2353632635078244
+KE,Kenya,lower_middle_income,CO,Colombia,Latin America,upper_middle_income,False,1.5409186348843005,2.110615536465141,False,-2.110615536465141,-0.015858356818313935,-1.6335058272782732
+KE,Kenya,lower_middle_income,MX,Mexico,Latin America,upper_middle_income,False,2.0563792591953916,2.525202596828528,False,-2.525202596828528,-1.3493460100487173,-2.118656216351069
+KE,Kenya,lower_middle_income,MY,Malaysia,Asia,upper_middle_income,False,2.099753849156486,2.9168939047746782,False,-2.9168939047746782,0.5721819242412878,-2.0955277318619063
+KE,Kenya,lower_middle_income,ID,Indonesia,Asia,lower_middle_income,True,2.1809422815503834,2.5363523515306667,False,-1.3759981152527483,-2.437842005148881,-2.5363523515306667
+KE,Kenya,lower_middle_income,BR,Brazil,Latin America,upper_middle_income,False,2.790143778543488,3.680526833153735,False,-2.346447886473868,-2.0742737189996063,-3.680526833153735
+NG,Nigeria,lower_middle_income,PK,Pakistan,Asia,lower_middle_income,True,0.6469636593075392,1.094301098898847,True,1.094301098898847,-0.20033718336000805,0.1343727922831075
+NG,Nigeria,lower_middle_income,BD,Bangladesh,Asia,lower_middle_income,True,0.6637209437396774,0.9028267539886679,True,0.9028267539886679,0.22974117656386617,0.6735720581715069
+NG,Nigeria,lower_middle_income,ID,Indonesia,Asia,lower_middle_income,True,0.7453304445108911,1.1666162957397346,True,-0.2948701229269204,-0.4675579575453408,-1.1666162957397346
+NG,Nigeria,lower_middle_income,VN,Vietnam,Asia,lower_middle_income,True,0.8350416608095899,1.0471514107375997,True,0.002124048982093729,0.9976738631782889,1.0471514107375997
+NG,Nigeria,lower_middle_income,MX,Mexico,Latin America,upper_middle_income,False,1.005285517775172,1.4440746045027002,False,-1.4440746045027002,0.6209380375548228,-0.7489201605601374
+NG,Nigeria,lower_middle_income,CO,Colombia,Latin America,upper_middle_income,False,1.2844193080519288,1.9544256907852262,False,-1.0294875441393132,1.9544256907852262,-0.26376977148734115
+NG,Nigeria,lower_middle_income,BR,Brazil,Latin America,upper_middle_income,False,1.5222354508013158,2.310790777362803,False,-1.26531989414804,-0.10398967139606619,-2.310790777362803
+NG,Nigeria,lower_middle_income,MY,Malaysia,Asia,upper_middle_income,False,1.8583992449015485,2.5424659718448277,False,-1.8357659124488506,2.5424659718448277,-0.7257916760709744
+ZA,South Africa,upper_middle_income,CO,Colombia,Latin America,upper_middle_income,True,0.21254530934285756,0.2521238137102719,True,-0.18966553150629378,0.2521238137102719,0.18970264702838552
+ZA,South Africa,upper_middle_income,MX,Mexico,Latin America,upper_middle_income,True,0.7352456089593663,1.0813638395201315,True,-0.6042525918696808,-1.0813638395201315,-0.2954477420444107
+ZA,South Africa,upper_middle_income,MY,Malaysia,Asia,upper_middle_income,True,0.7685349126219075,0.9959438998158312,True,-0.9959438998158312,0.8401640947698736,-0.2723192575552478
+ZA,South Africa,upper_middle_income,VN,Vietnam,Asia,lower_middle_income,False,1.0735060449387441,1.5006238292533263,False,0.8419460616151131,-0.7046280138966654,1.5006238292533263
+ZA,South Africa,upper_middle_income,ID,Indonesia,Asia,lower_middle_income,False,1.3557087265356516,2.1698598346202953,False,0.544951889706099,-2.1698598346202953,-0.7131438772240078
+ZA,South Africa,upper_middle_income,BD,Bangladesh,Asia,lower_middle_income,False,1.4691821980191333,1.7426487666216872,False,1.7426487666216872,-1.4725607005110881,1.1270444766872336
+ZA,South Africa,upper_middle_income,BR,Brazil,Latin America,upper_middle_income,True,1.5158461983726015,1.8573183588470763,False,-0.4254978815150206,-1.8062915484710205,-1.8573183588470763
+ZA,South Africa,upper_middle_income,PK,Pakistan,Asia,lower_middle_income,False,1.6027507184747176,1.9341231115318664,False,1.9341231115318664,-1.9026390604349623,0.5878452107988342

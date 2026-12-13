@@ -1,0 +1,17 @@
+period_or_exclusion,publication_measure,income_measure,available_country_years,economy_contracts_research_grows,economy_grows_research_contracts,divergent_country_years,divergent_pct
+2015–2024,whole intensity,Real GDP/person (PPP),180,28,17,45,25.0
+2015–2024,whole intensity,Published GDP/person growth,180,28,17,45,25.0
+2015–2024,whole intensity,Real GNI/person,149,28,14,42,28.187919463087248
+2015–2024,whole intensity,Aggregate real GDP,180,20,21,41,22.77777777777778
+2015–2024,whole count,Real GDP/person (PPP),180,29,11,40,22.22222222222222
+2015–2024,fractional count,Real GDP/person (PPP),180,28,14,42,23.333333333333332
+2015–2024,fractional intensity,Real GDP/person (PPP),180,28,18,46,25.555555555555557
+2015–2024,article count,Real GDP/person (PPP),180,28,12,40,22.22222222222222
+2015–2024,article intensity,Real GDP/person (PPP),180,28,20,48,26.666666666666668
+2015–2024,global share,Real GDP/person (PPP),180,26,19,45,25.0
+2015–2024,fractional global share,Real GDP/person (PPP),180,20,29,49,27.22222222222222
+omit Indonesia,whole intensity,Real GDP/person (PPP),170,27,17,44,25.88235294117647
+omit Nigeria,whole intensity,Real GDP/person (PPP),170,24,16,40,23.529411764705884
+omit 2020 2021,whole intensity,Real GDP/person (PPP),144,11,15,26,18.055555555555557
+matched 2025 countries 2015 2024,whole intensity,Real GDP/person (PPP),110,17,9,26,23.636363636363637
+matched 2025 countries 2015 2025,whole intensity,Real GDP/person (PPP),121,17,10,27,22.31404958677686

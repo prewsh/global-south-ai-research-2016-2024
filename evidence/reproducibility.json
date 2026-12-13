@@ -1,0 +1,42 @@
+{
+  "frozen_files_verified": 197,
+  "implementation_check": [
+    "Panel shape, income strata and 180 publication intensity and denominator calculations",
+    "Annual divergence categories, country CAGRs and regional growth medians",
+    "18 matched benchmark endpoints and national world-share comparisons",
+    "Income transition boundaries, 27 pooled field shifts and primary AI specialization counts",
+    "Six primary GDP model point estimates via direct demeaning and dot products"
+  ],
+  "scope": "Secondary implementation of selected calculations; no external human peer review",
+  "cash_spent_usd": 0,
+  "data_api_requests": 0,
+  "handover_asset_sha256": {
+    "outputs/figures/phase11/01_matched_publication_growth.pdf": "cbf8fb179c24f961ac937212b8ddfac3c8e6ccc6f80527221b3732be8cf93e3b",
+    "outputs/figures/phase11/01_matched_publication_growth.png": "301670a569d5737c06609bb8c07a67b66a59e10bd52358611c22558f8e83140c",
+    "outputs/figures/phase11/01_matched_publication_growth.svg": "d075e5f78f8635313f0c273c1eb004a08694429869e85176aef280e3d3d9feae",
+    "outputs/figures/phase11/02_economic_divergence.pdf": "fdd828dc98b7d654c4c2079ff1e7b2bbc7cec120dd79478da2171516f5bc8505",
+    "outputs/figures/phase11/02_economic_divergence.png": "255cc5d6c8bcc914f48aec7a6e4b471e6826812b4d936eb4c89ccc47b54ff5fe",
+    "outputs/figures/phase11/02_economic_divergence.svg": "a76265b74bf32c871c9fda6ec2f5bf51420e6fe8eeae1c5ed2d5abb04ced30bb",
+    "outputs/figures/phase11/03_economic_model_sensitivity.pdf": "14669f8dac347db73ab0807a6727868b636dcbc77dd34186190935fb50e64bfb",
+    "outputs/figures/phase11/03_economic_model_sensitivity.png": "fb5bc0c52df57498dea9a2067a806c5aa86f54b7e2f25c2690a4513282ea7735",
+    "outputs/figures/phase11/03_economic_model_sensitivity.svg": "23fe39f479572de6e5954d2ffaf5537716661ef59098266516ff1eb9dc317e0d",
+    "outputs/figures/phase11/04_income_transitions.pdf": "b5876247a78548746249ac52b59e969bf603eb6bfefc928ec923146a014d1493",
+    "outputs/figures/phase11/04_income_transitions.png": "de0f838bc83d2b76df10975718a8e4e4dcb613a187f8b0d580f97741333b335d",
+    "outputs/figures/phase11/04_income_transitions.svg": "2e02b9642b69f01c4200e9890047d44c214f88c3dca800d86aaafadfb7988192",
+    "outputs/figures/phase11/05_research_specialization.pdf": "2f0819ee4aa55bb99a52d9bd9df90f3d11ba1268c10fb3a03a2a317264ecc8e4",
+    "outputs/figures/phase11/05_research_specialization.png": "0e02ff8cd3d8a0b56683ae81deb0edefe3449cdfee14741db691601f71a27809",
+    "outputs/figures/phase11/05_research_specialization.svg": "985316fb4eb1f27b181fbb88c6a7c1f34ce7152210b8e77350251136ec8d05c5",
+    "outputs/figures/phase11/S1_indonesia_nigeria_coverage.pdf": "361d14334bff8999521643467787a410042351f50f89b7b07314df2e30771295",
+    "outputs/figures/phase11/S1_indonesia_nigeria_coverage.png": "e7ef76218f87c4dc7584bfc2af9ba59598c0e0e87a4e18a93b12e4869870c584",
+    "outputs/figures/phase11/S1_indonesia_nigeria_coverage.svg": "3d179070e938d6924fa13c626627464560604234040e7f9c32b4a3bc020e7e66",
+    "outputs/tables/phase11/01_sample_baseline.csv": "91486340ccabb1826a937b9a8219a4559af3f4243c5799cfb5d75427c9fe643d",
+    "outputs/tables/phase11/02_publication_growth.csv": "514bea3e559419e96918fb32fa4a79e2c406ab724a4228596e5a561a924e028c",
+    "outputs/tables/phase11/03_economic_divergence.csv": "62fc59eb18126b425bad7a375ac3224b274cf4d652427b6ed663e7ca16622d46",
+    "outputs/tables/phase11/04_panel_models.csv": "ce555dd0fdf040af1548498edb15a24372034787b0e3d6aa124eb6ff2e67dbd2",
+    "outputs/tables/phase11/05_income_transitions.csv": "8ba3d21866d87bf5e2876e2f533eca1bee5c501212f067f656d7414a00bb7927",
+    "outputs/tables/phase11/06_regional_benchmark.csv": "bbb18723382134333db214d0ef3d75f8ecaa0cc0bf250414420f5fc0e7b246c2",
+    "outputs/tables/phase11/07_ai_specialization.csv": "c34fdf2d7f85ced60ae88809b01504a992b90e608f8f8d2b3981117c8fbdddfa",
+    "outputs/tables/phase11/S1_external_country_comparison.csv": "e08d2e6b803c78f5cf8f94a85c2aa2647b56d90d645a926a07a5a2ab110229e4",
+    "outputs/tables/phase11/paper_tables.md": "0a872aa620d05260cd3fd9ea04218f190efb11dca52f6707a8cad011ea62d2e6"
+  }
+}

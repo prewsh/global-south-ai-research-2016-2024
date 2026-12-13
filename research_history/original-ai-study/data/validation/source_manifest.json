@@ -1,0 +1,61 @@
+{
+  "data/raw/worldbank/historical_income.xlsx": {
+    "url": "https://ddh-openapi.worldbank.org/resources/DR0095334/download",
+    "sha256": "a4024eb8052150155034559daf053aabbc16336d8290efeb5629e6eeb6515a60",
+    "cached_file_date_utc": "2026-12-12",
+    "fiscal_year_used": "FY16"
+  },
+  "data/raw/worldbank/SP.POP.TOTL.zip": {
+    "url": "https://api.worldbank.org/v2/en/indicator/SP.POP.TOTL?downloadformat=csv",
+    "sha256": "3a11f7a63f61937ea2488dfe08f163bb597fb63b71bb1156a3bccb4b11dbb9d3",
+    "cached_file_date_utc": "2026-12-12",
+    "version": "2026-11-11"
+  },
+  "data/raw/worldbank/NY.GDP.PCAP.PP.KD.zip": {
+    "url": "https://api.worldbank.org/v2/en/indicator/NY.GDP.PCAP.PP.KD?downloadformat=csv",
+    "sha256": "c344246aa81ab6c0a6ba5729587d9036f6629a3a74eb7a150edaf86750eeba78",
+    "cached_file_date_utc": "2026-12-12",
+    "version": "2026-11-11"
+  },
+  "data/raw/worldbank/NY.GDP.MKTP.PP.KD.zip": {
+    "url": "https://api.worldbank.org/v2/en/indicator/NY.GDP.MKTP.PP.KD?downloadformat=csv",
+    "sha256": "ee36328e49211bc4c946d419568940e574dc056689b33b524b0b4e3321b99ab6",
+    "cached_file_date_utc": "2026-12-12",
+    "version": "2026-11-11"
+  },
+  "data/raw/worldbank/GB.XPD.RSDV.GD.ZS.zip": {
+    "url": "https://api.worldbank.org/v2/en/indicator/GB.XPD.RSDV.GD.ZS?downloadformat=csv",
+    "sha256": "5fdd6c17ba81a60915255e41378e3fac803941284a6e7abda8b2c82800c2f958",
+    "cached_file_date_utc": "2026-12-12",
+    "version": "2026-11-11"
+  },
+  "data/raw/worldbank/SP.POP.SCIE.RD.P6.zip": {
+    "url": "https://api.worldbank.org/v2/en/indicator/SP.POP.SCIE.RD.P6?downloadformat=csv",
+    "sha256": "dafaade18638ab5a83cc118ea3eb3e02343a46a3ea3492feb9a60bffe5540f43",
+    "cached_file_date_utc": "2026-12-12",
+    "version": "2026-11-11"
+  },
+  "data/raw/worldbank/IT.NET.USER.ZS.zip": {
+    "url": "https://api.worldbank.org/v2/en/indicator/IT.NET.USER.ZS?downloadformat=csv",
+    "sha256": "0930196bcccc3d2228ba082ec26d0fb48b3cfc6f949d5d9d1217073252fbbae6",
+    "cached_file_date_utc": "2026-12-12",
+    "version": "2026-11-11"
+  },
+  "data/validation/unctad_group_memberships.csv": {
+    "url": "https://unctadstat.unctad.org/EN/Classifications/Dim_Countries_Hierarchy_UnctadStat_All_Flat.csv",
+    "sha256": "7ae33b6f0a30a7aeca39deec0b351f581e9362645901eabd5ded682fdf819281",
+    "cached_file_date_utc": "2026-12-12"
+  },
+  "data/validation/cset_country_ai_activity.zip": {
+    "url": "https://zenodo.org/records/22772306/files/cat.zip",
+    "sha256": "499647c0e1d55cdf5fca0c16ebc0d329bcbe99e1d4ca2578055d7c5c035256d5",
+    "cached_file_date_utc": "2026-12-12",
+    "version": "1.12.0"
+  },
+  "data/validation/cset_cross_border.zip": {
+    "url": "https://zenodo.org/records/24762756/files/country_research_collaborations.zip",
+    "sha256": "9cb488a6cf2b0cd5fb1aa809178ee88ee9ac6808ddbb8d7b1c94d0a028fe1767",
+    "cached_file_date_utc": "2026-12-12",
+    "version": "1.15.0"
+  }
+}
